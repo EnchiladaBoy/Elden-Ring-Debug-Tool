@@ -149,8 +149,6 @@
 
         public const int EquipInventoryDataOffset = 0x5D0;
         public const int EquipStorageDataOffset = 0x8D0;
-        public const int FaceDataDataOffset = 0x754;
-        public const int FaceDataLength = 0x108;
         public const int MaxInventoryLimit = 0x8;
         public const int NormalInventoryLimit = 0xC;
         public const int InventoryEntrySize = 0x18;
@@ -209,7 +207,6 @@
 
         public enum WorldChrMan
         {
-            ClearCount = 0x120,
             NumWorldBlockChr = 0xb528,
             WorldBlockChr = 0x330,
             ChrSet1 = 0x17420,
@@ -570,7 +567,7 @@
 
         public enum CSFD4VirtualMemoryFlag
         {
-            NumFlagsInBlock = 0x1C,
+            EventFlagDivisor = 0x1C,
             FlagHolderEntrySize = 0x20,
             FlagHolderEntryCount = 0x24,
             FlagHolder = 0x28,

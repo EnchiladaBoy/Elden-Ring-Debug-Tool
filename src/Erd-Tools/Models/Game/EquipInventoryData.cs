@@ -1,9 +1,7 @@
-﻿using Erd_Tools.Utils;
-using PropertyHook;
+﻿using PropertyHook;
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
 
 namespace Erd_Tools.Models.Game
 {
@@ -30,8 +28,8 @@ namespace Erd_Tools.Models.Game
 
         public IntPtr Resolve() => _equipInventoryData.Resolve();
         public PHPointer GetPointer() => _equipInventoryData;
-        internal InventoryItemList NormalItems;
-        internal InventoryItemList KeyItems;
+        public InventoryItemList NormalItems;
+        public InventoryItemList KeyItems;
         /// Not really sure what this is
         internal InventoryItemList UnkItems;
         /// Not really sure what this is
@@ -45,23 +43,14 @@ namespace Erd_Tools.Models.Game
         public uint KeyInventoryEntries => KeyItems.Entries;
         public uint KeyInventoryCap => KeyItems.Cap;
 
-        public List<InventoryEntry> GetInventory()
+        public List<InventoryEntry> GetNormalInventory()
         {
-            List<InventoryEntry> inventory = KeyItems.GetInventoryList();
-            inventory.AddRange(NormalItems.GetInventoryList());
-            return inventory;
+            return NormalItems.GetInventoryList();
         }
 
-        public List<InventoryEntry> GetNormalInventory() => NormalItems.GetInventoryList();
-
-        public List<InventoryEntry> GetKeyInventory() => KeyItems.GetInventoryList();
-
-        public void RemoveItem(InventoryEntry item)
+        public List<InventoryEntry> GetKeyInventory()
         {
-            string asmString = Util.GetEmbededResource("Assembly.RemoveItem.asm");
-            string asm = string.Format(asmString, item.Index, _equipInventoryData.Resolve(),
-                _hook.RemoveItemFunction.Resolve() + Offsets.RemoveItemOffset);
-            _hook.AsmExecute(asm);
+            return KeyItems.GetInventoryList();
         }
     }
 }
