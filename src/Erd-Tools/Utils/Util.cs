@@ -10,7 +10,30 @@ namespace Erd_Tools.Utils
     internal static class Util
     {
 
-        public static readonly string ExeDir = Environment.CurrentDirectory;
+        /// <summary>
+        /// The folder that holds the Resources folder: the folder of the exe. The current directory is only the
+        /// last resort. It is somewhere else when the tool is started from a shortcut or a terminal, or by
+        /// dropping a file on the exe.
+        /// </summary>
+        public static readonly string ExeDir = FindExeDir();
+
+        private static string FindExeDir()
+        {
+            string?[] candidates =
+            {
+                Path.GetDirectoryName(Environment.ProcessPath),
+                AppContext.BaseDirectory,
+                Environment.CurrentDirectory,
+            };
+
+            foreach (string? candidate in candidates)
+            {
+                if (!string.IsNullOrEmpty(candidate) && Directory.Exists(Path.Combine(candidate, "Resources")))
+                    return candidate.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+            }
+
+            return Environment.CurrentDirectory;
+        }
 
         public static int DeleteFromEnd(int num, int n)
         {

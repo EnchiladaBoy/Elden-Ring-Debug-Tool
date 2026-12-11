@@ -24,7 +24,7 @@ namespace Erd_Tools.Models.Game
                 new EquipInventoryData(_hook.CreateChildPointer(_playerGameData, Offsets.EquipInventoryDataOffset),
                     _hook);
             Storage = new EquipInventoryData(_hook.CreateChildPointer(_playerGameData, Offsets.EquipStorageDataOffset),
-                _hook);
+                _hook, true);
 
             _heldNormalItemsPtr = _hook.CreateChildPointer(_playerGameData,
                 (int)Offsets.PlayerGameData.HeldNormalItems);

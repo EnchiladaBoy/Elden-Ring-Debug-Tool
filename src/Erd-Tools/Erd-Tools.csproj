@@ -1836,6 +1836,8 @@
     <EmbeddedResource Include="Assembly\LevelUp.asm" />
     <None Remove="Assembly\RemoveItem.asm" />
     <EmbeddedResource Include="Assembly\RemoveItem.asm" />
+    <None Remove="Assembly\SetItemQuantity.asm" />
+    <EmbeddedResource Include="Assembly\SetItemQuantity.asm" />
   </ItemGroup>
 
   <ItemGroup>

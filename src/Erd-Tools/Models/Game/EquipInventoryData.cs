@@ -12,28 +12,31 @@ namespace Erd_Tools.Models.Game
     {
         private ErdHook _hook;
         private PHPointer _equipInventoryData;
-        private PHPointer _normalItems;
-        private PHPointer _keyItems;
 
-        public EquipInventoryData(PHPointer equipInventoryData, ErdHook hook)
+        public EquipInventoryData(PHPointer equipInventoryData, ErdHook hook, bool isStorage = false)
         {
             _equipInventoryData = equipInventoryData;
             _hook = hook;
+            IsStorage = isStorage;
             NormalItems =
-                new InventoryItemList(equipInventoryData, (int)Offsets.EquipInventoryData.NormalInventory, _hook);
-            KeyItems = new InventoryItemList(equipInventoryData, (int)Offsets.EquipInventoryData.KeyInventory, _hook);
-            UnkItems = new InventoryItemList(equipInventoryData, (int)Offsets.EquipInventoryData.UnkInventory, _hook);
-            Unk2Items = new InventoryItemList(equipInventoryData, (int)Offsets.EquipInventoryData.Unk2Inventory, _hook);
+                new InventoryItemList(this, (int)Offsets.EquipInventoryData.NormalInventory, false, _hook);
+            KeyItems = new InventoryItemList(this, (int)Offsets.EquipInventoryData.KeyInventory, true, _hook);
+            MultiplayKeyItems = new InventoryItemList(this,
+                (int)Offsets.EquipInventoryData.MultiplayKeyInventory, true, _hook);
         }
 
         public IntPtr Resolve() => _equipInventoryData.Resolve();
         public PHPointer GetPointer() => _equipInventoryData;
+
+        /// <summary>
+        /// True if this is the storage box rather than what the player carries.
+        /// </summary>
+        public bool IsStorage { get; }
+
         public InventoryItemList NormalItems;
         public InventoryItemList KeyItems;
-        /// Not really sure what this is
-        internal InventoryItemList UnkItems;
-        /// Not really sure what this is
-        internal InventoryItemList Unk2Items;
+        /// The copies of key items the game uses while in multiplayer.
+        internal InventoryItemList MultiplayKeyItems;
 
         public uint TotalInventoryCap =>
             _equipInventoryData.ReadUInt32((int)Offsets.EquipInventoryData.TotalInventoryCap);

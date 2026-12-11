@@ -104,16 +104,19 @@ namespace Erd_Tools.Models
 
         public override void SetupItem(Param param)
         {
+            // Runs again every time the game is started while the tool is open.
+            MaxUpgrade = 0;
+
+            // An item in the lists that this version of the game does not have.
+            if (!param.OffsetDict.ContainsKey(ID))
+                return;
+
             MaxQuantity = param.Bytes[param.OffsetDict[ID] + (int)Offsets.EquipParamWeapon.MaxArrowQuantity];
 
             byte bitfield = param.Bytes[param.OffsetDict[ID] + (int)Offsets.EquipParamWeapon.DisableMultiDropShare];
             IsMultiplayerShare = (bitfield & (1 << 0)) == 0;
             IsDrop = (bitfield & (1 << 2)) != 0;
             Infusible = (bitfield & (1 << 7)) == 0;
-
-            if (!param.OffsetDict.ContainsKey(ID))
-                return;
-                //throw new Exception($"No offset present for {Name}");
 
             Unique = BitConverter.ToInt32(param.Bytes, param.OffsetDict[ID] + (int)Offsets.EquipParamWeapon.MaterialSetID) == 2200;
 

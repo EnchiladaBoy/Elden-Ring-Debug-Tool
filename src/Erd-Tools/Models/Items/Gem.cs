@@ -55,6 +55,14 @@ namespace Erd_Tools.Models
                 return;
             }
 
+            // An item in the lists that this version of the game does not have.
+            if (!param.OffsetDict.ContainsKey(ID))
+            {
+                WeaponTypes = new();
+                Infusions = new();
+                return;
+            }
+
             byte bitfield = param.Bytes[param.OffsetDict[ID] + (int)Offsets.EquipParamGem.IsDiscard];
             IsDrop = (bitfield & (1 << 1)) != 0;
             IsMultiplayerShare = (bitfield & (1 << 3)) == 0;

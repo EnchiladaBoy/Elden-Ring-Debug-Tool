@@ -18,7 +18,8 @@
 
         public enum GameMan
         {
-            LastGrace = 0xB30
+            // 0xB30 before patch 1.12
+            LastGrace = 0xB60
         }
 
         public enum GameDataMan
@@ -126,8 +127,29 @@
         }
 
         public const string ItemGiveAoB = "8B 02 83 F8 0A";
+
+        /// <summary>
+        /// EquipInventoryData::RemoveItem(EquipInventoryData* this, uint slot, bool releaseGaItem).
+        /// Removes the item from the lists of one EquipInventoryData. Does not touch equipment or quick slots.
+        /// </summary>
         public const string RemoveItemAoB = "?? 83 ec ?? 8b f2 ?? 8b e9 ?? 85 c0 74";
         public const int RemoveItemOffset = -0x10;
+
+        /// <summary>
+        /// EquipGameData::RemoveItem(EquipGameData* this, int slot, bool releaseGaItem, bool refreshQuickSlots).
+        /// Unequips the item, clears its quick slot and pouch entries, then calls EquipInventoryData::RemoveItem.
+        /// </summary>
+        public const string RemoveEquipItemAoB =
+            "45 0F B6 F1 41 0F B6 E8 8B F2 48 8B F9 E8 ?? ?? ?? ?? 83 F8 FF 74 0D 41 B0 01";
+        public const int RemoveEquipItemOffset = -0x1A;
+
+        /// <summary>
+        /// EquipInventoryData::SetQuantity(EquipInventoryData* this, uint slot, uint quantity).
+        /// Clamps the quantity to what the list allows for the item and returns the quantity it set.
+        /// </summary>
+        public const string SetItemQuantityAoB =
+            "41 56 48 83 EC 20 8B 81 80 00 00 00 45 8B F0 FF C0 8B EA 48 8B F9 3B D0 0F 83";
+        public const int SetItemQuantityOffset = -0xA;
 
         //public const string ItemGiveAoB = "40 55 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 B0 48 81 EC 50 01 00 00 48 C7 45 C0 FE FF FF FF";
         public const string MapItemManAoB =
@@ -147,6 +169,17 @@
             Gem = 0x30
         }
 
+        /// <summary>
+        /// PlayerGameData + 0x2B0 is the embedded EquipGameData.
+        /// </summary>
+        public const int EquipGameDataOffset = 0x2B0;
+        /// <summary>
+        /// EquipGameData + 0x158 is the embedded EquipInventoryData of the player (PlayerGameData + 0x408).
+        /// </summary>
+        public const int EquipInventoryDataEmbeddedOffset = EquipGameDataOffset + 0x158;
+        /// <summary>
+        /// PlayerGameData + 0x5D0 holds a pointer to the EquipInventoryData above.
+        /// </summary>
         public const int EquipInventoryDataOffset = 0x5D0;
         public const int EquipStorageDataOffset = 0x8D0;
         public const int MaxInventoryLimit = 0x8;
@@ -158,8 +191,13 @@
             TotalInventoryCap = 0x0,
             NormalInventory = 0xC,
             KeyInventory = 0x1C,
-            UnkInventory = 0x2C,
-            Unk2Inventory = 0x3C,
+            /// <summary>
+            /// Copies of the key items that are usable in multiplayer.
+            /// </summary>
+            MultiplayKeyInventory = 0x2C,
+            /// <summary>
+            /// Capacity of the key item list. Slot numbers of normal items start after it.
+            /// </summary>
             TailIndex = 0x1C,
         }
 
@@ -189,7 +227,7 @@
             /// </summary>
             DisplayID = 0xC,
             /// <summary>
-            /// int as bool IsNew 
+            /// bool IsNew, followed by three bytes of padding
             /// </summary>
             IsNew = 0x10,
             /// <summary>

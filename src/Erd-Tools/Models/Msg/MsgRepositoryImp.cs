@@ -34,10 +34,20 @@ namespace Erd_Tools.Models.Msg
         /// <returns>string entry if it exists, otherwise null</returns>
         public string? GetEntry(FmgId fmgId, int id)
         {
+            if (_msgRepositoryImp.Resolve() == IntPtr.Zero)
+            {
+                return null;
+            }
+
             FMG? cached = GetCachedFmg(fmgId);
             if (cached != null)
             {
                 return cached[id];
+            }
+
+            if (_cache == null || (int)fmgId >= _cache.Length)
+            {
+                return null;
             }
             
             PHPointer versionArray = _hook.CreateChildPointer(_msgRepositoryImp, (int)Offsets.MsgRepositoryImp.Categories);
@@ -62,13 +72,12 @@ namespace Erd_Tools.Models.Msg
         }
 
         private FMG? GetCachedFmg(FmgId fmgId) {
-            if (_cache != null)
+            if (_cache == null || _cache.Length == 0)
             {
-                return _cache[(int)fmgId];
+                ClearCache();
             }
 
-            ClearCache();
-            return _cache[(int)fmgId];
+            return (int)fmgId < _cache!.Length ? _cache[(int)fmgId] : null;
         }
 
         /// <summary>
@@ -76,10 +85,12 @@ namespace Erd_Tools.Models.Msg
         /// </summary>
         public void ClearCache()
         {
-            int count = _msgRepositoryImp.ReadInt32((int)Offsets.MsgRepositoryImp.CategoryCount);
-            FMG[] cache = Array.Empty<FMG>();
-            Array.Resize(ref cache, count);
-            _cache = cache;
+            int count = _msgRepositoryImp.Resolve() == IntPtr.Zero
+                ? 0
+                : _msgRepositoryImp.ReadInt32((int)Offsets.MsgRepositoryImp.CategoryCount);
+            // A count outside this range is not the repository (the game is still starting, or has gone away).
+            if (count < 0 || count > 0x10000) count = 0;
+            _cache = new FMG?[count];
         }
     }
 

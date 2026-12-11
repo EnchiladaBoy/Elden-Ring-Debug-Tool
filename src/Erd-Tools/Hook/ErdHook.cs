@@ -41,6 +41,16 @@ namespace Erd_Tools
 
         public event EventHandler<PHEventArgs>? OnSetup;
 
+        /// <summary>
+        /// Raised when the hook attached to the game but could not finish reading it.
+        /// </summary>
+        public event EventHandler<Exception>? OnSetupFailed;
+
+        /// <summary>
+        /// Why the last setup failed, or null.
+        /// </summary>
+        public Exception? SetupError { get; private set; }
+
         private void RaiseOnSetup()
         {
             OnSetup?.Invoke(this, new(this));
@@ -54,6 +64,8 @@ namespace Erd_Tools
         private PHPointer CapParamCall { get; set; }
         public PHPointer ItemGive { get; set; }
         private PHPointer RemoveItemFunction { get; set; }
+        private PHPointer RemoveEquipItemFunction { get; set; }
+        private PHPointer SetItemQuantityFunction { get; set; }
         public PHPointer MapItemMan { get; set; }
         public PHPointer SetEventFlagFunction { get; set; }
         public PHPointer IsEventFlagFunction { get; set; }
@@ -88,7 +100,21 @@ namespace Erd_Tools
         public ErdHook(int refreshInterval, int minLifetime, Func<Process, bool> processSelector)
             : base(refreshInterval, minLifetime, processSelector)
         {
-            OnHooked += async (s, e) => await ErdHook_OnHooked(s, e);
+            OnHooked += async (s, e) =>
+            {
+                // Nothing awaits this handler, so an error that leaves it would end the process
+                try
+                {
+                    SetupError = null;
+                    await ErdHook_OnHooked(s, e);
+                }
+                catch (Exception ex)
+                {
+                    Setup = false;
+                    SetupError = ex;
+                    OnSetupFailed?.Invoke(this, ex);
+                }
+            };
             OnUnhooked += ErdHook_OnUnhooked;
 
             GameDataMan = RegisterRelativeAOB(Offsets.GameDataManAoB, Offsets.RelativePtrAddressOffset,
@@ -113,6 +139,8 @@ namespace Erd_Tools
 
             ItemGive = RegisterAbsoluteAOB(Offsets.ItemGiveAoB);
             RemoveItemFunction = RegisterAbsoluteAOB(Offsets.RemoveItemAoB);
+            RemoveEquipItemFunction = RegisterAbsoluteAOB(Offsets.RemoveEquipItemAoB);
+            SetItemQuantityFunction = RegisterAbsoluteAOB(Offsets.SetItemQuantityAoB);
 
             MapItemMan = RegisterRelativeAOB(Offsets.MapItemManAoB, Offsets.RelativePtrAddressOffset,
                 Offsets.RelativePtrInstructionSize);
@@ -156,6 +184,10 @@ namespace Erd_Tools
         private void ErdHook_OnUnhooked(object? sender, PHEventArgs e)
         {
             Setup = false;
+            // These belong to the process that just went away.
+            CombatMapEnabled = false;
+            OriginalCombatCloseMap = null;
+            LastTargetEnemy = null;
         }
 
         private async Task ErdHook_OnHooked(object? sender, PHEventArgs e)
@@ -186,18 +218,15 @@ namespace Erd_Tools
 #endif
 
             await AsyncSetup();
-            //GetInventoryList();
-            Param.Row? r = EquipParamWeapon[2000000];
-            IntPtr p = EquipParamWeapon.Pointer.Resolve();
-            Console.WriteLine();
-            //LogABunchOfStuff();
         }
 
         public GestureGameData GestureGameData;
 
         private async Task AsyncSetup()
         {
-            CheckParamsLoaded();
+            if (!CheckParamsLoaded()) return;
+
+            MsgRepository.ClearCache();
             Params = GetParams();
             await ReadParams();
             GestureGameData =
@@ -211,7 +240,11 @@ namespace Erd_Tools
 
         public TimeSpan LoadTimeout = new(0, 1, 30);
 
-        private void CheckParamsLoaded()
+        /// <summary>
+        /// Waits until the game has loaded its params.
+        /// </summary>
+        /// <returns>False if the game went away while waiting.</returns>
+        private bool CheckParamsLoaded()
         {
             DateTime start = DateTime.Now;
             PHPointer pointer = GetParamPointer(0xAA8);
@@ -219,10 +252,14 @@ namespace Erd_Tools
 
             while (true)
             {
+                if (!Hooked) return false;
+
                 int length = pointer.ReadInt32((int)Offsets.Param.NameOffset);
                 string paramType = pointer.ReadString(length, Encoding.UTF8, (uint)paramTypeName.Length);
 
-                if (paramType == paramTypeName) break;
+                if (paramType == paramTypeName) return true;
+
+                Thread.Sleep(50);
 
                 if (DateTime.Now - start > LoadTimeout)
                     throw new ParamLoadedTimeoutException("Timed out waiting for params to load.\n " +
@@ -256,9 +293,30 @@ namespace Erd_Tools
 
         private Engine Engine = new(Architecture.X86, Mode.X64);
 
+        /// <summary>
+        /// Puts a listing in the one form the assembler reads reliably: no comments, Windows line endings.
+        /// Keystone 0.9 takes the text of a ";comment" as a statement, fails on it without reporting an error and,
+        /// when lines end with a line feed only, drops the line after it as well. A build made from a checkout
+        /// with Unix line endings would otherwise run stubs with instructions missing.
+        /// </summary>
+        internal static string PrepareAsm(string asm)
+        {
+            StringBuilder listing = new();
+            foreach (string line in asm.Replace("\r\n", "\n").Replace('\r', '\n').Split('\n'))
+            {
+                int comment = line.IndexOf(';');
+                string code = (comment < 0 ? line : line[..comment]).Trim().TrimStart('\uFEFF');
+                if (code.Length > 0) listing.Append(code).Append("\r\n");
+            }
+
+            return listing.ToString();
+        }
+
         //TKCode
         public void AsmExecute(string asm)
         {
+            asm = PrepareAsm(asm);
+
             //Assemble once to get the size
             EncodedData? bytes = Engine.Assemble(asm, (ulong)Process.MainModule.BaseAddress);
             //DebugPrintArray(bytes.Buffer);
@@ -273,13 +331,25 @@ namespace Erd_Tools
             bytes = Engine.Assemble(asm, (ulong)insertPtr);
             error = Engine.GetLastKeystoneError();
 
-            PropertyHook.Kernel32.WriteBytes(Handle, insertPtr, bytes.Buffer);
+            if (bytes == null || error != KeystoneError.KS_ERR_OK)
+            {
+                Free(insertPtr);
+                throw new("Something went wrong during assembly. Code could not be assembled.");
+            }
+
+            try
+            {
+                PropertyHook.Kernel32.WriteBytes(Handle, insertPtr, bytes.Buffer);
 #if DEBUG
-            DebugPrintArray(bytes.Buffer);
+                DebugPrintArray(bytes.Buffer);
 #endif
 
-            Execute(insertPtr);
-            Free(insertPtr);
+                Execute(insertPtr);
+            }
+            finally
+            {
+                Free(insertPtr);
+            }
         }
 
 #if DEBUG
@@ -528,8 +598,14 @@ namespace Erd_Tools
             foreach (Item item in category.Items)
             {
                 SetupItem(item);
+
+                // The events are for goods. A weapon, armor piece or talisman with the same number as one of
+                // these goods must not set its flag.
+                item.EventID = -1;
+                if (item.ItemCategory != Category.Goods) continue;
+
                 int fullID = item.ID + (int)Category.Goods;
-                item.EventID = ItemEventDictionary.ContainsKey(fullID) ? ItemEventDictionary[fullID] : -1;
+                if (ItemEventDictionary.TryGetValue(fullID, out int eventID)) item.EventID = eventID;
             }
         }
 
@@ -611,9 +687,12 @@ namespace Erd_Tools
                     bytes = BitConverter.GetBytes(item.ID + item.Infusion + item.Upgrade + (int)item.Category);
                     Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.ID + position, bytes.Length);
 
-                    int quantity = Math.Max(item.Quantity, item.MaxQuantity - entry?.Quantity ?? 0);
+                    // Top the stack up, never past what can be held.
+                    int quantity = entry == null
+                        ? item.Quantity
+                        : Math.Min(item.Quantity, item.MaxQuantity - entry.Quantity);
 
-                    if (quantity == 0) continue;
+                    if (quantity <= 0) continue;
 
                     bytes = BitConverter.GetBytes(quantity);
                     Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Quantity + position,
@@ -628,6 +707,14 @@ namespace Erd_Tools
                     count++;
                 }
 
+                if (count == 0)
+                {
+                    // Nothing left to give in this chunk.
+                    Free(itemInfo);
+                    token.ThrowIfCancellationRequested();
+                    continue;
+                }
+
                 bytes = BitConverter.GetBytes(count);
                 Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Count, bytes.Length);
 
@@ -636,8 +723,14 @@ namespace Erd_Tools
                 string asmString = Util.GetEmbededResource("Assembly.ItemGib.asm");
                 string asm = string.Format(asmString, itemInfo.ToString("X2"), MapItemMan.Resolve(),
                     ItemGive.Resolve() + Offsets.ItemGiveOffset);
-                AsmExecute(asm);
-                Free(itemInfo);
+                try
+                {
+                    AsmExecute(asm);
+                }
+                finally
+                {
+                    Free(itemInfo);
+                }
 
                 foreach (int eventID in eventIDs)
                 {
@@ -648,19 +741,143 @@ namespace Erd_Tools
             }
         }
 
+        /// <summary>
+        /// Removes the item at an index of the normal item list of the inventory or the storage box, without
+        /// any of the checks RemoveInventoryItem makes.
+        /// </summary>
         public void RemoveItem(bool storage, uint index)
         {
-            PHPointer inventory = PlayerGameData.Inventory.GetPointer();
-            if (storage)
+            EquipInventoryData inventory = storage ? PlayerGameData.Storage : PlayerGameData.Inventory;
+            InventoryEntry? entry = inventory.NormalItems.GetEntry(index);
+            if (entry != null) RemoveInventoryItem(entry);
+        }
+
+        /// <summary>
+        /// Outcome of a change to an inventory entry.
+        /// </summary>
+        public enum InventoryEditResult
+        {
+            Success,
+            /// <summary>No character is loaded.</summary>
+            NotLoaded,
+            /// <summary>The game function was not found, or the inventory is not laid out as expected.</summary>
+            NotSupported,
+            /// <summary>The slot no longer holds the item the entry was read from.</summary>
+            EntryChanged,
+            /// <summary>The entry is one the game needs (Unarmed, bare body parts).</summary>
+            BuiltInItem,
+            /// <summary>The quantity is below 1, or the item is not a stack.</summary>
+            InvalidQuantity,
+            /// <summary>The game was called but the item is still there.</summary>
+            NotRemoved,
+        }
+
+        /// <summary>
+        /// True if the game function for removing carried items was found.
+        /// </summary>
+        public bool CanRemoveInventoryItems => Hooked && RemoveEquipItemFunction.Resolve() != IntPtr.Zero;
+
+        /// <summary>
+        /// True if the game function for removing storage box items was found.
+        /// </summary>
+        public bool CanRemoveStorageItems => Hooked && RemoveItemFunction.Resolve() != IntPtr.Zero;
+
+        /// <summary>
+        /// True if the game function for setting a quantity was found.
+        /// </summary>
+        public bool CanSetInventoryQuantity => Hooked && SetItemQuantityFunction.Resolve() != IntPtr.Zero;
+
+        /// <summary>
+        /// The removal and quantity functions take the embedded EquipGameData and EquipInventoryData of the
+        /// player. This checks that the inventory pointer the lists are read through points at that embedded
+        /// EquipInventoryData, so a slot number means the same thing to the tool and to the game.
+        /// </summary>
+        private bool IsInventoryLayoutKnown()
+        {
+            IntPtr playerGameData = PlayerGameData.Resolve();
+            if (playerGameData == IntPtr.Zero) return false;
+
+            return PlayerGameData.Inventory.Resolve() == playerGameData + Offsets.EquipInventoryDataEmbeddedOffset;
+        }
+
+        /// <summary>
+        /// Slot number the game uses for an entry: key items come first, everything else follows.
+        /// </summary>
+        private static uint GetInventorySlot(InventoryEntry entry)
+        {
+            InventoryItemList list = entry.List!;
+            return list.IsKeyList ? entry.Index : list.Owner.KeyInventoryCap + entry.Index;
+        }
+
+        private InventoryEditResult CheckInventoryEdit(InventoryEntry entry)
+        {
+            if (!Setup || !Loaded) return InventoryEditResult.NotLoaded;
+            if (entry.List == null) return InventoryEditResult.NotSupported;
+
+            EquipInventoryData owner = entry.List.Owner;
+            if (owner.Resolve() == IntPtr.Zero) return InventoryEditResult.NotLoaded;
+            if (!owner.IsStorage && !IsInventoryLayoutKnown()) return InventoryEditResult.NotSupported;
+            if (!entry.IsCurrent()) return InventoryEditResult.EntryChanged;
+
+            return InventoryEditResult.Success;
+        }
+
+        /// <summary>
+        /// Removes an entry from the inventory or the storage box by calling the game's own function.
+        /// Carried items are unequipped and taken out of the quick slots and the pouch first.
+        /// </summary>
+        public InventoryEditResult RemoveInventoryItem(InventoryEntry entry)
+        {
+            InventoryEditResult check = CheckInventoryEdit(entry);
+            if (check != InventoryEditResult.Success) return check;
+            if (entry.IsBuiltIn) return InventoryEditResult.BuiltInItem;
+
+            EquipInventoryData owner = entry.List!.Owner;
+            IntPtr instance;
+            IntPtr function;
+            if (owner.IsStorage)
             {
-                inventory = PlayerGameData.Storage.GetPointer();
+                if (!CanRemoveStorageItems) return InventoryEditResult.NotSupported;
+                instance = owner.Resolve();
+                function = RemoveItemFunction.Resolve() + Offsets.RemoveItemOffset;
+            }
+            else
+            {
+                if (!CanRemoveInventoryItems) return InventoryEditResult.NotSupported;
+                instance = PlayerGameData.Resolve() + Offsets.EquipGameDataOffset;
+                function = RemoveEquipItemFunction.Resolve() + Offsets.RemoveEquipItemOffset;
             }
 
             string asmString = Util.GetEmbededResource("Assembly.RemoveItem.asm");
-            index += inventory.ReadUInt32((int)Offsets.EquipInventoryData.TailIndex);
-            string asm = string.Format(asmString, index, inventory.Resolve(),
-                RemoveItemFunction.Resolve() + Offsets.RemoveItemOffset);
+            string asm = string.Format(asmString, instance.ToInt64(), GetInventorySlot(entry), function.ToInt64());
             AsmExecute(asm);
+
+            return entry.ReadRawItemId() == uint.MaxValue ? InventoryEditResult.Success : InventoryEditResult.NotRemoved;
+        }
+
+        /// <summary>
+        /// Sets the quantity of a stack by calling the game's own function, which caps it at what can be held.
+        /// </summary>
+        /// <param name="newQuantity">The quantity in the slot after the call.</param>
+        public InventoryEditResult SetInventoryItemQuantity(InventoryEntry entry, int quantity, out int newQuantity)
+        {
+            newQuantity = entry.Quantity;
+
+            InventoryEditResult check = CheckInventoryEdit(entry);
+            if (check != InventoryEditResult.Success) return check;
+            if (!CanSetInventoryQuantity) return InventoryEditResult.NotSupported;
+            if (quantity < 1 || !entry.IsStackable) return InventoryEditResult.InvalidQuantity;
+
+            IntPtr instance = entry.List!.Owner.Resolve();
+            IntPtr function = SetItemQuantityFunction.Resolve() + Offsets.SetItemQuantityOffset;
+
+            string asmString = Util.GetEmbededResource("Assembly.SetItemQuantity.asm");
+            string asm = string.Format(asmString, instance.ToInt64(), GetInventorySlot(entry), quantity,
+                function.ToInt64());
+            AsmExecute(asm);
+
+            newQuantity = entry.ReadQuantity();
+            return InventoryEditResult.Success;
         }
 
 
@@ -762,9 +979,18 @@ namespace Erd_Tools
             string asmString = Util.GetEmbededResource("Assembly.GetChrInsByHandle.asm");
             string asm = string.Format(asmString, WorldChrMan.Resolve(), handlePtr, GetChrInsFromHandle.Resolve(),
                 returnPtr);
-            AsmExecute(asm);
+            IntPtr returnVal;
+            try
+            {
+                AsmExecute(asm);
+                returnVal = PropertyHook.Kernel32.ReadIntPtr(Handle, returnPtr, true);
+            }
+            finally
+            {
+                Free(handlePtr);
+                Free(returnPtr);
+            }
 
-            IntPtr returnVal = PropertyHook.Kernel32.ReadIntPtr(Handle, returnPtr, true);
             if (returnVal != IntPtr.Zero)
             {
                 return new Enemy(CreateBasePointer(returnVal), this);
@@ -849,8 +1075,12 @@ namespace Erd_Tools
 
         private void EnableMapInCombat()
         {
-            OriginalCombatCloseMap = CombatCloseMap.ReadBytes(0x0, 0x5);
             byte[]? assembly = new byte[] { 0x48, 0x31, 0xC0, 0x90, 0x90 };
+            byte[] current = CombatCloseMap.ReadBytes(0x0, 0x5);
+
+            // If the patch is already in place (enabled twice, or by an earlier run of the tool) the bytes read
+            // here are the patch, not the original call.
+            if (!current.SequenceEqual(assembly)) OriginalCombatCloseMap = current;
 
             DisableOpenMap.WriteByte(0x0, 0xEB); //Write Jump
             CombatCloseMap.WriteBytes(0x0, assembly);
@@ -860,7 +1090,8 @@ namespace Erd_Tools
         private void DisableMapInCombat()
         {
             DisableOpenMap.WriteByte(0x0, 0x74); //Write Jump Equals
-            CombatCloseMap.WriteBytes(0x0, OriginalCombatCloseMap); //Place original bytes back for combat close map
+            if (OriginalCombatCloseMap != null)
+                CombatCloseMap.WriteBytes(0x0, OriginalCombatCloseMap); //Place original bytes back for combat close map
             CombatMapEnabled = false;
         }
 
@@ -1131,9 +1362,6 @@ namespace Erd_Tools
 
         public void Warp(int bonfireID)
         {
-            IntPtr warpLocation = GetPrefferedIntPtr(sizeof(int));
-            PropertyHook.Kernel32.WriteInt32(Handle, warpLocation, bonfireID);
-
             string asmString = Util.GetEmbededResource("Assembly.Warp.asm");
             string asm = string.Format(asmString, CSLuaEventManager.Resolve(), bonfireID, LuaWarp_01AoB.Resolve() + 2);
             AsmExecute(asm);
@@ -1188,7 +1416,7 @@ namespace Erd_Tools
 
                 if (name != null)
                 {
-                    continents.Find((c) => c.RowId == tabId)!.Hubs
+                    continents.Find((c) => c.RowId == tabId)?.Hubs
                         .Add(new Hub(name, row.ID, tabId, dlc, new()));
                 }
             }
@@ -1211,8 +1439,9 @@ namespace Erd_Tools
                 }
 
                 if (name == null) continue;
-                Continent continent = continents.Find((c) => c.Hubs.Find((h) => h.RowId == subCategoryId) != null);
-                Hub hub = continent.Hubs.Find((h) => h.RowId == subCategoryId);
+                Continent? continent = continents.Find((c) => c.Hubs.Find((h) => h.RowId == subCategoryId) != null);
+                Hub? hub = continent?.Hubs.Find((h) => h.RowId == subCategoryId);
+                if (continent == null || hub == null) continue;
 
                 hub.Graces.Add(new Grace(name, hub.Name, continent.Name, eventFlagId, entityId, dlc));
             }

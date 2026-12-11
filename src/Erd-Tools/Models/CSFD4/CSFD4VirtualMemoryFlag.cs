@@ -89,7 +89,10 @@ namespace Erd_Tools.Models.CSFD4
             int group = flagId / 1000;
             int bitPos = flagId % 1000;
 
-            int? cached = _cache[group];
+            if (flagId < 0) return false;
+
+            // The cache has one place per group the game knows. A flag in a group past that has no place in it.
+            int? cached = group < _cache.Length ? _cache[group] : null;
             if (cached != null)
             {
                 return _readEventFlag(cached.Value, bitPos);
@@ -132,7 +135,7 @@ namespace Erd_Tools.Models.CSFD4
             int entrySize =
                 _csfd4VirtualMemoryFlag.ReadInt32((int)Offsets.CSFD4VirtualMemoryFlag.FlagHolderEntrySize);
             int groupIndex = foundPtr.ReadInt32((int)Offsets.EventFlagGroupNode.Location) * entrySize;
-            _cache[group] = groupIndex;
+            if (group < _cache.Length) _cache[group] = groupIndex;
             return _readEventFlag(groupIndex, bitPos);
 
         }

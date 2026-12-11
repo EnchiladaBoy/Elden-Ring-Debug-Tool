@@ -53,6 +53,7 @@ namespace Erd_Tools.Models
                 throw new InvalidOperationException($"Incorrect Param Pointer: {paramType} should be {Type}");
 
             Bytes = Pointer.ReadBytes(0x0, (uint)Length);
+            _originalBytes = (byte[])Bytes.Clone();
             int endOfParam = (Pointer.ReadInt32((int)Offsets.Param.ParamFileSize) + 0xF) & -0x10;
 
             int tableLength = BitConverter.ToInt32(Bytes ,(int)Offsets.Param.TableLength);
@@ -115,9 +116,24 @@ namespace Erd_Tools.Models
 
             return string.Compare(Name, otherParam.Name, StringComparison.Ordinal);
         }
+        /// <summary>
+        /// The param as it was when it was read from the game. Bytes follows every edit, this does not.
+        /// </summary>
+        private byte[]? _originalBytes;
+
+        /// <summary>
+        /// Writes the param back to the game as it was when it was read from it.
+        /// </summary>
         public void RestoreParam()
         {
-            Pointer.WriteBytes(0 ,Bytes);
+            if (_originalBytes == null || _originalBytes.Length != Bytes.Length)
+            {
+                Pointer.WriteBytes(0, Bytes);
+                return;
+            }
+
+            Pointer.WriteBytes(0, _originalBytes);
+            Array.Copy(_originalBytes, Bytes, Bytes.Length);
         }
         public class Row
         {
