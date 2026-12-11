@@ -3,6 +3,7 @@
 40020000 Red Branch Shortbow
 40030000 Harp Bow
 40050000 Composite Bow
+40500000 - Bone Bow
 41000000 Longbow
 41010000 Albinauric Bow
 41020000 Horn Bow
@@ -10,10 +11,12 @@
 41040000 Serpent Bow
 41060000 Pulley Bow
 41070000 Black Bow
+41510000 - Ansbach's Longbow
 42000000 Lion Greatbow
 42010000 Golem Greatbow
 42030000 Erdtree Greatbow
 42040000 Greatbow
+42500000 - Igon's Greatbow
 43000000 Soldier's Crossbow
 43020000 Light Crossbow
 43030000 Heavy Crossbow
@@ -21,5 +24,8 @@
 43060000 Full Moon Crossbow
 43080000 Arbalest
 43110000 Crepus's Black-Key Crossbow
+43500000 - Repeating Crossbow
+43510000 - Spread Crossbow
 44000000 Hand Ballista
 44010000 Jar Cannon
+44500000 - Rabbath's Cannon

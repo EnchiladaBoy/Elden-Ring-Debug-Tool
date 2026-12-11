@@ -92,7 +92,9 @@
 8197 Sewer-Gaol Key
 8198 Meeting Place Map
 8199 Discarded Palace Key
+8222 Alexander's Innards
 8500 Crafting Kit
+8590 Whetstone Knife
 8970 Iron Whetblade
 8971 Red-Hot Whetblade
 8972 Sanctified Whetblade
@@ -105,3 +107,22 @@
 8979 Beast Eye
 8980 Weathered Dagger
 10080 Great Rune of the Unborn
+2008000 Miquella's Great Rune
+2008003 Igon's Furled Finger
+2008004 Well Depths Key
+2008005 Gaol Upper Level Key
+2008006 Gaol Lower Level Key
+2008007 Cross Map
+2008008 Hole-Laden Necklace
+2008011 Heart of Bayle
+2008012 New Cross Map
+2008013 Storeroom Key
+2008014 Secret Rite Scroll
+2008019 Black Syrup
+2008021 Messmer's Kindling
+2008023 Keep Wall Key
+2008033 Larval Tear
+2008036 Prayer Room Key
+2009600 Spectral Steed Regalia: Tree Sentinel
+2009610 Spectral Steed Regalia: Carian Silver
+2009620 Spectral Steed Regalia: Funereal Night

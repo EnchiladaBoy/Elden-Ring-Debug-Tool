@@ -15,6 +15,7 @@
 30150000 Smoldering Shield
 30190000 Spiralhorn Shield
 30200000 Coil Shield
+30510000 Smithscript Shield
 31000000 Kite Shield
 31010000 Marred Leather Shield
 31020000 Marred Wooden Shield
@@ -42,6 +43,11 @@
 31320000 Inverted Hawk Heater Shield
 31330000 Heater Shield
 31340000 Black Leather Shield
+31500000 - Messmer Soldier Shield
+31510000 - Wolf Crest Shield
+31520000 - Serpent Crest Shield
+31530000 - Golden Lion Shield
+31540000 Silver Grooved Shield
 32000000 Dragon Towershield
 32020000 Distinguished Greatshield
 32030000 Crucible Hornshield
@@ -67,3 +73,8 @@
 32280000 Haligtree Crest Greatshield
 32290000 Wooden Greatshield
 32300000 Lordsworn's Shield
+32500000 - Black Steel Greatshield
+32520000 - Verdigris Greatshield
+62500000 - Dueling Shield
+62510000 - Carian Thrusting Shield
+62520000 Ritual Thrusting Shield

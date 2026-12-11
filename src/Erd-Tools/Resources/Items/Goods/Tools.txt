@@ -1,3 +1,6 @@
+2040 Telescope
+2070 Lantern
+2080 Blasphemous Claw
 2140 Margit's Shackle
 2150 Mohg's Shackle
 2160 Pureblood Knight's Medal
@@ -14,3 +17,7 @@
 3011 Regal Omen Bairn
 3020 Miranda's Prayer
 3040 Mimic's Veil
+2003000 Bondstone
+2003001 Spritestone
+2003130 Horned Bairn
+2003140 Perfumed Oil of Ranah

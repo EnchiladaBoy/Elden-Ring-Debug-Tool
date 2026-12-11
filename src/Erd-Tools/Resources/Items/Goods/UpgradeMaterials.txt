@@ -43,3 +43,5 @@
 10917 Ghost Glovewort [8]
 10918 Ghost Glovewort [9]
 10919 Great Ghost Glovewort
+2010000 Scadutree Fragment
+2010100 Revered Spirit Ash

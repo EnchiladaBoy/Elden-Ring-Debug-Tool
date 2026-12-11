@@ -16,6 +16,8 @@
 33260000 Staff of the Guilty
 33270000 Rotten Crystal Staff
 33280000 Staff of Loss
+33510000 Staff of the Great Beyond
+33520000 Maternal Staff
 34000000 Finger Seal
 34010000 Godslayer's Seal
 34020000 Giant's Seal
@@ -25,3 +27,6 @@
 34070000 Erdtree Seal
 34080000 Dragon Communion Seal
 34090000 Frenzied Flame Seal
+34500000 Dryleaf Seal
+34510000 Fire Knight's Seal
+34520000 Spiraltree Seal
