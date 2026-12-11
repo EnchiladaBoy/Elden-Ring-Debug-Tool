@@ -30,15 +30,25 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
             {
                 bool enable;
                 if (!(bool.TryParse(parameter as string, out enable)))
-                    throw new ArgumentNullException(nameof(parameter), "parameter was null. parameter must be a bool");
+                    return;
+
+                // No area is selected while the area search matches nothing
+                HubViewModel? hub = _graceViewViewModel.SelectedHubViewModel;
+                if (hub == null)
+                    return;
 
                 _graceViewViewModel.MassChange = true;
-                foreach (GraceViewModel grace in _graceViewViewModel.SelectedHubViewModel.Graces)
+                try
                 {
-                    _graceViewViewModel.Hook.SetEventFlag(grace.EventFlagID, enable);
+                    foreach (GraceViewModel grace in hub.Graces.ToArray())
+                    {
+                        _graceViewViewModel.Hook.SetEventFlag(grace.EventFlagID, enable);
+                    }
                 }
-
-                _graceViewViewModel.MassChange = false;
+                finally
+                {
+                    _graceViewViewModel.MassChange = false;
+                }
             });
         }
 

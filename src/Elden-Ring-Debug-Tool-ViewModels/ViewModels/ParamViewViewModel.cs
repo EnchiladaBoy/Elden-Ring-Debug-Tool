@@ -47,9 +47,13 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
 
         private void Hook_OnUnhooked(object? sender, PropertyHook.PHEventArgs e)
         {
-            SelectedParam = null;
-            SelectedRow = null;
-            Setup = false;
+            // The selection drives lists that belong to the thread of the view
+            System.Windows.Application.Current?.Dispatcher.BeginInvoke(() =>
+            {
+                SelectedParam = null;
+                SelectedRow = null;
+                Setup = false;
+            });
         }
         private void Hook_OnSetup(object? sender, PropertyHook.PHEventArgs e)
         {
@@ -73,6 +77,14 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         {
             get => _setup;
             set => SetField(ref _setup, value);
+        }
+
+        /// <summary>
+        /// Makes the field list show the values again, after they were changed behind its back.
+        /// </summary>
+        public void RefreshValues()
+        {
+            OnPropertyChanged(nameof(SelectedRow));
         }
 
         public void UpdateViewModel()

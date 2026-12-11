@@ -58,6 +58,17 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             SetGraceCommand = new SetGraceCommand(this);
             ManageAllGraceCommand = new ManageAllGraceCommand(this);
             ManageAllHubsCommand = new ManageAllHubsCommand(this);
+
+            // One view over each list for as long as the tool runs. The lists are filled again every time
+            // the game is started, the grouping and the filter are set here once.
+            GraceCollectionView = CollectionViewSource.GetDefaultView(GraceViewModel.All);
+            GraceCollectionView.GroupDescriptions.Add(new PropertyGroupDescription(nameof(GraceViewModel.Continent)));
+            GraceCollectionView.GroupDescriptions.Add(new PropertyGroupDescription(nameof(GraceViewModel.Hub)));
+            GraceCollectionView.Filter = FilerGrace;
+
+            HubCollectionView = CollectionViewSource.GetDefaultView(HubViewModel.All);
+            HubCollectionView.GroupDescriptions.Add(new PropertyGroupDescription(nameof(HubViewModel.Continent)));
+            HubCollectionView.Filter = FilerHub;
         }
 
         public bool MassChange { get; set; }
@@ -69,7 +80,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 return;
             }
 
-            if (!MassChange)
+            // No area is selected while the area search matches nothing
+            if (!MassChange && SelectedHubViewModel != null)
             {
                 foreach (GraceViewModel grace in SelectedHubViewModel.Graces)
                 {
@@ -101,7 +113,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 return;
             }
 
-            SelectedGraceViewModel = graceViewModel;
+            SelectWithoutSetting(graceViewModel);
         }
 
         private bool _setup;
@@ -129,35 +141,55 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         private void Hook_OnSetup(object? sender, PHEventArgs e)
         {
             List<Continent> continents = Hook.GetContinents();
-            foreach (Continent continent in continents)
+
+            // The lists are bound to the view, so they are only touched on its thread. They are static and this
+            // runs every time the game is started, so what the last run left in them goes first.
+            System.Windows.Application.Current.Dispatcher.Invoke(() =>
             {
-                new ContinentViewModel(continent, Hook);
-            }
+                SelectWithoutSetting(null);
+                SelectedHubViewModel = null;
+                LastGraceViewModel = null;
+                _lastGraceID = 0;
 
-            GraceCollectionView = CollectionViewSource.GetDefaultView(GraceViewModel.All);
-            GraceCollectionView.GroupDescriptions.Add(new PropertyGroupDescription(nameof(GraceViewModel.Continent)));
-            GraceCollectionView.GroupDescriptions.Add(new PropertyGroupDescription(nameof(GraceViewModel.Hub)));
-            GraceCollectionView.Filter += FilerGrace;
-            SelectedGraceViewModel = (GraceViewModel)GraceCollectionView.CurrentItem;
+                GraceViewModel.All.Clear();
+                HubViewModel.All.Clear();
+                ContinentViewModel.All.Clear();
 
-            HubCollectionView = CollectionViewSource.GetDefaultView(HubViewModel.All);
-            HubCollectionView.GroupDescriptions.Add(new PropertyGroupDescription(nameof(HubViewModel.Continent)));
-            HubCollectionView.Filter += FilerHub;
-            SelectedHubViewModel = (HubViewModel)HubCollectionView.CurrentItem;
-            HubCollectionView.Refresh();
+                foreach (Continent continent in continents)
+                {
+                    new ContinentViewModel(continent, Hook);
+                }
 
-            OnPropertyChanged(nameof(GraceCollectionView));
-            OnPropertyChanged(nameof(HubCollectionView));
+                GraceCollectionView.Refresh();
+                GraceCollectionView.MoveCurrentToFirst();
+                SelectWithoutSetting(GraceCollectionView.CurrentItem as GraceViewModel);
 
-            Setup = true;
-            //System.Windows.Application.Current.Dispatcher.Invoke(() =>
-            //{
-            //    foreach (GraceViewModel grace in GraceViewModel.All)
-            //    {
-            //        grace.Update(Hook.CheckGraceStatus(grace.Grace));
-            //    }
-            //});
+                HubCollectionView.Refresh();
+                HubCollectionView.MoveCurrentToFirst();
+                SelectedHubViewModel = HubCollectionView.CurrentItem as HubViewModel;
+
+                Setup = true;
+            });
         }
+
+        /// <summary>
+        /// Selects a grace in the list without making it the last grace rested at, whatever the quick select
+        /// option says. For selections the tool makes itself.
+        /// </summary>
+        private void SelectWithoutSetting(GraceViewModel? grace)
+        {
+            _selecting = true;
+            try
+            {
+                SelectedGraceViewModel = grace;
+            }
+            finally
+            {
+                _selecting = false;
+            }
+        }
+
+        private bool _selecting;
 
         private bool _quickSelectBonfire;
 
@@ -203,9 +235,9 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         }
 
 
-        private GraceViewModel _selectedGraceViewModel;
+        private GraceViewModel? _selectedGraceViewModel;
 
-        public GraceViewModel SelectedGraceViewModel
+        public GraceViewModel? SelectedGraceViewModel
         {
             get => _selectedGraceViewModel;
             set
@@ -215,14 +247,21 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                     return;
                 }
 
-                Hook.LastGrace = SelectedGraceViewModel.EntityID + 1000;
+                // Nothing is selected while the search matches nothing, and nothing is written to a game
+                // that has no character loaded
+                if (value == null || _selecting || !Hook.Setup || !Hook.Loaded)
+                {
+                    return;
+                }
+
+                Hook.LastGrace = value.EntityID + 1000;
                 //LastGraceViewModel = SelectedGraceViewModel;
             }
         }
 
-        private HubViewModel _selectedHubViewModel;
+        private HubViewModel? _selectedHubViewModel;
 
-        public HubViewModel SelectedHubViewModel
+        public HubViewModel? SelectedHubViewModel
         {
             get => _selectedHubViewModel;
             set => SetField(ref _selectedHubViewModel, value);
@@ -242,6 +281,19 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
 
                 GraceCollectionView.Refresh();
                 HubCollectionView.Refresh();
+
+                // What was selected can be hidden now
+                if (SelectedGraceViewModel == null && !GraceCollectionView.IsEmpty)
+                {
+                    GraceCollectionView.MoveCurrentToFirst();
+                    SelectWithoutSetting(GraceCollectionView.CurrentItem as GraceViewModel);
+                }
+
+                if (SelectedHubViewModel == null && !HubCollectionView.IsEmpty)
+                {
+                    HubCollectionView.MoveCurrentToFirst();
+                    SelectedHubViewModel = HubCollectionView.CurrentItem as HubViewModel;
+                }
             }
         }
 
@@ -267,7 +319,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 }
 
                 GraceCollectionView.MoveCurrentToFirst();
-                SelectedGraceViewModel = (GraceViewModel)GraceCollectionView.CurrentItem;
+                SelectedGraceViewModel = GraceCollectionView.CurrentItem as GraceViewModel;
             }
         }
 
@@ -306,7 +358,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 }
 
                 HubCollectionView.MoveCurrentToFirst();
-                SelectedHubViewModel = (HubViewModel)HubCollectionView.CurrentItem;
+                SelectedHubViewModel = HubCollectionView.CurrentItem as HubViewModel;
                 return;
             }
         }

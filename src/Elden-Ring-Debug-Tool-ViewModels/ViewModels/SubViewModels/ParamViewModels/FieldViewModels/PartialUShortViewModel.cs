@@ -21,10 +21,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 if (ParamViewerViewModel.SelectedRow == null)
                     return null;
 
-                ushort val = BitConverter.ToUInt16(Param.Bytes, Offset);
-                val <<= (_typeSize - _width - _bitPosition);
-                val >>= 8 - _width;
-                return val;
+                return (ushort)((BitConverter.ToUInt16(Param.Bytes, Offset) >> _bitPosition) & _maxValue);
             }
             set
             {
@@ -38,7 +35,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 }
 
                 ushort mask = (ushort)(_maxValue << _bitPosition);
-                ushort oldVal = Param.Bytes[Offset];
+                ushort oldVal = BitConverter.ToUInt16(Param.Bytes, Offset);
                 ushort val = (ushort)(oldVal & ~mask);
                 val |= (ushort)(value.Value << _bitPosition);
 
@@ -52,7 +49,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
             _partialUShortField = partialUShortField;
             _maxValue = (ushort)((1 << _width) - 1);
             MinValue = byte.MinValue;
-            paramViewerViewModel.PropertyChanged += ParamViewerViewModel_PropertyChanged;
+            System.ComponentModel.PropertyChangedEventManager.AddHandler(paramViewerViewModel, ParamViewerViewModel_PropertyChanged, string.Empty);
         }
         private void ParamViewerViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)
         {

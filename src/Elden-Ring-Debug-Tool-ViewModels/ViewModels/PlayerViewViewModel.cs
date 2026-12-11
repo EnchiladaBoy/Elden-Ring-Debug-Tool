@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
 {
-    [Description("Target View")]
+    [Description("Player View")]
     public class PlayerViewViewModel : ViewModelBase
     {
         internal ErdHook Hook { get; private set; }
@@ -20,8 +20,6 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
         public void InitViewModel(ErdHook hook)
         {
             Hook = hook;
-            if (Hook.PlayerIns.Resolve() != IntPtr.Zero)
-                PlayerIns = new EnemyViewModel(new Enemy(Hook.PlayerIns, Hook));
         }
 
         private bool _reading = false;
@@ -29,52 +27,50 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
         public void UpdateViewModel()
         {
             _reading = true;
-            if (PlayerIns == null && Hook.PlayerIns.Resolve() != IntPtr.Zero)
-                PlayerIns = new EnemyViewModel(new Enemy(Hook.PlayerIns, Hook));
+            try
+            {
+                if (PlayerIns == null && Hook.PlayerIns.Resolve() != IntPtr.Zero)
+                    PlayerIns = new EnemyViewModel(new Enemy(Hook.PlayerIns, Hook));
 
-            if (PlayerIns == null) return;
+                if (PlayerIns == null) return;
 
-            // if (PlayerIns?.Hp == 0)
-            // {
-            //     PlayerIns = null;
-            //     LockHp = false;
-            //     LockFp = false;
-            //     LockStam = false;
-            //     LockTarget = false;
-            // }
-
-            //if (Hook.CurrentTargetHandle != -1 && Hook.CurrentTargetHandle != PlayerIns?.Handle && !LockTarget)
-            //{
-            //    Enemy enemy = Hook.GetTarget();
-
-            //    if (enemy != null)
-            //        PlayerIns = new EnemyViewModel(enemy);
-            //}
-
-            Name = Hook.Name;
-            PlayerIns.UpdateEnemy();
+                Name = Hook.Name;
+                PlayerIns.UpdateEnemy();
+            }
+            finally
+            {
+                _reading = false;
+            }
 
             if (LockHp) PlayerIns.Hp = _lockHpValue;
-
             if (LockFp) PlayerIns.Fp = _lockFpValue;
-
             if (LockStam) PlayerIns.Stamina = _lockStamValue;
-
             if (LockTeam) PlayerIns.TeamType = _lockTeamValue;
-
             if (LockChr) PlayerIns.ChrType = _lockChrValue;
-            
+        }
+
+        /// <summary>
+        /// Called when the character is unloaded or the game closes. Locks must not carry over to the next
+        /// character that is loaded.
+        /// </summary>
+        public void ResetViewModel()
+        {
+            LockHp = false;
+            LockFp = false;
+            LockStam = false;
+            LockTeam = false;
+            LockChr = false;
+            PlayerIns = null;
+
+            _reading = true;
+            Name = string.Empty;
             _reading = false;
         }
 
-        private bool _lockTarget;
-        public bool LockTarget { get => _lockTarget; set => SetField(ref _lockTarget, value); }
-
-        private EnemyViewModel _playerIns;
+        private EnemyViewModel? _playerIns;
         public EnemyViewModel? PlayerIns { get => _playerIns; set => SetField(ref _playerIns, value); }
 
-        private string _name;
-
+        private string _name = string.Empty;
         public string Name
         {
             get => _name;
@@ -82,87 +78,105 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
             {
                 if (SetField(ref _name, value))
                 {
-                    if (_reading)
+                    if (_reading || PlayerIns == null)
                         return;
-                    
                     Hook.Name = Name;
                 }
             }
         }
 
         private int _lockHpValue { get; set; }
-
         private bool _lockHp;
-
         public bool LockHp
         {
             get => _lockHp;
             set
             {
-                if (SetField(ref _lockHp, value))
+                // Nothing to lock without a character: locking would pin the value to 0 when one is loaded
+                if (value && PlayerIns == null)
                 {
-                    if (value) _lockHpValue = PlayerIns.Hp;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockHp, value) && value)
+                    _lockHpValue = PlayerIns!.Hp;
             }
         }
 
         private int _lockFpValue { get; set; }
         private bool _lockFp;
-
         public bool LockFp
         {
             get => _lockFp;
             set
             {
-                if (SetField(ref _lockFp, value))
+                // Nothing to lock without a character: locking would pin the value to 0 when one is loaded
+                if (value && PlayerIns == null)
                 {
-                    if (value) _lockFpValue = PlayerIns.Fp;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockFp, value) && value)
+                    _lockFpValue = PlayerIns!.Fp;
             }
         }
 
         private int _lockStamValue { get; set; }
         private bool _lockStam;
-
         public bool LockStam
         {
             get => _lockStam;
             set
             {
-                if (SetField(ref _lockStam, value))
+                // Nothing to lock without a character: locking would pin the value to 0 when one is loaded
+                if (value && PlayerIns == null)
                 {
-                    if (value) _lockStamValue = PlayerIns.Stamina;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockStam, value) && value)
+                    _lockStamValue = PlayerIns!.Stamina;
             }
         }
 
         private byte _lockTeamValue { get; set; }
         private bool _lockTeamBool;
-
         public bool LockTeam
         {
             get => _lockTeamBool;
             set
             {
-                if (SetField(ref _lockTeamBool, value))
+                // Nothing to lock without a character: locking would pin the value to 0 when one is loaded
+                if (value && PlayerIns == null)
                 {
-                    if (value) _lockTeamValue = PlayerIns.TeamType;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockTeamBool, value) && value)
+                    _lockTeamValue = PlayerIns!.TeamType;
             }
         }
 
         private int _lockChrValue { get; set; }
         private bool _lockChrBool;
-
         public bool LockChr
         {
             get => _lockChrBool;
             set
             {
-                if (SetField(ref _lockChrBool, value))
+                // Nothing to lock without a character: locking would pin the value to 0 when one is loaded
+                if (value && PlayerIns == null)
                 {
-                    if (value) _lockChrValue = PlayerIns.ChrType;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockChrBool, value) && value)
+                    _lockChrValue = PlayerIns!.ChrType;
             }
         }
     }

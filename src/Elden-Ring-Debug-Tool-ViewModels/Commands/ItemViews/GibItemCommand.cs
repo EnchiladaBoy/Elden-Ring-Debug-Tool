@@ -39,7 +39,9 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
             if (_itemGibViewModel.SelectedItem == null)
                 throw new NullReferenceException("Selected Item cannot be null when trying to spawn items.");
 
-            if (!(parameter is IList iList))
+            // A hotkey runs the command without the list of selected items
+            IList iList = parameter as IList ?? new List<ItemViewModel> { _itemGibViewModel.SelectedItem };
+            if (iList.Count == 0)
                 return;
 
             _itemGibViewModel._cts = new CancellationTokenSource();
@@ -85,7 +87,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
         {
             bool max = _itemGibViewModel.Max;
             int upgradeLevel = _itemGibViewModel.UpgradeLevel;
-            int quantityValue = _itemGibViewModel.MaxQuantity;
+            int quantityValue = _itemGibViewModel.Quantity;
             GemViewModel? selectedGem = _itemGibViewModel.SelectedGem;
             Infusion? selectedInfusion = _itemGibViewModel.SelectedInfusion;
 

@@ -87,13 +87,18 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 ? gestures.Find((g) => g.Id == 116)
                 : gestures.Find((g) => g.Id == 113));
 
-            foreach (Gesture gesture in gestures)
+            // The list is bound to the view, so it is filled on its thread
+            System.Windows.Application.Current.Dispatcher.Invoke(() =>
             {
-                Gestures.Add(new GestureViewModel(gesture));
-            }
-            Setup = true;
-            GestureCollectionView = CollectionViewSource.GetDefaultView(Gestures);
-            GestureCollectionView.Filter += FilerGestures;
+                foreach (Gesture gesture in gestures)
+                {
+                    Gestures.Add(new GestureViewModel(gesture));
+                }
+
+                GestureCollectionView = CollectionViewSource.GetDefaultView(Gestures);
+                GestureCollectionView.Filter = FilerGestures;
+                Setup = true;
+            });
         }     
         
         private string _gestureFilter = string.Empty;

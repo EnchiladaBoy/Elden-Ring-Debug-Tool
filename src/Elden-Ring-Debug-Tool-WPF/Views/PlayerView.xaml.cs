@@ -29,13 +29,12 @@ namespace Elden_Ring_Debug_Tool_WPF.Views
         {
             Label label = sender as Label;
 
-            if (label == null || string.IsNullOrWhiteSpace(label.Content.ToString()))
+            string? text = label?.Content?.ToString();
+            if (string.IsNullOrWhiteSpace(text))
                 return;
-
             try
             {
-                Clipboard.SetText(label.Content.ToString());
-
+                Clipboard.SetText(text);
             }
             catch (System.Exception)
             {

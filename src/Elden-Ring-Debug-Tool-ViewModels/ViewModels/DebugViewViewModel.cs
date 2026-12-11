@@ -88,7 +88,18 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
 
         private void Hook_OnUnhooked(object? sender, PropertyHook.PHEventArgs e)
         {
-            Setup = false;
+            // Setup refreshes the list, which belongs to the thread of the view
+            System.Windows.Application.Current?.Dispatcher.BeginInvoke(() =>
+            {
+                Setup = false;
+
+                // The patches went with the game, a new game starts without them
+                foreach (HotKeyViewModel command in DebugCommands)
+                {
+                    if (command.ToggleableCommand != null)
+                        command.ToggleableCommand.State = false;
+                }
+            });
         }
 
         public void Dispose()

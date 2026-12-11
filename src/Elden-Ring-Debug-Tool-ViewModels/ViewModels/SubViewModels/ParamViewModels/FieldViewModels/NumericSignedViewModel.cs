@@ -75,7 +75,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                     throw new Exception("Signed 'Type' not found Exception");
             }
 
-            paramViewerViewModel.PropertyChanged += ParamViewerViewModel_PropertyChanged;
+            System.ComponentModel.PropertyChangedEventManager.AddHandler(paramViewerViewModel, ParamViewerViewModel_PropertyChanged, string.Empty);
         }
 
         private void ParamViewerViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)

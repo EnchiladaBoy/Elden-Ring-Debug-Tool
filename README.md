@@ -1,9 +1,17 @@
 # Elden-Ring-Debug-Tool
 A tool for testing and debugging mods in Elden Ring  
 
-![build](https://github.com/Nordgaren/Elden-Ring-Debug-Tool/actions/workflows/build.yml/badge.svg) 
-![github__version](https://img.shields.io/github/v/release/Nordgaren/Elden-Ring-Debug-Tool)
-[![GitHub all releases](https://img.shields.io/github/downloads/Nordgaren/Elden-Ring-Debug-Tool/total)](https://github.com/Nordgaren/Elden-Ring-Debug-Tool/releases/latest)
+## About this fork
+This is a fork of [Nordgaren's Elden Ring Debug Tool](https://github.com/Nordgaren/Elden-Ring-Debug-Tool). It adds, on top of the original:
+
+* Support for game version 1.17.x (eldenring.exe 2.7.2.0, regulation 1.17.3), with Shadow of the Erdtree items in the normal item categories
+* Deleting items and changing quantities in the Inventory panel, for carried items and the storage box
+* A new dark and gold look for the whole tool
+* A round of bug fixes, listed in the change log under **Fork 0.8.6.5**
+
+The fork is based on the original's `main` branch without its unfinished live-param and Face Data work, which did not build. The hook library is the `src/Erd-Tools` submodule. The fork needs its own `er-1.17` branch of Erd-Tools, which the original [Erd-Tools](https://github.com/Nordgaren/Erd-Tools) repository does not have.
+
+Everything below this section is the original README, updated where the fork changed something.
  
 # WARNING  
 Backup your saves before using this tool, and restore the backups before going online. Using this tool to skip around the game (for example going to the madness grace before talking to melina or killing margit) will cause you to get banned!  
@@ -19,9 +27,11 @@ Disable EAC to use this tool. You will need to use something like [Luke Yui's Of
 * Launch Elden Ring and get on one of your characters
 * Launch Elden Ring Debug Tool.  
 * Go to "Settings" and select "Spawn Untradeable"  
-* Go to "Inventory" tab. You can select a category and search for the item that way, or you can check "Search All" by the search bar and search for the item that way.  
+* Go to "Inventory" tab. You can select a category and search for the item that way, or you can check "All categories" by the search bar and search for the item that way.  
 * Select an item in the listbox and hit create on the item you want to spawn. The "Ash" combobox will only be avaiable on weapons that can equip ashes.  
 * If the tool doesn't connect, you may have to run it as administrator before it can see the Elden Ring process.  
+* The right half of the "Inventory" tab lists what you carry. "Storage Box" switches the list to the chest at a site of grace. Select a row to change its quantity (goods and ammunition) or select one or more rows and press "Delete Selected". Deleting asks first and cannot be undone. Have your character loaded and no menu open.  
+* In the "HotKey" tab, click a box in the Hotkey column and press a key to bind it; Escape removes it. Hotkeys are saved, and only taken from Windows while the game has the focus and a character is loaded.  
 * **SEAMLESS COOP ITEM CATEGORY**: Inside the Elden Ring Debug Tool folder is a Resources folder. In `Resources/ItemCategories.txt` and remove the two slashes from start of `//0x40000000 false Items/Goods/SeamlessCoop.txt Seamless Coop` (line 10). This will load the Seamless Coop items the next time the debug tool is started.  
 * After re-launching the program,iIn the "Inventory" tab, there will now be a category called "Seamless Coop". This will give you a selection of the four items added by the Seamless Coop mod. Click the item you wish to create and hit the "Create" button.
 
@@ -30,7 +40,9 @@ These are resource folders that expand the tool to work with overhauls, like Con
 * [Convergence](https://www.nexusmods.com/eldenring/mods/3521) expansion by [Oravex02](https://www.nexusmods.com/eldenring/users/140263078)
 
 ## Known Issues  
-* Hotkeys don't save between sessions at this moment. They will Soon™  
+* The fork's changes were tested outside the game (see the change log). Back up your save before using the inventory buttons for the first time.  
+* The tool looks for updates in the original repository, so it reports this build as newer than the latest release.  
+* The build workflows in `.github/workflows` are the original's and have not been run for the fork.  
 
 ## Installing  
 * Extract contents of zip archive to it's own folder. You may have to run as admin if Elden Ring Debug Tool crashes  
@@ -40,6 +52,10 @@ To publish final output, run this command in the `Elden-Ring-Debug-Tool\` direct
 ```
 dotnet publish '.\src\Elden-Ring-Debug-Tool-WPF\Elden-Ring-Debug-Tool-WPF.csproj' -c Release /p:PublishProfile=FolderProfile
 ```
+
+Building on Linux works with the .NET SDK and `-p:EnableWindowsTargeting=true`, except for the `net461` PropertyHook project, which needs the .NET Framework reference assemblies.
+
+The assembly stubs in `src/Erd-Tools/src/Erd-Tools/Assembly` are assembled at run time. The assembler loses instructions when a listing has comments and Unix line endings, so the tool strips comments and normalises line endings before it assembles one (`ErdHook.PrepareAsm`). A checkout with either kind of line ending gives the same result.
 
 ## Advanced Usage
 * For a param to load there has to be both a def in `Resources/Params/Defs` and a definition in on of the files in `Resources/Params/Pointers`  
@@ -69,6 +85,63 @@ dotnet publish '.\src\Elden-Ring-Debug-Tool-WPF\Elden-Ring-Debug-Tool-WPF.csproj
 **[wulf2k](https://github.com/Wulf2k)** Original author of the target script and various other contributions  
 
 # Change Log 
+### Fork 0.8.6.5
+New look:
+
+* Dark panels with gold lines and serif type for every panel, the window frame, menus, dock tabs, tooltips and message windows. It is drawn in XAML with fonts that come with Windows; nothing is taken from the game's files.  
+
+* Player and Target panels show HP, FP, stamina, status build-up and stance as bars, and are greyed out while there is no character or no target.  
+
+* The panels in the "Panels" menu have their names, and every list has a search box that says what it searches.  
+
+Inventory:
+
+* Change the quantity of a stack, and delete items, for carried items and for the storage box. Both go through the game's own inventory functions. Unarmed and the empty armor pieces cannot be deleted.  
+
+Fixes:
+
+* Hotkeys are saved between sessions.  
+
+* Hotkeys were kept from every other program for as long as the tool ran. They are now released when the game loses the focus, unloads the character or closes.  
+
+* Binding Backspace, Delete, F10 or Alt to a hotkey crashed the tool or did nothing; unbinding a key and pressing it afterwards crashed it. Typing in a hotkey box no longer crashes.  
+
+* The "Gib Item" hotkey did nothing.  
+
+* An error in one button or value no longer closes the tool. It is written to `log-<date>.txt` next to the exe and shown once. Errors in the update loop were silently swallowed and are logged now, and one panel failing no longer stops the others from updating.  
+
+* If the tool attached to the game but could not read it (for example after a game patch), it closed without a word. It now says what went wrong.  
+
+* Closing the game left the last character's values on screen with the locks still on; locking a value with no character loaded crashed. Panels are cleared, and locks refuse to turn on without a character or target.  
+
+* Starting the game a second time while the tool was open filled the grace list twice and could crash. An empty search in the grace lists crashed when a button was pressed.  
+
+* "Warp to last grace" passed the wrong ID.  
+
+* Param editor: bit fields in the second to fourth byte of a field changed the wrong bit, and changing any bit zeroed the byte after it in the tool's copy. Fields that are part of a 16 or 32 bit number showed and wrote wrong values. Wide strings were cut in half.  
+
+* "Reset Param" wrote back the edited values instead of the original ones, so it did nothing.  
+
+* Creating several items at once ignored the quantity. With "Restrict" off the quantity box allowed 2147483647.  
+
+* Stamina of a target could not be set.  
+
+* The load timeout setting was not used. Settings are saved when they change, and the settings file and log are kept next to the exe whatever folder the tool is started from. Logs older than a week are removed.  
+
+* The update check compares versions correctly when a release has a three part number, and no longer shows a message box when GitHub cannot be reached.  
+
+* Assembly stubs lost instructions in a build made from a checkout with Unix line endings (see Building).  
+
+How this was tested: built on Linux and run under Wine. Every panel was opened; hotkey binding, saving and reloading were clicked through. The inventory buttons were run against a stand-in process laid out like the game's inventory, which checked that the right game function is called with the right arguments for carried and stored items (54 checks). None of it has been run in the game itself.  
+
+### Fork 0.8.6.4
+* Inventory tab: Set Quantity and Delete Selected.  
+
+### Fork 0.8.6.3
+* Updated AoBs, offsets, param definitions and row names for game version 1.17.x (regulation 1.17.3).  
+
+* Shadow of the Erdtree items are in the normal item categories, and items missing from the lists were added.  
+
 ### Beta 0.8.6.2
 * Added Gestures tab  
 

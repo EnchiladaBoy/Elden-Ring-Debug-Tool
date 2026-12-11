@@ -1,58 +1,63 @@
 ﻿<UserControl x:Class="Elden_Ring_Debug_Tool_WPF.Views.GestureView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"              
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit"
              xmlns:vm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
              xmlns:svm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
-             xmlns:local="clr-namespace:Elden_Ring_Debug_Tool_WPF.Views"
-             xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit"
-             xmlns:controls="clr-namespace:Elden_Ring_Debug_Tool_WPF.Controls"
-             mc:Ignorable="d" 
-             d:DesignHeight="600" d:DesignWidth="800" Background="{StaticResource Background}" DataContextChanged="OnDataContextChanged"
+             mc:Ignorable="d"
+             d:DesignHeight="600" d:DesignWidth="800" Background="{StaticResource Background}"
+             DataContextChanged="OnDataContextChanged"
              d:DataContext="{d:DesignInstance vm:GestureViewViewModel, IsDesignTimeCreatable=True}">
-        <Grid>
-            <Grid.RowDefinitions>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="*"/>
-            </Grid.RowDefinitions>
-            <Label Content="Gestures" HorizontalAlignment="Center" Grid.Row="0"/>
-            <Grid HorizontalAlignment="Center" Margin="0,0,0,0" Grid.Row="1">
-                <wpfTool:AutoSelectTextBox Height="20" AutoSelectBehavior="OnFocus" Width="300" Text="{Binding GestureFilter, UpdateSourceTrigger=PropertyChanged}"/>
-                <Label Foreground="LightSlateGray" Content="Search..." IsEnabled="False" Margin="5,0,0,0" IsHitTestVisible="False"
-                       Visibility="{Binding GestureFilter, Converter={StaticResource ResourceKey=StringToVisibilityConverter}}"/>
-            </Grid>
-            <ItemsControl ItemsSource="{Binding GestureCollectionView}" Margin="25,0,25,10" Grid.Row="2">
+    <Grid Margin="8,0,8,6" MaxWidth="560">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Style="{StaticResource TitleStyle}" Text="Gestures"/>
+            <Separator Style="{StaticResource OrnamentSeparator}"/>
+        </StackPanel>
+        <Grid Grid.Row="1" Margin="0,0,0,4">
+            <wpfTool:AutoSelectTextBox AutoSelectBehavior="OnFocus" TextAlignment="Center"
+                                       Text="{Binding GestureFilter, UpdateSourceTrigger=PropertyChanged}"/>
+            <TextBlock Text="Search gestures" Style="{StaticResource WatermarkStyle}"
+                       Visibility="{Binding GestureFilter, Converter={StaticResource StringToVisibilityConverter}}"/>
+        </Grid>
+        <Border Grid.Row="2" BorderBrush="{StaticResource LineBrush}" BorderThickness="1"
+                Background="{StaticResource InkBrush}">
+            <ItemsControl ItemsSource="{Binding GestureCollectionView}" AlternationCount="2">
                 <ItemsControl.Template>
                     <ControlTemplate>
-                        <ScrollViewer x:Name="ScrollViewer" Padding="{TemplateBinding Padding}" VerticalScrollBarVisibility="Auto">
-                            <ItemsPresenter />
+                        <ScrollViewer x:Name="ScrollViewer" Padding="{TemplateBinding Padding}"
+                                      VerticalScrollBarVisibility="Auto">
+                            <ItemsPresenter/>
                         </ScrollViewer>
                     </ControlTemplate>
                 </ItemsControl.Template>
                 <ItemsControl.ItemTemplate>
                     <DataTemplate>
-                        <Grid>
+                        <Grid x:Name="Row" Background="Transparent">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
-                                <ColumnDefinition Width="200"/>
                                 <ColumnDefinition Width="Auto"/>
-                                <ColumnDefinition Width="Auto"/>
-                                <ColumnDefinition Width="Auto"/>
-                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
-                            <Label Content="{Binding Name}" Grid.Column="1" />
-                            <ToggleButton Grid.Column="2" Height="25" Width="25" Style="{StaticResource ToggleButtonPower}" 
-                                          Background="{Binding Background, RelativeSource={RelativeSource AncestorType=UserControl}}" 
-                                          IsChecked="{Binding Enabled}" Command="{Binding DataContext.SetGestureCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=UserControl}}"
-                                          CommandParameter="{Binding}"/>
+                            <Label Content="{Binding Name}" Margin="6,1,0,1"/>
+                            <ToggleButton Grid.Column="1" Height="24" Width="28" Margin="0,0,10,0"
+                                          Style="{StaticResource ToggleButtonPower}" IsChecked="{Binding Enabled}"
+                                          Command="{Binding DataContext.SetGestureCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=UserControl}}"
+                                          CommandParameter="{Binding}" ToolTip="Unlocked or locked. Click to change."/>
                         </Grid>
-
+                        <DataTemplate.Triggers>
+                            <Trigger Property="ItemsControl.AlternationIndex" Value="1">
+                                <Setter TargetName="Row" Property="Background" Value="{StaticResource BackgroundAlt}"/>
+                            </Trigger>
+                        </DataTemplate.Triggers>
                     </DataTemplate>
                 </ItemsControl.ItemTemplate>
-
             </ItemsControl>
-
-        </Grid>
+        </Border>
+    </Grid>
 </UserControl>

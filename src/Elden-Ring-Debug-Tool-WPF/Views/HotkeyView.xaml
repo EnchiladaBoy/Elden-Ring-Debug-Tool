@@ -1,147 +1,112 @@
 ﻿<UserControl x:Class="Elden_Ring_Debug_Tool_WPF.Views.HotKeyView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
-             xmlns:local="clr-namespace:Elden_Ring_Debug_Tool_WPF.Views" 
-             xmlns:dts="clr-namespace:Elden_Ring_Debug_Tool_WPF.DataTemplateSelectors"
-             xmlns:vm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels" 
-             xmlns:svm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels" 
-             xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit" 
-             xmlns:controls="clr-namespace:Elden_Ring_Debug_Tool_WPF.Controls"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit"
+             xmlns:vm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
+             xmlns:svm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
              mc:Ignorable="d"
-             d:DesignHeight="600" d:DesignWidth="400" Background="{StaticResource Background}" DataContextChanged="OnDataContextChanged"
+             d:DesignHeight="600" d:DesignWidth="400" Background="{StaticResource Background}"
+             DataContextChanged="OnDataContextChanged"
              d:DataContext="{d:DesignInstance vm:HotKeyViewViewModel, IsDesignTimeCreatable=True}">
-
-    <UserControl.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary>
-                    <DataTemplate x:Key="StackPanelTemplate">
-                        <StackPanel>
-                        </StackPanel>
-                    </DataTemplate>
-                </ResourceDictionary>
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
-    </UserControl.Resources>
-    
-
-    <Grid>
+    <Grid Margin="8,0,8,6">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-        <StackPanel Grid.Row="0" Margin="0,10,0,0">
-            <Separator Visibility="Hidden"/>
-            <CheckBox Content="Enable HotKeys" IsChecked="{Binding EnableHotKeys}"/>
-            <Separator Visibility="Hidden"/>
-            <!--<CheckBox Content="Handle HotKeys" x:Name="cbxHandleHotKeys"/>-->
-            <Separator Visibility="Hidden"/>
-            <Separator Margin="0,10,0,10"/>
-            <Label Content="HotKeys"/>
-            <Grid>
-                <wpfTool:AutoSelectTextBox Height="20" Text="{Binding HotKeyFilter, UpdateSourceTrigger=PropertyChanged}" AutoSelectBehavior="OnFocus" TextAlignment="Center"/>
-                <Label Foreground="LightSlateGray" Content="Search..." IsEnabled="False" Margin="5,0,0,0" IsHitTestVisible="False"
-                           Visibility="{Binding HotKeyFilter, Converter={StaticResource ResourceKey=StringToVisibilityConverter}}" HorizontalContentAlignment="Center"/>
+        <StackPanel>
+            <TextBlock Style="{StaticResource TitleStyle}" Text="Hotkeys"/>
+            <Separator Style="{StaticResource OrnamentSeparator}"/>
+            <Grid Margin="0,0,0,4">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <wpfTool:AutoSelectTextBox Text="{Binding HotKeyFilter, UpdateSourceTrigger=PropertyChanged}"
+                                           AutoSelectBehavior="OnFocus" TextAlignment="Center"/>
+                <TextBlock Text="Search commands" Style="{StaticResource WatermarkStyle}"
+                           Visibility="{Binding HotKeyFilter, Converter={StaticResource StringToVisibilityConverter}}"/>
+                <CheckBox Grid.Column="1" Content="Enable hotkeys" IsChecked="{Binding EnableHotKeys}"
+                          Margin="12,0,2,0" VerticalAlignment="Center"
+                          ToolTip="Hotkeys work while the game window has the focus"/>
             </Grid>
-
         </StackPanel>
-            <ScrollViewer Grid.Row="1"  CanContentScroll="False" >
-            <StackPanel>
-
-                <DataGrid x:Name="DG" ItemsSource="{Binding HotKeyCollectionView}" Grid.Row="2" Grid.Column="2" AutoGenerateColumns="False" RowDetailsVisibilityMode="Visible"
-                          d:DataContext="{d:DesignInstance svm:HotKeyViewModel, IsDesignTimeCreatable=True}" LoadingRowDetails="DG_LoadingRowDetails"
-                          HorizontalScrollBarVisibility="Visible" CanUserAddRows="False">
-                    <DataGrid.GroupStyle>
-                        <GroupStyle>
-                            <GroupStyle.ContainerStyle>
-                                <Style TargetType="{x:Type GroupItem}">
-                                    <Setter Property="Template">
-                                        <Setter.Value>
-                                            <ControlTemplate TargetType="{x:Type GroupItem}">
-                                                <StackPanel>
-                                                    <Border BorderThickness="1" Height="23" Background="{StaticResource BackgroundAlt}"  BorderBrush="Black"  >
-
-                                                        <StackPanel Orientation="Horizontal" Margin="10,0,0,0">
-                                                                <TextBlock Text="{Binding Name}" FontSize="11" FontWeight="Bold" />
-                                                            <TextBlock Text="{Binding ItemCount, StringFormat=Count: {0}}" Margin="30,0,0,0" FontSize="11" FontWeight="Bold"  />
-                                                            </StackPanel>
-                                                        </Border>
-
-                                                    <ItemsPresenter />
-
+        <DataGrid x:Name="DG" Grid.Row="1" ItemsSource="{Binding HotKeyCollectionView}" AutoGenerateColumns="False"
+                  RowDetailsVisibilityMode="Visible" LoadingRowDetails="DG_LoadingRowDetails"
+                  HorizontalScrollBarVisibility="Auto" ScrollViewer.CanContentScroll="False"
+                  CanUserAddRows="False" CanUserDeleteRows="False" SelectionMode="Single"
+                  d:DataContext="{d:DesignInstance svm:HotKeyViewModel, IsDesignTimeCreatable=True}">
+            <DataGrid.GroupStyle>
+                <GroupStyle>
+                    <GroupStyle.ContainerStyle>
+                        <Style TargetType="{x:Type GroupItem}">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="{x:Type GroupItem}">
+                                        <StackPanel>
+                                            <Border Background="{StaticResource HeaderBandBrush}"
+                                                    BorderBrush="{StaticResource LineBrush}" BorderThickness="0,1,0,1"
+                                                    Padding="10,4">
+                                                <StackPanel Orientation="Horizontal">
+                                                    <TextBlock Text="{Binding Name}" Foreground="{StaticResource GoldBrush}"
+                                                               FontFamily="{StaticResource TitleFont}"
+                                                               FontSize="{StaticResource SubtitleFontSize}"/>
+                                                    <TextBlock Text="{Binding ItemCount}" Margin="12,0,0,0"
+                                                               VerticalAlignment="Center"
+                                                               Foreground="{StaticResource TextOffBrush}"/>
                                                 </StackPanel>
-                                            </ControlTemplate>
-                                        </Setter.Value>
-                                    </Setter>
-                                </Style>
-                            </GroupStyle.ContainerStyle>
-                        </GroupStyle>
-                    </DataGrid.GroupStyle>
-                    <DataGrid.Resources>
-                        <Style TargetType="{x:Type DataGrid}">
-                            <Setter Property="Background" Value="Transparent"/>
-                            <Setter Property="Foreground" Value="{StaticResource Foreground}"/>
+                                            </Border>
+                                            <ItemsPresenter/>
+                                        </StackPanel>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
                         </Style>
-                        <Style TargetType="{x:Type DataGridRow}">
-                            <Setter Property="Background" Value="Transparent"/>
-                            <Setter Property="Foreground" Value="{StaticResource Foreground}"/>
-                        </Style>
-                        <Style TargetType="{x:Type DataGridRowHeader}">
-                            <Setter Property="Background" Value="Transparent"/>
-                            <Setter Property="Foreground" Value="{StaticResource Foreground}"/>
-                        </Style>
-                        <Style TargetType="{x:Type DataGridColumnHeader}">
-                            <Setter Property="Background" Value="{StaticResource Background}"/>
-                            <Setter Property="Foreground" Value="{StaticResource Foreground}"/>
-                            <Setter Property="BorderThickness" Value="1"/>
-                            <Setter Property="BorderBrush" Value="Black"/>
-                            <Setter Property="HorizontalContentAlignment" Value="Center"/>
-                        </Style>
-                    </DataGrid.Resources>
-                    <DataGrid.Columns>
-                        <DataGridTextColumn Header="Name" Binding="{Binding Name}" IsReadOnly="True" MinWidth="150" Width="*"/>
-                        <DataGridTemplateColumn Header="Toggle State" MinWidth="75" Width="Auto">
-                            <DataGridTemplateColumn.CellTemplate>
-                                <DataTemplate >
-                                    <ToggleButton Height="25" Width="25" Style="{StaticResource ToggleButtonPower}"
-                                                  Background="{Binding Background, RelativeSource={RelativeSource AncestorType=DataGridRow}}" 
-                                                  IsChecked="{Binding ToggleableCommand.State}" Command="{Binding Command}" 
-                                                  Visibility="{Binding ToggleableCommand, Converter={StaticResource NullObjectToVisibilityConverter}}" />
-                                </DataTemplate>
-                            </DataGridTemplateColumn.CellTemplate>
-                        </DataGridTemplateColumn>
-                        <DataGridTemplateColumn Header="HotKey" MinWidth="100" Width="Auto" >
-                            <DataGridTemplateColumn.CellTemplate>
-                                <DataTemplate>
-                                    <TextBox Margin="10,0,10,0" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" 
-                                             MouseEnter="TextBox_MouseEnter" MouseLeave="TextBox_MouseLeave" KeyDown="TextBox_KeyDown"
-                                             Text="{Binding Key, Converter={StaticResource KeyToStringConverter}, UpdateSourceTrigger=PropertyChanged}" />
-                                </DataTemplate>
-                            </DataGridTemplateColumn.CellTemplate>
-                        </DataGridTemplateColumn>
-                        <DataGridTemplateColumn Header="Parameters" Width="50" >
-                            <DataGridTemplateColumn.CellTemplate>
-                                <DataTemplate>
-                                    <ToggleButton Height="25" Width="25" Style="{StaticResource ToggleButtonParameters}" 
-                                                  Background="{Binding Background, RelativeSource={RelativeSource AncestorType=UserControl}}" 
-                                                  Visibility="{Binding HasDependencies, Converter={StaticResource BoolToVisibilityConverter}}"
-                                                  IsChecked="{Binding DetailsVisibility ,RelativeSource={RelativeSource AncestorType=DataGridRow}, Converter={StaticResource VisibilityToBoolConverter}}"/>
-                                </DataTemplate>
-                            </DataGridTemplateColumn.CellTemplate>
-                        </DataGridTemplateColumn>
-                            
-                    </DataGrid.Columns>
-                    <DataGrid.RowDetailsTemplate>
+                    </GroupStyle.ContainerStyle>
+                </GroupStyle>
+            </DataGrid.GroupStyle>
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Command" Binding="{Binding Name}" IsReadOnly="True" MinWidth="170"
+                                    Width="*"/>
+                <DataGridTemplateColumn Header="State" MinWidth="60" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate>
-                            <StackPanel>
-
-                            </StackPanel>
+                            <ToggleButton Height="22" Width="28" Style="{StaticResource ToggleButtonPower}"
+                                          IsChecked="{Binding ToggleableCommand.State}" Command="{Binding Command}"
+                                          Visibility="{Binding ToggleableCommand, Converter={StaticResource NullObjectToVisibilityConverter}}"
+                                          ToolTip="On or off. Click to change."/>
                         </DataTemplate>
-                    </DataGrid.RowDetailsTemplate>
-                </DataGrid>
-            </StackPanel>
-            </ScrollViewer>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Hotkey" MinWidth="120" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBox HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
+                                     IsReadOnly="True" IsReadOnlyCaretVisible="False" Cursor="Hand"
+                                     MouseEnter="TextBox_MouseEnter" MouseLeave="TextBox_MouseLeave"
+                                     PreviewKeyDown="TextBox_KeyDown"
+                                     ToolTip="Click here, then press a key to bind it. Escape removes the hotkey."
+                                     Text="{Binding Key, Converter={StaticResource KeyToStringConverter}, Mode=OneWay}"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Options" Width="70">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <ToggleButton Height="22" Width="28" Style="{StaticResource ToggleButtonParameters}"
+                                          Visibility="{Binding HasDependencies, Converter={StaticResource BoolToVisibilityConverter}}"
+                                          IsChecked="{Binding DetailsVisibility, RelativeSource={RelativeSource AncestorType=DataGridRow}, Converter={StaticResource VisibilityToBoolConverter}}"
+                                          ToolTip="Show or hide what this command uses"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+            <DataGrid.RowDetailsTemplate>
+                <DataTemplate>
+                    <StackPanel/>
+                </DataTemplate>
+            </DataGrid.RowDetailsTemplate>
+        </DataGrid>
     </Grid>
 </UserControl>

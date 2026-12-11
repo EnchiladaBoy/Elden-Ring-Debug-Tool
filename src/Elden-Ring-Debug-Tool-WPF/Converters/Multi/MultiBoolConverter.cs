@@ -8,10 +8,13 @@ namespace Elden_Ring_Debug_Tool_WPF.Converters
     {
         public object Convert(object[]? values, Type targetType, object parameter, CultureInfo culture)
         {
+            if (values == null) return false;
+
+            // A value that is not there yet (a binding that has not resolved) counts as false
             bool result = true;
             for (int i = 0; i < values.Length; i++)
             {
-                result &= (bool)values[i];
+                result &= values[i] is bool value && value;
             }
 
             return result;

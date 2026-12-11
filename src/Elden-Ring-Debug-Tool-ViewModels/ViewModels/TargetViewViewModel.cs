@@ -17,8 +17,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
 
         public TargetViewViewModel()
         {
-
         }
+
         public void InitViewModel(ErdHook hook)
         {
             Hook = hook;
@@ -28,32 +28,36 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         {
             if (TargetEnemy?.Hp == 0 || (Hook.CurrentTargetHandle == -1 && !LockTarget))
             {
-                TargetEnemy = null;
-                LockHp = false;
-                LockFp = false;
-                LockStam = false;
-                LockTarget = false;
+                ResetViewModel();
             }
 
             if (Hook.CurrentTargetHandle != -1 && Hook.CurrentTargetHandle != TargetEnemy?.Handle && !(LockTarget && TargetEnemy != null))
             {
-                
                 Enemy? enemy = Hook.GetTarget();
-            
                 if (enemy != null)
                     TargetEnemy = new EnemyViewModel(enemy);
             }
 
-            TargetEnemy?.UpdateEnemy();
+            if (TargetEnemy == null) return;
 
-            if (LockHp && TargetEnemy != null)
-                TargetEnemy.Hp = _lockHpValue;
+            TargetEnemy.UpdateEnemy();
 
-            if (LockFp && TargetEnemy != null)
-                TargetEnemy.Fp = _lockFpValue;
+            if (LockHp) TargetEnemy.Hp = _lockHpValue;
+            if (LockFp) TargetEnemy.Fp = _lockFpValue;
+            if (LockStam) TargetEnemy.Stamina = _lockStamValue;
+        }
 
-            if (LockStam && TargetEnemy != null)
-                TargetEnemy.Stamina = _lockStamValue;
+        /// <summary>
+        /// Forgets the enemy and its locks. Also called when the character is unloaded or the game closes: the
+        /// enemy is an address in the game, and nothing may be written to it once the game has let go of it.
+        /// </summary>
+        public void ResetViewModel()
+        {
+            LockHp = false;
+            LockFp = false;
+            LockStam = false;
+            LockTarget = false;
+            TargetEnemy = null;
         }
 
         private bool _lockTarget;
@@ -71,20 +75,24 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         }
 
         private int _lockHpValue { get; set; }
-
         private bool _lockHp;
         public bool LockHp
         {
             get => _lockHp;
             set
             {
-                if (SetField(ref _lockHp, value))
+                // Nothing to lock without an enemy: locking would pin the value to 0 when one is loaded
+                if (value && TargetEnemy == null)
                 {
-                    if (value)
-                        _lockHpValue = TargetEnemy.Hp;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockHp, value) && value)
+                    _lockHpValue = TargetEnemy!.Hp;
             }
         }
+
         private int _lockFpValue { get; set; }
         private bool _lockFp;
         public bool LockFp
@@ -92,11 +100,15 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             get => _lockFp;
             set
             {
-                if (SetField(ref _lockFp, value))
+                // Nothing to lock without an enemy: locking would pin the value to 0 when one is loaded
+                if (value && TargetEnemy == null)
                 {
-                    if (value)
-                        _lockFpValue = TargetEnemy.Fp;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockFp, value) && value)
+                    _lockFpValue = TargetEnemy!.Fp;
             }
         }
 
@@ -107,11 +119,15 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             get => _lockStam;
             set
             {
-                if (SetField(ref _lockStam, value))
+                // Nothing to lock without an enemy: locking would pin the value to 0 when one is loaded
+                if (value && TargetEnemy == null)
                 {
-                    if (value)
-                        _lockStamValue = TargetEnemy.Stamina;
+                    OnPropertyChanged();
+                    return;
                 }
+
+                if (SetField(ref _lockStam, value) && value)
+                    _lockStamValue = TargetEnemy!.Stamina;
             }
         }
     }

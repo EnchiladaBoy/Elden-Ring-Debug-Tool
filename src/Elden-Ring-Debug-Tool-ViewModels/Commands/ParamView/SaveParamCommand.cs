@@ -29,8 +29,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
 
             _paramViewerViewModel.Hook.SaveParam(param);
 
-            MessageBox.Show($@"{param.Name} saved to:
-            {_paramViewerViewModel.ParamSavePath}\capture\param", "Param Saved", MessageBoxButton.OK, MessageBoxImage.Information);
+            MessageBox.Show($"{param.Name} saved to:\n{_paramViewerViewModel.ParamSavePath}", "Param Saved",
+                MessageBoxButton.OK, MessageBoxImage.Information);
         }
 
         private void _paramViewerViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)

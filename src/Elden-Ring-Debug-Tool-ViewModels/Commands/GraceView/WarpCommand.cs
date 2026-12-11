@@ -26,8 +26,9 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
 
         public override void Execute(object? parameter)
         {
+            // No grace is selected while the search matches nothing
             if (!(parameter is int entityID))
-                throw new ArgumentNullException(nameof(parameter), "parameter was null. parameter must be an int");
+                return;
 
             _graceViewViewModel.Hook.Warp(entityID);
         }

@@ -151,7 +151,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _selectedItemCategory, value))
                 {
                     OnPropertyChanged(nameof(ItemsCollectionView));
-                    ItemsCollectionView.Filter += FilerItems;
+                    ItemsCollectionView.Filter = FilerItems;
                 }
             }
         }
@@ -186,7 +186,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                         SelectedGem = _gems.FirstOrDefault(x => x.SwordArtID == weapon.SwordArtId);
                     }
                     MaxQuantity = SelectedItem?.MaxQuantity ?? 1;
-                    Quantity = Max ? MaxQuantity : 1;
+                    Quantity = Max ? SelectedItem?.MaxQuantity ?? 1 : 1;
                 }
             }
         }
@@ -199,7 +199,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _max, value))
                 {
                     UpgradeLevel = Max ? MaxUpgrade : 0;
-                    Quantity = Max ? MaxQuantity : 1;
+                    Quantity = Max ? SelectedItem?.MaxQuantity ?? 1 : 1;
                 }
             }
         }
@@ -213,6 +213,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _restrict, value))
                 {
                     MaxQuantity = SelectedItem?.MaxQuantity ?? 1;
+                    if (Quantity > MaxQuantity)
+                        Quantity = MaxQuantity;
                 }
             }
         }
@@ -224,11 +226,16 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             set => SetField(ref _maxUpgrade, value);
         }
 
+        /// <summary>
+        /// The most that can be asked for when the quantity is not restricted to what the game lets you hold.
+        /// </summary>
+        private const int UnrestrictedMaxQuantity = 999;
+
         private int _maxQuantity;
         public int MaxQuantity
         {
             get => _maxQuantity;
-            set => SetField(ref _maxQuantity, Restrict ? value : int.MaxValue);
+            set => SetField(ref _maxQuantity, Restrict ? value : Math.Max(value, UnrestrictedMaxQuantity));
         }
 
         private WeaponViewModel? _selectedWeapon;

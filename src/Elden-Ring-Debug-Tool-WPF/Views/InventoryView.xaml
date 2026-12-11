@@ -3,148 +3,105 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-             xmlns:local="clr-namespace:Elden_Ring_Debug_Tool_WPF.Views"
              xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit"
              xmlns:vm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
+             xmlns:svm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
              mc:Ignorable="d"
-             d:DesignHeight="600" d:DesignWidth="400" d:Background="{StaticResource Background}"
+             d:DesignHeight="600" d:DesignWidth="450" Background="{StaticResource Background}"
              DataContextChanged="OnDataContextChanged"
              d:DataContext="{d:DesignInstance vm:InventoryViewViewModel, IsDesignTimeCreatable=True}">
-    <Grid>
+    <Grid Margin="8,0,8,6">
         <Grid.RowDefinitions>
-            <RowDefinition Height="200" />
-            <RowDefinition Height="20" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
         <StackPanel>
-            <TextBlock Style="{DynamicResource TextBlockStyle}" Text="Inventory" HorizontalAlignment="Center"
-                       FontSize="20" FontWeight="ExtraBlack" Margin="0,20,0,0" Grid.Row="0" />
+            <TextBlock Style="{StaticResource TitleStyle}" Text="Inventory"/>
+            <Separator Style="{StaticResource OrnamentSeparator}"/>
             <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                <ToggleButton HorizontalAlignment="Center" Content="Inventory" Width="70"
-                              IsChecked="{Binding ShowStorage, Converter={StaticResource ResourceKey=InverseBoolConverter}}" />
-                <ToggleButton HorizontalAlignment="Center" Content="Storage" Width="70"
-                              IsChecked="{Binding ShowStorage}" />
+                <RadioButton Style="{StaticResource {x:Type ToggleButton}}" Content="Carried" Width="100"
+                             IsChecked="{Binding ShowStorage, Converter={StaticResource InverseBoolConverter}}"
+                             ToolTip="What the character carries"/>
+                <RadioButton Style="{StaticResource {x:Type ToggleButton}}" Content="Storage Box" Width="100"
+                             Margin="-1,0,0,0" IsChecked="{Binding ShowStorage}"
+                             ToolTip="What is in the storage box at sites of grace"/>
             </StackPanel>
-            <GroupBox Header="Inventory Counts">
-                <StackPanel>
-                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                        <Label Content="Count:" FontWeight="Bold" />
-                        <Label Content="{Binding TotalInventoryEntries}" FontWeight="Bold" />
-                        <Label Content="/" FontWeight="Bold" />
-                        <Label Content="{Binding InventoryMax}" FontWeight="Bold" />
-                    </StackPanel>
-                    <Separator Visibility="Hidden" />
-                    <Grid HorizontalAlignment="Center">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="100" />
-                            <ColumnDefinition />
-                            <ColumnDefinition />
-                            <ColumnDefinition />
-                        </Grid.ColumnDefinitions>
-                        <Label Content="Normal Items:" FontWeight="Bold" Grid.Column="0" />
-                        <wpfTool:IntegerUpDown Value="{Binding InventoryCount}" FontWeight="Bold" Width="50"
-                                               Background="{StaticResource Background}"
-                                               Foreground="{StaticResource Foreground}" Grid.Column="1"
-                                               IsEnabled="{Binding SettingsViewViewModel.EditInventoryCounts}"
-                                               ShowButtonSpinner="{Binding SettingsViewViewModel.EditInventoryCounts}" />
-                        <Label Content="/" FontWeight="Bold" Grid.Column="2" />
-                        <Label Content="{Binding MaxNormalItems}" FontWeight="Bold" Grid.Column="3" />
-                    </Grid>
-                    <Separator Visibility="Hidden" />
-                    <Grid HorizontalAlignment="Center">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="94" />
-                            <ColumnDefinition />
-                            <ColumnDefinition />
-                            <ColumnDefinition />
-                        </Grid.ColumnDefinitions>
-                        <Label Content="Special Items:" FontWeight="Bold" Grid.Column="0" />
-                        <wpfTool:IntegerUpDown Value="{Binding HeldSpecialItems}" FontWeight="Bold" Width="50"
-                                               Background="{StaticResource Background}"
-                                               Foreground="{StaticResource Foreground}" Grid.Column="1"
-                                               IsEnabled="{Binding SettingsViewViewModel.EditInventoryCounts}"
-                                               ShowButtonSpinner="{Binding SettingsViewViewModel.EditInventoryCounts}" />
-                        <Label Content="/" FontWeight="Bold" Grid.Column="2" />
-                        <Label Content="{Binding MaxSpecialItems}" FontWeight="Bold" Grid.Column="3" />
-                    </Grid>
-                </StackPanel>
-
-            </GroupBox>
-
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,6,0,6">
+                <Label Content="Held" Style="{StaticResource CaptionLabel}"/>
+                <Label Content="{Binding TotalInventoryEntries}" Style="{StaticResource ValueLabel}" Padding="0,3"/>
+                <Label Content="/" Style="{StaticResource CaptionLabel}" Padding="4,3"/>
+                <Label Content="{Binding InventoryMax}" Padding="0,3"/>
+                <Label Content="Items" Style="{StaticResource CaptionLabel}" Margin="14,0,0,0"/>
+                <Label Content="{Binding InventoryCount}" Style="{StaticResource ValueLabel}" Padding="0,3"/>
+                <Label Content="/" Style="{StaticResource CaptionLabel}" Padding="4,3"/>
+                <Label Content="{Binding MaxNormalItems}" Padding="0,3"/>
+                <Label Content="Key items" Style="{StaticResource CaptionLabel}" Margin="14,0,0,0"/>
+                <wpfTool:IntegerUpDown Value="{Binding HeldSpecialItems}" Width="62" Minimum="0"
+                                       VerticalAlignment="Center"
+                                       ShowButtonSpinner="{Binding SettingsViewViewModel.EditInventoryCounts}"
+                                       ToolTip="Number of key items. It can be changed when Edit Inventory Count is on in Settings.">
+                    <wpfTool:IntegerUpDown.IsEnabled>
+                        <MultiBinding Converter="{StaticResource MultiBoolConverter}">
+                            <Binding Path="SettingsViewViewModel.EditInventoryCounts"/>
+                            <Binding Path="ShowStorage" Converter="{StaticResource InverseBoolConverter}"/>
+                        </MultiBinding>
+                    </wpfTool:IntegerUpDown.IsEnabled>
+                </wpfTool:IntegerUpDown>
+                <Label Content="/" Style="{StaticResource CaptionLabel}" Padding="4,3"/>
+                <Label Content="{Binding MaxSpecialItems}" Padding="0,3"/>
+            </StackPanel>
         </StackPanel>
-        <TextBox Text="{Binding InventoryFilter, UpdateSourceTrigger=PropertyChanged}" Grid.Row="1" Grid.Column="0"
-                 HorizontalContentAlignment="Center" />
-
-        <TextBlock Text="Search Inventory..." Grid.Row="1" Grid.Column="0" Margin="5,2" MinWidth="50"
-                   HorizontalAlignment="Center" Foreground="DarkGray"
-                   Visibility="{Binding InventoryFilter, Converter={StaticResource ResourceKey=StringToVisibilityConverter}}"
-                   IsHitTestVisible="False" />
-
-        <DataGrid ItemsSource="{Binding InventoryCollectionView}" Grid.Row="2" Grid.Column="2" SelectedItem="{Binding SelectedItem}"
-                  AutoGenerateColumns="False" HorizontalScrollBarVisibility="Visible" IsReadOnly="True"
-                  Background="{StaticResource Background}">
+        <Grid Grid.Row="1" Margin="0,0,0,4">
+            <wpfTool:AutoSelectTextBox Text="{Binding InventoryFilter, UpdateSourceTrigger=PropertyChanged}"
+                                       AutoSelectBehavior="OnFocus" TextAlignment="Center"/>
+            <TextBlock Text="Search the list by name, category or ID" Style="{StaticResource WatermarkStyle}"
+                       Visibility="{Binding InventoryFilter, Converter={StaticResource StringToVisibilityConverter}}"/>
+        </Grid>
+        <DataGrid x:Name="InventoryGrid" Grid.Row="2" ItemsSource="{Binding InventoryCollectionView}"
+                  SelectedItem="{Binding SelectedEntry}" AutoGenerateColumns="False" IsReadOnly="True"
+                  SelectionMode="Extended" SelectionUnit="FullRow" HorizontalScrollBarVisibility="Auto"
+                  CanUserAddRows="False" CanUserDeleteRows="False">
             <DataGrid.ContextMenu>
                 <ContextMenu>
-                    <MenuItem Header="Remove Item" Foreground="White" Command="{Binding RemoveItemCommand}"
-                              CommandParameter="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ContextMenu}}, Path=PlacementTarget.SelectedItem}" />
+                    <MenuItem Header="Delete selected" Command="{Binding RemoveItemCommand}"
+                              CommandParameter="{Binding PlacementTarget.SelectedItems, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ContextMenu}}}"/>
                 </ContextMenu>
             </DataGrid.ContextMenu>
-            <DataGrid.Resources>
-                <Style TargetType="{x:Type DataGrid}">
-                    <Setter Property="Background" Value="Transparent" />
-                    <Setter Property="Foreground" Value="{StaticResource Foreground}" />
-                </Style>
-                <Style TargetType="{x:Type DataGridRow}">
-                    <Setter Property="Background" Value="Transparent" />
-                    <Setter Property="Foreground" Value="{StaticResource Foreground}" />
-                </Style>
-                <Style TargetType="{x:Type DataGridRowHeader}">
-                    <Setter Property="Background" Value="Transparent" />
-                    <Setter Property="Foreground" Value="{StaticResource Foreground}" />
-                </Style>
-                <Style TargetType="{x:Type DataGridColumnHeader}">
-                    <Setter Property="Background" Value="{StaticResource Background}" />
-                    <Setter Property="Foreground" Value="{StaticResource Foreground}" />
-                    <Setter Property="BorderThickness" Value="1" />
-                    <Setter Property="BorderBrush" Value="Black" />
-                    <Setter Property="HorizontalContentAlignment" Value="Center" />
-                </Style>
-            </DataGrid.Resources>
             <DataGrid.Columns>
-                <!-- <DataGridTextColumn Header="Index" Binding="{Binding Index}" /> -->
-                <DataGridTextColumn Header="Name" Binding="{Binding Name}" />
-                <DataGridTextColumn Header="Item ID" Binding="{Binding ItemID}" />
-                <DataGridTextColumn Header="Category" Binding="{Binding Category}" MinWidth="50" />
-                <DataGridTextColumn Header="Quantity" Binding="{Binding Quantity}" MinWidth="60" />
-                <DataGridTextColumn Header="Display ID" Binding="{Binding DisplayID}" MinWidth="75" />
-                <DataGridTextColumn Header="GaItem Handle" Binding="{Binding GaItemHandle}" MinWidth="90" />
-                <DataGridTextColumn Header="Pot Type" Binding="{Binding PotType}" MinWidth="90" />
+                <DataGridTextColumn Header="Name" Binding="{Binding Name}" MinWidth="150" Width="*"/>
+                <DataGridTextColumn Header="Qty" Binding="{Binding Quantity}" MinWidth="44"/>
+                <DataGridTextColumn Header="Category" Binding="{Binding Category}" MinWidth="70"/>
+                <DataGridTextColumn Header="Item ID" Binding="{Binding ItemID}" MinWidth="70"/>
+                <DataGridTextColumn Header="Display ID" Binding="{Binding DisplayID}" MinWidth="80"/>
+                <DataGridTextColumn Header="GaItem Handle" Binding="{Binding GaItemHandle}" MinWidth="100"/>
+                <DataGridTextColumn Header="Pot Type" Binding="{Binding PotType}" MinWidth="70"/>
             </DataGrid.Columns>
         </DataGrid>
-        <StackPanel Grid.Row="3">
-            <Grid>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="Auto"/>
-                </Grid.RowDefinitions>
-            </Grid>
-            <Label Content="{Binding SelectedItem.Name}" Grid.Row="0" HorizontalAlignment="Center"></Label>
-            <Grid >
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="Auto"/>
-                    <ColumnDefinition Width="Auto"/>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="Auto"/>
-                    <ColumnDefinition Width="*"/>
-                </Grid.ColumnDefinitions>
-                <CheckBox Content="Selected" VerticalAlignment="Center" FlowDirection="RightToLeft" />
-                <Label Content="Item Id:" VerticalAlignment="Center" Grid.Column="1"/>
-                <TextBox Text="{Binding SelectedItem.ItemID}" TextAlignment="Center" Grid.Column="2"/>
-                <Label Content="Quantity" VerticalAlignment="Center"  Grid.Column="3"/>
-                <TextBox Text="{Binding SelectedItem.Quantity}" TextAlignment="Center" Grid.Column="4"/>
-            </Grid>
-        </StackPanel>
-
+        <Grid Grid.Row="3" Margin="0,6,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Text="{Binding SelectedEntry.Name}" Foreground="{StaticResource GoldBrightBrush}"
+                       VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="2,0,6,0"/>
+            <Label Grid.Column="1" Content="Quantity" Style="{StaticResource CaptionLabel}"/>
+            <wpfTool:IntegerUpDown Grid.Column="2" Value="{Binding NewQuantity}" Minimum="1" Maximum="999" Width="62"
+                                   VerticalAlignment="Center" IsEnabled="{Binding CanEditQuantity}"
+                                   ToolTip="New quantity for the selected stack"/>
+            <Button Grid.Column="3" Content="Set Quantity" Margin="6,0,0,0" Command="{Binding SetQuantityCommand}"
+                    ToolTip="Give the selected stack this quantity. The game caps it at what can be held."/>
+            <Button Grid.Column="4" Content="Delete Selected" Margin="6,0,0,0" Style="{StaticResource DangerButton}"
+                    Command="{Binding RemoveItemCommand}"
+                    CommandParameter="{Binding SelectedItems, ElementName=InventoryGrid}"
+                    ToolTip="Remove the selected entries. Ctrl or Shift and click selects several."/>
+        </Grid>
+        <TextBlock Grid.Row="4" Text="{Binding StatusMessage}" Style="{StaticResource HintStyle}" Margin="2,5,2,0"
+                   MinHeight="17"/>
     </Grid>
 </UserControl>

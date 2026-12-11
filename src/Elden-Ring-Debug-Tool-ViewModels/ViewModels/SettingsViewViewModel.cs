@@ -14,7 +14,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         static SettingsViewViewModel()
         {
             PortableJsonSettingsProvider.SettingsFileName = "ERDebug.settings.json";
-            PortableSettingsProviderBase.SettingsDirectory = Environment.CurrentDirectory;
+            PortableSettingsProviderBase.SettingsDirectory = AppPaths.ExeDirectory;
             PortableJsonSettingsProvider.ApplyProvider(Properties.Settings.Default);
             Settings = Properties.Settings.Default;
         }
@@ -33,6 +33,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _init, value))
                 {
                     Settings.Init = Init;
+                    Settings.Save();
                 }
             }
         }
@@ -47,6 +48,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _showWarning, value))
                 {
                     Settings.ShowWarning = ShowWarning;
+                    Settings.Save();
                 }
             }
         }
@@ -60,6 +62,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _enableHotKeys, value))
                 {
                     Settings.EnableHotKeys = EnableHotKeys;
+                    Settings.Save();
                 }
             }
         }
@@ -73,6 +76,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _spawnUntradable, value))
                 {
                     Settings.SpawnUntradeable = SpawnUntradeable;
+                    Settings.Save();
                 }
             }
         }
@@ -86,6 +90,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _editInventoryCounts, value))
                 {
                     Settings.EditInventoryCounts = EditInventoryCounts;
+                    Settings.Save();
                 }
             }
         }
@@ -99,6 +104,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _loadTimeout, value))
                 {
                     Settings.LoadTimeout = LoadTimeout;
+                    Settings.Save();
                 }
             }
         }
@@ -112,6 +118,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _hideDlc, value))
                 {
                     Settings.HideDlc = HideDlc;
+                    Settings.Save();
                 }
             }
         }

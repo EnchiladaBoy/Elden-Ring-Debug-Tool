@@ -26,7 +26,13 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
 
         public override void Execute(object? parameter)
         {
-            _graceViewViewModel.Hook.Warp(_graceViewViewModel.LastGraceID);
+            // The game keeps the last grace as its entity ID + 1000, the warp takes the entity ID itself,
+            // which is what the Warp button passes
+            int lastGrace = _graceViewViewModel.Hook.LastGrace;
+            if (lastGrace <= 1000)
+                return;
+
+            _graceViewViewModel.Hook.Warp(lastGrace - 1000);
         }
 
         private void _debugViewViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)

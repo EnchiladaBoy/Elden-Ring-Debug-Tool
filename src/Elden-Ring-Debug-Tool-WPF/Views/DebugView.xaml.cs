@@ -46,15 +46,24 @@ namespace Elden_Ring_Debug_Tool_WPF.Views
 
         private void TextBox_KeyDown(object sender, KeyEventArgs e)
         {
-            TextBox textBox = sender as TextBox;
+            if ((sender as FrameworkElement)?.DataContext is not HotKeyViewModel hotKey)
+                return;
 
-            Key key = e.Key;
-            if (key == Key.Escape)
-                textBox.Text = "Unbound";
-            else
-                textBox.Text = key.ToString();
+            // Alt and F10 arrive as "system" keys, with the real key next to it
+            Key key = e.Key switch
+            {
+                Key.System => e.SystemKey,
+                Key.ImeProcessed => e.ImeProcessedKey,
+                Key.DeadCharProcessed => e.DeadCharProcessedKey,
+                _ => e.Key
+            };
+
+            // Tab keeps moving through the window
+            if (key is Key.Tab or Key.None)
+                return;
+
+            hotKey.Key = key == Key.Escape ? null : key;
             e.Handled = true;
-
             DG.Focus();
         }
 
@@ -65,7 +74,7 @@ namespace Elden_Ring_Debug_Tool_WPF.Views
             if (textBox == null)
                 return;
 
-            textBox.Background = Brushes.LightGreen;
+            textBox.Background = (Brush)FindResource("RaisedHighBrush");
 
         }
 
@@ -76,7 +85,7 @@ namespace Elden_Ring_Debug_Tool_WPF.Views
             if (textBox == null)
                 return;
 
-            textBox.Background = Brushes.White;
+            textBox.ClearValue(BackgroundProperty);
 
         }
 

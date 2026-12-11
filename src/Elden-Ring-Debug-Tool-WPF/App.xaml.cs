@@ -7,6 +7,7 @@ using System.Text;
 using System.Windows;
 using System.Windows.Threading;
 using Erd_Tools;
+using Elden_Ring_Debug_Tool_ViewModels;
 using System.Collections;
 
 namespace Elden_Ring_Debug_Tool_WPF
@@ -71,68 +72,28 @@ namespace Elden_Ring_Debug_Tool_WPF
 
         void GlobalExceptionHandler(object sender, UnhandledExceptionEventArgs e)
         {
-            try
-            {
-                Exception? exception = (Exception)e.ExceptionObject;
-                LogException(exception);
-            }
-            catch (Exception ex)
-            {
-                LogException(ex);
-                throw;
-            }
+            if (e.ExceptionObject is Exception exception)
+                ErrorLog.Write(exception);
         }
-
 
         private void WpfExceptionHandler(object sender, DispatcherUnhandledExceptionEventArgs e)
         {
-            try
+            bool firstTime = ErrorLog.WriteOnce(e.Exception);
+
+            // Without a window there is nothing to keep running
+            if (MainWindow == null || !MainWindow.IsLoaded)
+                return;
+
+            // An error in one button or one value should not take the whole tool, and what it was doing in the
+            // game, down with it
+            e.Handled = true;
+
+            // Say it once, not for every repeat of the same error
+            if (firstTime)
             {
-                LogException(e.Exception);
-            }
-            catch (Exception)
-            {
-                //Console.WriteLine();
-                //Ignore
-            }
-
-        }
-
-        private readonly object _logFileLock = new object();
-        private void LogException(Exception exception)
-        {
-            lock (_logFileLock)
-            {
-                DateTime time = DateTime.Now;
-                string logFile = Environment.CurrentDirectory + @$"\log-{time:hh-mm-ss}.txt";
-
-                //Log retention: at most 2 days. Can up this, but don't want to risk creating a 10GB log file when shit goes wrong.
-                //Or when it is never cleared. Use NLog? 
-                DateTime createDate = File.GetCreationTime(logFile);
-                DateTime clearDate = createDate.AddDays(2);
-                if (DateTime.Now > clearDate)
-                {
-                    File.Delete(logFile);
-                }
-
-                StringBuilder sb = new();
-                //Log the date and time 
-                sb.Append($"{time:ddd, dd MMM yyy HH':'mm':'ss 'GMT'}\n");
-                //Log the error
-                sb.Append($"{exception.Message}\n\n");
-
-                int count = 1;
-                Exception? innerException = exception.InnerException;
-                while (innerException != null)
-                {
-                    sb.Append($"Inner Exception {count}\n");
-                    sb.Append($"{innerException.Message}\n\n");
-                    innerException = innerException.InnerException;
-                    count++;
-                }
-
-                sb.Append($"{exception.StackTrace}\n\n\n");
-                File.AppendAllText(logFile, sb.ToString());
+                MessageBox.Show(
+                    $"Something went wrong:\n\n{e.Exception.Message}\n\nThe tool keeps running. Details were written to\n{ErrorLog.LogFile}",
+                    "Elden Ring Debug Tool", MessageBoxButton.OK, MessageBoxImage.Warning);
             }
         }
     }

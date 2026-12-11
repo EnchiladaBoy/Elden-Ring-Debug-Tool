@@ -68,6 +68,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
 
                     if (Key != null)
                         _hotKeyManager.AddHotKey(Key.Value, Command);
+
+                    MainWindowViewModel.HotKeyViewViewModel.SaveHotKeys();
                 }
             }
         }

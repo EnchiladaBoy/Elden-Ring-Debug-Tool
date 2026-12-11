@@ -8,8 +8,19 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Managers
     internal class WindowsRegisteredMultiHotKeyManager : IHotKeyManager
     {
         private ErdHook _hook { get; }
+
         private Dictionary<Key, List<ICommand>> _hotkeyDictionary { get; }
         private List<HotKey> _hotkeyList { get; }
+
+        /// <summary>
+        /// The keys are registered with Windows right now.
+        /// </summary>
+        private bool _registered;
+
+        /// <summary>
+        /// The bindings changed since the keys were registered.
+        /// </summary>
+        private bool _changed;
 
         public WindowsRegisteredMultiHotKeyManager(ErdHook hook)
         {
@@ -17,21 +28,25 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Managers
             _hotkeyDictionary = new Dictionary<Key, List<ICommand>>();
             _hotkeyList = new List<HotKey>();
         }
+
         public void AddHotKey(Key key, ICommand command)
         {
-            if (!_hotkeyDictionary.ContainsKey(key))
+            if (!_hotkeyDictionary.TryGetValue(key, out List<ICommand>? commands))
             {
-                _hotkeyDictionary.Add(key, new List<ICommand>() { command });
-                return;
+                commands = new List<ICommand>();
+                _hotkeyDictionary.Add(key, commands);
             }
 
-            _hotkeyDictionary[key].Add(command);
+            if (!commands.Contains(command)) commands.Add(command);
+            _changed = true;
         }
 
         private void HotKeyPressed(HotKey obj)
         {
+            // The key can have been unbound after it was registered
+            if (!_hotkeyDictionary.TryGetValue(obj.Key, out List<ICommand>? commands)) return;
 
-            foreach (ICommand command in _hotkeyDictionary[obj.Key])
+            foreach (ICommand command in commands.ToArray())
             {
                 if (command.CanExecute(null))
                     command.Execute(null);
@@ -40,16 +55,17 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Managers
 
         public void RemoveHotKey(Key key, ICommand command)
         {
-            bool success = _hotkeyDictionary[key].Remove(command);
+            if (!_hotkeyDictionary.TryGetValue(key, out List<ICommand>? commands)) return;
 
-            if (!success)
-                throw new Exception("No HotKey found in HotKey dictionary");
-
-            if (_hotkeyDictionary[key].Count == 0)
+            commands.Remove(command);
+            if (commands.Count == 0)
             {
                 _hotkeyDictionary.Remove(key);
             }
+
+            _changed = true;
         }
+
         private bool _enableHotKeys { get; set; }
 
         public void SetHotKeyEnable(bool enable)
@@ -59,31 +75,54 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Managers
 
         public void Update()
         {
-            if (_enableHotKeys && _hook.Focused && !(_hotkeyList.Count > 0) && _hotkeyDictionary.Count > 0)
-                RegisterHotKeys();
+            // A registered key is taken away from every other program, so the keys are only held while a character
+            // is loaded and the game has the focus
+            bool wanted = _enableHotKeys && _hotkeyDictionary.Count > 0 && _hook.Hooked && _hook.Loaded && _hook.Focused;
 
-            if (!_hook.Focused && _hotkeyList.Count > 0)
+            if (_registered && (!wanted || _changed))
                 UnregisterHotKeys();
+
+            if (wanted && !_registered)
+                RegisterHotKeys();
         }
 
         private void RegisterHotKeys()
         {
+            Window? window = Application.Current?.MainWindow;
+            if (window == null) return;
+
             foreach (Key key in _hotkeyDictionary.Keys)
             {
-                _hotkeyList.Add(new HotKey(ModifierKeys.None, key, Application.Current.MainWindow, HotKeyPressed));
+                try
+                {
+                    _hotkeyList.Add(new HotKey(ModifierKeys.None, key, window, HotKeyPressed));
+                }
+                catch (Exception)
+                {
+                    // Another program holds the key, or it is not a key Windows can register. The other keys still work.
+                }
             }
+
+            _registered = true;
+            _changed = false;
         }
 
         private void UnregisterHotKeys()
         {
             foreach (HotKey hotKey in _hotkeyList)
             {
-                hotKey.Dispose();
+                try
+                {
+                    hotKey.Dispose();
+                }
+                catch (Exception)
+                {
+                    // Nothing to do about a key Windows will not give back
+                }
             }
+
             _hotkeyList.Clear();
+            _registered = false;
         }
-
-
-
     }
 }

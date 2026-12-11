@@ -15,8 +15,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 if (ParamViewerViewModel.SelectedRow == null)
                     return null;
 
-                byte[] bytes = new byte[ArrayLength];
-                Array.Copy(Param.Bytes, Offset, bytes, 0, ArrayLength);
+                byte[] bytes = new byte[ByteLength];
+                Array.Copy(Param.Bytes, Offset, bytes, 0, ByteLength);
                 return _encoding.GetString(bytes).Replace("\0", "");
             }
             set
@@ -28,25 +28,32 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 if (input == null)
                     input = string.Empty;
 
-                if (input.Length > ArrayLength)
+                byte[] bytes = _encoding.GetBytes(input);
+                if (bytes.Length > ByteLength)
                 {
                     OnPropertyChanged(nameof(Value));
                     return;
                 }
 
-                byte[] bytes = _encoding.GetBytes(input);
-                byte[] buffer = new byte[ArrayLength];
+                byte[] buffer = new byte[ByteLength];
                 Array.Copy(bytes, 0, buffer, 0, bytes.Length);
-                Param.Pointer.WriteString(Offset, _encoding, (uint)ArrayLength, input);
+
+                Param.Pointer.WriteBytes(Offset, buffer);
                 Array.Copy(buffer, 0, Param.Bytes, Offset, buffer.Length);
             }
         }
+
+        /// <summary>
+        /// Size of the field in bytes. The length in the definition counts characters, which are two bytes each
+        /// in a wide string.
+        /// </summary>
+        private int ByteLength => ArrayLength * (_encoding.CodePage == Encoding.Unicode.CodePage ? 2 : 1);
         public FixedStrViewModel(ParamViewViewModel paramViewerViewModel, FixedStr fixedStr) : base(paramViewerViewModel, fixedStr)
         {
             _fixedStr = fixedStr;
             _encoding = _fixedStr.Encoding;
 
-            paramViewerViewModel.PropertyChanged += ParamViewerViewModel_PropertyChanged;
+            System.ComponentModel.PropertyChangedEventManager.AddHandler(paramViewerViewModel, ParamViewerViewModel_PropertyChanged, string.Empty);
         }
 
         private void ParamViewerViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)

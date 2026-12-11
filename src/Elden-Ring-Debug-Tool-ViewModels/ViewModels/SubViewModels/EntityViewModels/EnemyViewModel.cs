@@ -187,7 +187,13 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         public int Stamina
         {
             get => _stamina;
-            set => SetField(ref _stamina, value);
+            set
+            {
+                if (SetField(ref _stamina, value) && !_reading)
+                {
+                    _targetEnemy.Stamina = value;
+                }
+            }
         }
 
         private int _staminaMax;

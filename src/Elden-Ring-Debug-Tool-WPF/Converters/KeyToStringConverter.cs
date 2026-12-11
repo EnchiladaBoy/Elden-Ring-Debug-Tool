@@ -24,16 +24,14 @@ namespace Elden_Ring_Debug_Tool_WPF.Converters
 
         public object? ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
         {
-            if (!(value is string s))
-                throw new ArgumentException($"{nameof(value)} is not a string");
+            if (value is not string s)
+                return Binding.DoNothing;
 
             if (s == "Unbound")
                 return null;
 
-            KeyConverter k = new KeyConverter();
-            Key mykey = (Key)k.ConvertFromInvariantString(s);
-
-            return mykey;
+            // Text that is not the name of a key changes nothing
+            return Enum.TryParse(s, out Key key) && key != Key.None ? key : Binding.DoNothing;
 
         }
     }

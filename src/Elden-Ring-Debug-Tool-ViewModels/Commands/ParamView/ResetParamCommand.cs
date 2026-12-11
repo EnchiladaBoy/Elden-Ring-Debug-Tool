@@ -30,6 +30,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
             if (result == MessageBoxResult.Yes)
             {
                 _paramViewerViewModel.SelectedParam.Param.RestoreParam();
+                _paramViewerViewModel.RefreshValues();
             }
         }
 

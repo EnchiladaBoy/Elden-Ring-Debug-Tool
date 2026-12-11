@@ -19,29 +19,33 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
 
         public bool? Value
         {
-            get => ParamViewerViewModel.SelectedRow != null ?  ((Param.Bytes[Offset] & (1 << _bitPosition)) != 0) : null;
+            get => ParamViewerViewModel.SelectedRow != null ?  ((Param.Bytes[ByteOffset] & BitMask) != 0) : null;
             set
             {
                 if (ParamViewerViewModel.SelectedRow == null || value == null)
                     return;
 
-                byte paramValue = Param.Bytes[Offset];
+                byte paramValue = Param.Bytes[ByteOffset];
                 if ((bool)value)
-                    paramValue |= (byte)(1 << _bitPosition);
+                    paramValue |= BitMask;
                 else
-                    paramValue &= (byte)~(1 << _bitPosition);
+                    paramValue &= (byte)~BitMask;
 
-                Param.Pointer.WriteByte(Offset, paramValue);
-                byte[] bytes = BitConverter.GetBytes(paramValue);
-                Array.Copy(bytes, 0, Param.Bytes, Offset, bytes.Length);
+                Param.Pointer.WriteByte(ByteOffset, paramValue);
+                Param.Bytes[ByteOffset] = paramValue;
             }
         }
+
+        // The bit can be in any byte of a 16 or 32 bit field: bit 9 is bit 1 of the second byte
+        private int ByteOffset => Offset + _bitPosition / 8;
+        private byte BitMask => (byte)(1 << (_bitPosition % 8));
+
         public BitFieldViewModel(ParamViewViewModel paramViewerViewModel, BitField bitField) : base(paramViewerViewModel, bitField)
         {
             _bitField = bitField;
             _bitPosition = _bitField.BitPosition;
 
-            paramViewerViewModel.PropertyChanged += ParamViewerViewModel_PropertyChanged;
+            System.ComponentModel.PropertyChangedEventManager.AddHandler(paramViewerViewModel, ParamViewerViewModel_PropertyChanged, string.Empty);
         }
 
         private void ParamViewerViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)

@@ -24,7 +24,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
         public SingleFieldViewModel(ParamViewViewModel paramViewerViewModel, SingleField floatField) : base(paramViewerViewModel, floatField)
         {
             _floatField = floatField;
-            paramViewerViewModel.PropertyChanged += ParamViewerViewModel_PropertyChanged;
+            System.ComponentModel.PropertyChangedEventManager.AddHandler(paramViewerViewModel, ParamViewerViewModel_PropertyChanged, string.Empty);
         }
 
         private void ParamViewerViewModel_PropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)

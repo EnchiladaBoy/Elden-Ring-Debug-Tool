@@ -77,6 +77,57 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             Hook.OnUnhooked += Hook_OnUnhooked;
             _mainWindowViewModel.PropertyChanged += ViewModel_PropertyChanged;
             HotKeys = GetHotKeyViewModelCollection();
+            LoadHotKeys();
+        }
+
+        private bool _loadingHotKeys;
+
+        /// <summary>
+        /// Binds the keys that were saved the last time the tool ran. They are kept as "Command=Key" pairs.
+        /// </summary>
+        private void LoadHotKeys()
+        {
+            _loadingHotKeys = true;
+            try
+            {
+                string saved = SettingsViewViewModel.Settings.HotKeys ?? string.Empty;
+                foreach (string pair in saved.Split(';', StringSplitOptions.RemoveEmptyEntries))
+                {
+                    string[] parts = pair.Split('=');
+                    if (parts.Length != 2 || !Enum.TryParse(parts[1], out Key key) || key == Key.None)
+                        continue;
+
+                    HotKeyViewModel? hotKey = HotKeys.FirstOrDefault(h => h.Command.GetType().Name == parts[0]);
+                    if (hotKey != null)
+                        hotKey.Key = key;
+                }
+            }
+            finally
+            {
+                _loadingHotKeys = false;
+            }
+        }
+
+        /// <summary>
+        /// Saves the bound keys. Called whenever one changes.
+        /// </summary>
+        internal void SaveHotKeys()
+        {
+            if (_loadingHotKeys || HotKeys == null)
+                return;
+
+            SettingsViewViewModel.Settings.HotKeys = string.Join(";",
+                HotKeys.Where(h => h.Key != null).Select(h => $"{h.Command.GetType().Name}={h.Key}"));
+            SettingsViewViewModel.Settings.Save();
+        }
+
+        /// <summary>
+        /// Registers or releases the keys. Runs on every tick, also when no game is running, so that a key is
+        /// given back as soon as the game loses the focus, closes or unloads the character.
+        /// </summary>
+        internal void UpdateHotKeys()
+        {
+            HotKeyManager.Update();
         }
 
         private void ViewModel_PropertyChanged(object? sender, PropertyChangedEventArgs e)
@@ -98,7 +149,11 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
 
         private void Hook_OnUnhooked(object? sender, PropertyHook.PHEventArgs e)
         {
-            Setup = false;
+            // Setup refreshes the list, which belongs to the thread of the view
+            System.Windows.Application.Current?.Dispatcher.BeginInvoke(() =>
+            {
+                Setup = false;
+            });
         }
         internal void UpdateViewModel()
         {

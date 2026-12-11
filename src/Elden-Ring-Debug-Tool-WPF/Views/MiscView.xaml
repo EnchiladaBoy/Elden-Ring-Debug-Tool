@@ -1,40 +1,38 @@
 ﻿<UserControl x:Class="Elden_Ring_Debug_Tool_WPF.Views.MiscView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
-             xmlns:local="clr-namespace:Elden_Ring_Debug_Tool_WPF" 
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit"
              xmlns:vm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
              xmlns:svm="clr-namespace:Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels;assembly=Elden-Ring-Debug-Tool-ViewModels"
-             xmlns:t="http://schemas.telerik.com/2008/xaml/presentation" 
-             xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity" 
-             xmlns:wpfTool="http://schemas.xceed.com/wpf/xaml/toolkit"
              mc:Ignorable="d"
-             d:DesignHeight="600" d:DesignWidth="400" Background="{StaticResource Background}" DataContextChanged="OnDataContextChanged"
+             d:DesignHeight="600" d:DesignWidth="400" Background="{StaticResource Background}"
+             DataContextChanged="OnDataContextChanged"
              d:DataContext="{d:DesignInstance vm:MiscViewViewModel, IsDesignTimeCreatable=True}">
-    <Grid>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
-        </Grid.RowDefinitions>
-        <Border Grid.Row="0" BorderBrush="White" BorderThickness="2" Margin="25" >
-            <StackPanel Margin="5">
-                <Label Content="Set Event Flag" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
-                <Separator Visibility="Hidden" Height="10"></Separator>
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                    <wpfTool:IntegerUpDown Value="{Binding EventFlag}" ShowButtonSpinner="False" TextAlignment="Center" Width="110"/>
-                    <Separator Width="10" Visibility="Hidden"/>
-                    <ToggleButton Style="{StaticResource ToggleButtonPower}" Width="25" Background="{StaticResource Background}" IsChecked="{Binding IsEventFlag, Mode=OneWay}"/>
+    <StackPanel Margin="8,0,8,6" MaxWidth="560">
+        <TextBlock Style="{StaticResource TitleStyle}" Text="Miscellaneous"/>
+        <Separator Style="{StaticResource OrnamentSeparator}"/>
+        <GroupBox Header="Event Flag">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                    <TextBlock Text="Flag ID" VerticalAlignment="Center" Margin="0,0,10,0"
+                               Foreground="{StaticResource TextDimBrush}"/>
+                    <wpfTool:IntegerUpDown Value="{Binding EventFlag}" ShowButtonSpinner="False" TextAlignment="Center"
+                                           Width="130" Minimum="0"/>
+                    <ToggleButton Style="{StaticResource ToggleButtonPower}" Width="28" Height="24" Margin="10,0,0,0"
+                                  IsChecked="{Binding IsEventFlag, Mode=OneWay}" IsHitTestVisible="False"
+                                  Focusable="False" ToolTip="Lit when the flag was on at the last check"/>
                 </StackPanel>
-                <Separator Visibility="Hidden" Height="10"></Separator>
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >
-                    <Button Content="Enable" Command="{Binding EnableEventFlag}" CommandParameter="{Binding EventFlag}"/>
-                    <Separator Visibility="Hidden" Width="20"></Separator>
-                    <Button Content="Disable" Command="{Binding DisableEventFlag}" CommandParameter="{Binding EventFlag}"/>
-                    <Separator Visibility="Hidden" Width="20"></Separator>
-                    <Button Content="Check" Command="{Binding CheckEventFlag}" CommandParameter="{Binding EventFlag}"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,6,0,4">
+                    <Button Content="Enable" Width="90" Command="{Binding EnableEventFlag}"
+                            CommandParameter="{Binding EventFlag}"/>
+                    <Button Content="Disable" Width="90" Margin="8,0,0,0" Command="{Binding DisableEventFlag}"
+                            CommandParameter="{Binding EventFlag}"/>
+                    <Button Content="Check" Width="90" Margin="8,0,0,0" Command="{Binding CheckEventFlag}"
+                            CommandParameter="{Binding EventFlag}"/>
                 </StackPanel>
             </StackPanel>
-        </Border>
-
-    </Grid>
+        </GroupBox>
+    </StackPanel>
 </UserControl>

@@ -28,6 +28,10 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         }
 
         private System.Timers.Timer _updateTimer { get; } = new();
+
+        // The repository the update check looks at for the latest release
+        private const string UpdateRepoOwner = "Nordgaren";
+        private const string UpdateRepoName = "Elden-Ring-Debug-Tool";
         public ICommand OpenGitHubCommand { get; set; }
 
         public bool ShowWarning
@@ -51,13 +55,19 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             Hook = new ErdHook(5000, 1000, 
                 p => p.MainWindowTitle is "ELDEN RING™" 
                      || (p.MainWindowTitle is "ELDEN RING" && p.ProcessName == "eldenring"));
-            Hook.OnSetup += Hook_OnSetup;
+                        Hook.OnSetup += Hook_OnSetup;
             Hook.OnUnhooked += Hook_OnUnhooked;
+            Hook.OnSetupFailed += Hook_OnSetupFailed;
             OpenGitHubCommand = new OpenGitHubCommand(this);
-            _uri = new Uri("https://github.com/Nordgaren/Elden-Ring-Debug-Tool");
+            _uri = new Uri($"https://github.com/{UpdateRepoOwner}/{UpdateRepoName}");
 
             _settingsViewViewModel = new SettingsViewViewModel();
             Hook.LoadTimeout = SettingsViewViewModel.LoadTimeout;
+            SettingsViewViewModel.PropertyChanged += (_, args) =>
+            {
+                if (args.PropertyName == nameof(SettingsViewViewModel.LoadTimeout))
+                    Hook.LoadTimeout = SettingsViewViewModel.LoadTimeout;
+            };
             _paramViewViewModel = new ParamViewViewModel();
             _playerViewViewModel = new PlayerViewViewModel();
             _itemGibViewViewModel = new ItemGibViewViewModel();
@@ -89,20 +99,25 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         }
 
         public async void Load(object sender, RoutedEventArgs e)
-    {
-            Assembly assembly = Assembly.GetExecutingAssembly();
-            FileVersionInfo? fileVersionInfo = FileVersionInfo.GetVersionInfo(assembly.Location);
-            string? version = fileVersionInfo.FileVersion;
+        {
+            // The assembly version, not the version of the file on disk: a single file build has no file to ask
+            Version exeVersion = Assembly.GetExecutingAssembly().GetName().Version ?? new Version(0, 0, 0, 0);
 
-            WindowTitle = $"Elden Ring Debug Tool {version}";
+            WindowTitle = $"Elden Ring Debug Tool {exeVersion}";
             EnableAllCtrls(false);
+
+            // Start reading the game first: the update check below can take as long as the network likes
+            _updateTimer.Interval = 16;
+            _updateTimer.Elapsed += UpdateTimer_Elapsed;
+            _updateTimer.Enabled = true;
 
             try
             {
                 GitHubClient gitHubClient = new(new ProductHeaderValue("Elden-Ring-Debug-Tool"));
-                Release release = await gitHubClient.Repository.Release.GetLatest("Nordgaren", "Elden-Ring-Debug-Tool");
-                Version gitVersion = Version.Parse(release.TagName.ToLower().Replace("v", ""));
-                Version exeVersion = Version.Parse(version);
+                Release release = await gitHubClient.Repository.Release.GetLatest(UpdateRepoOwner, UpdateRepoName);
+                Version gitVersion = FourParts(Version.Parse(release.TagName.Trim().TrimStart('v', 'V')));
+                exeVersion = FourParts(exeVersion);
+
 
                 if (gitVersion > exeVersion) //Compare latest version to current version
                 {
@@ -116,21 +131,22 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 }
                 else
                 {
-                    UpdateInfo = "App version unreleased. Be wary of bugs!";
+                    UpdateInfo = $"Newer than the latest release ({gitVersion})";
                 }
             }
-            catch (Exception ex) when (ex is HttpRequestException || ex is ApiException || ex is ArgumentException)
+            catch (Exception)
             {
-                UpdateInfo = "Current app version unknown";
+                // No network, no release, a tag that is not a version: none of it is worth a message box
+                UpdateInfo = "Could not check for updates";
             }
-            catch (Exception ex)
-            {
-                UpdateInfo = "Something is very broke, contact Elden Ring Debug Tool repo owner";
-                MessageBox.Show(ex.Message);
-            }
-            _updateTimer.Interval = 16;
-            _updateTimer.Elapsed += UpdateTimer_Elapsed;
-            _updateTimer.Enabled = true;
+        }
+
+        /// <summary>
+        /// 0.8.6 and 0.8.6.0 are the same release, but do not compare as equal while one has three parts.
+        /// </summary>
+        private static Version FourParts(Version version)
+        {
+            return new Version(version.Major, version.Minor, Math.Max(version.Build, 0), Math.Max(version.Revision, 0));
         }
 
         private SettingsViewViewModel _settingsViewViewModel;
@@ -252,6 +268,18 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             SettingsViewViewModel.Init = true;
             SettingsViewViewModel.HideDlc = !Hook.CSDlc.DlcAvailable(DlcName.ShadowOfTheErdtree);
         }
+        private void Hook_OnSetupFailed(object? sender, Exception e)
+        {
+            ErrorLog.Write(e);
+            Application.Current?.Dispatcher.BeginInvoke(() =>
+            {
+                MessageBox.Show(
+                    $"The tool found the game but could not read it:\n\n{e.Message}\n\n" +
+                    $"Nothing will be shown until the game is started again. Details were written to\n{ErrorLog.LogFile}",
+                    "Elden Ring Debug Tool", MessageBoxButton.OK, MessageBoxImage.Warning);
+            });
+        }
+
         private void Hook_OnUnhooked(object? sender, PropertyHook.PHEventArgs e)
         {
 
@@ -263,41 +291,86 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             SettingsViewViewModel.Dispose();
             SaveAllTabs();
         }
+        private int _updating;
+
         private void UpdateTimer_Elapsed(object? sender, ElapsedEventArgs e)
         {
-            Application.Current.Dispatcher.Invoke(() =>
+            // The timer fires every 16 ms on a pool thread whether or not the last update is done.
+            // Skip a tick instead of queueing behind a slow one.
+            if (Interlocked.Exchange(ref _updating, 1) == 1) return;
+
+            try
             {
-                UpdateMainProperties();
-                if (!Hook.Hooked) return;
-                if (Hook.Loaded && Hook.Setup)
+                Application.Current?.Dispatcher.Invoke(UpdateTick);
+            }
+            catch (Exception ex) when (ex is TaskCanceledException or InvalidOperationException)
+            {
+                // The app is closing
+            }
+            finally
+            {
+                Interlocked.Exchange(ref _updating, 0);
+            }
+        }
+
+        private void UpdateTick()
+        {
+            UpdateMainProperties();
+
+            // Before anything else: a hotkey must be given back to Windows when the game is gone, too
+            Run(HotKeyViewViewModel.UpdateHotKeys);
+
+            if (!Hook.Hooked)
+            {
+                // The game was closed: clear what was shown for it
+                if (GameLoaded) UnloadGame();
+                return;
+            }
+
+            if (Hook.Loaded && Hook.Setup)
+            {
+                // While Reading is set the view models take values from the game and write nothing back,
+                // so it must never be left set when an update fails part way
+                Reading = true;
+                try
                 {
                     if (!GameLoaded)
                     {
-                        GameLoaded = true;
-                        Reading = true;
                         ReloadAllViewModels();
-                        Reading = false;
+                        GameLoaded = true;
                         EnableAllCtrls(true);
                     }
                     else
                     {
-                        Reading = true;
                         UpdateProperties();
                         UpdateAllViewModels();
-                        Reading = false;
                     }
                 }
-                else if (GameLoaded)
+                finally
                 {
-                    Reading = true;
-                    UpdateProperties();
-                    ResetAllViewModels();
-                    //Hook.UpdateName();
-                    EnableAllCtrls(false);
-                    GameLoaded = false;
                     Reading = false;
                 }
-            });
+            }
+            else if (GameLoaded)
+            {
+                UnloadGame();
+            }
+        }
+
+        private void UnloadGame()
+        {
+            Reading = true;
+            try
+            {
+                UpdateProperties();
+                ResetAllViewModels();
+                EnableAllCtrls(false);
+            }
+            finally
+            {
+                GameLoaded = false;
+                Reading = false;
+            }
         }
 
         private void UpdateMainProperties()
@@ -339,22 +412,40 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         }
         private void ResetAllViewModels()
         {
-            DebugViewViewModel.ResetViewModel();
-            HotKeyViewViewModel.ResetViewModel();
+            Run(DebugViewViewModel.ResetViewModel);
+            Run(HotKeyViewViewModel.ResetViewModel);
+            Run(InventoryViewViewModel.ResetViewModel);
+            Run(PlayerViewViewModel.ResetViewModel);
+            Run(TargetViewViewModel.ResetViewModel);
+        }
+
+        /// <summary>
+        /// Runs the update of one view model. An error in one must not stop the ones after it, and must not
+        /// go unnoticed: the timer this runs on swallows what its handler throws.
+        /// </summary>
+        private static void Run(Action update)
+        {
+            try
+            {
+                update();
+            }
+            catch (Exception ex)
+            {
+                ErrorLog.WriteOnce(ex);
+            }
         }
         private void UpdateAllViewModels()
         {
-            InventoryViewViewModel.UpdateViewModel();
-            ItemGibViewViewModel.UpdateViewModel();
-            ParamViewViewModel.UpdateViewModel();
-            PlayerViewViewModel.UpdateViewModel();
-            DebugViewViewModel.UpdateViewModel();
-            GraceViewViewModel.UpdateViewModel();
-            HotKeyViewViewModel.UpdateViewModel();
-            TargetViewViewModel.UpdateViewModel();
-            GestureViewViewModel.UpdateViewModel();
-            MiscViewViewModel.UpdateViewModel();
-            //Hook.UpdateLastEnemy();
+            Run(InventoryViewViewModel.UpdateViewModel);
+            Run(ItemGibViewViewModel.UpdateViewModel);
+            Run(ParamViewViewModel.UpdateViewModel);
+            Run(PlayerViewViewModel.UpdateViewModel);
+            Run(DebugViewViewModel.UpdateViewModel);
+            Run(GraceViewViewModel.UpdateViewModel);
+            Run(HotKeyViewViewModel.UpdateViewModel);
+            Run(TargetViewViewModel.UpdateViewModel);
+            Run(GestureViewViewModel.UpdateViewModel);
+            Run(MiscViewViewModel.UpdateViewModel);
         }
         private void SaveAllTabs()
         {
@@ -367,7 +458,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             //DebugItems.UpdateCreateEnabled();
         }
 
-        private string _id = "Not Loaded";
+        private string _id = "Not Hooked";
         public string ID
         {
             get => _id;
@@ -376,9 +467,15 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 if (SetField(ref _id, value))
                 {
                     OnPropertyChanged(nameof(ForegroundId));
+                    OnPropertyChanged(nameof(Hooked));
                 }
             }
         }
+
+        /// <summary>
+        /// True while the tool is attached to the game.
+        /// </summary>
+        public bool Hooked => Hook.Hooked;
         public Brush ForegroundId
         {
             get

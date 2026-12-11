@@ -1,0 +1,149 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!--
+        The palette and the fonts of the tool. Everything else refers to these, so this is the file to edit to
+        change how the tool looks.
+
+        The look is drawn here, in XAML: warm near-black panels, parchment text, muted gold lines. Nothing is
+        taken from the game's files, and the fonts are ones that come with Windows.
+    -->
+
+    <!-- Fonts. Palatino Linotype has been part of Windows since 2000; the others are fallbacks. -->
+    <FontFamily x:Key="BodyFont">Palatino Linotype, Book Antiqua, Georgia, Times New Roman</FontFamily>
+    <FontFamily x:Key="TitleFont">Palatino Linotype, Book Antiqua, Georgia, Times New Roman</FontFamily>
+    <sys:Double x:Key="BodyFontSize">13</sys:Double>
+    <sys:Double x:Key="SmallFontSize">12</sys:Double>
+    <sys:Double x:Key="TitleFontSize">21</sys:Double>
+    <sys:Double x:Key="SubtitleFontSize">15</sys:Double>
+
+    <!-- Surfaces, darkest first -->
+    <Color x:Key="InkColor">#0C0B09</Color>
+    <Color x:Key="PanelColor">#14120E</Color>
+    <Color x:Key="PanelAltColor">#1B1813</Color>
+    <Color x:Key="RaisedColor">#272118</Color>
+    <Color x:Key="RaisedHighColor">#342B1D</Color>
+
+    <!-- Lines -->
+    <Color x:Key="LineColor">#3B3323</Color>
+    <Color x:Key="LineStrongColor">#5E5031</Color>
+
+    <!-- Gold -->
+    <Color x:Key="GoldDimColor">#8F7841</Color>
+    <Color x:Key="GoldColor">#C9A961</Color>
+    <Color x:Key="GoldBrightColor">#EFDFA8</Color>
+
+    <!-- Text -->
+    <Color x:Key="TextColor">#DAD1BB</Color>
+    <Color x:Key="TextDimColor">#9E947E</Color>
+    <Color x:Key="TextOffColor">#625B4D</Color>
+
+    <!-- States -->
+    <Color x:Key="GoodColor">#A9C784</Color>
+    <Color x:Key="BadColor">#C8624F</Color>
+    <Color x:Key="DangerColor">#7A2A20</Color>
+
+    <SolidColorBrush x:Key="InkBrush" Color="{StaticResource InkColor}"/>
+    <SolidColorBrush x:Key="PanelBrush" Color="{StaticResource PanelColor}"/>
+    <SolidColorBrush x:Key="PanelAltBrush" Color="{StaticResource PanelAltColor}"/>
+    <SolidColorBrush x:Key="RaisedBrush" Color="{StaticResource RaisedColor}"/>
+    <SolidColorBrush x:Key="RaisedHighBrush" Color="{StaticResource RaisedHighColor}"/>
+    <SolidColorBrush x:Key="LineBrush" Color="{StaticResource LineColor}"/>
+    <SolidColorBrush x:Key="LineStrongBrush" Color="{StaticResource LineStrongColor}"/>
+    <SolidColorBrush x:Key="GoldDimBrush" Color="{StaticResource GoldDimColor}"/>
+    <SolidColorBrush x:Key="GoldBrush" Color="{StaticResource GoldColor}"/>
+    <SolidColorBrush x:Key="GoldBrightBrush" Color="{StaticResource GoldBrightColor}"/>
+    <SolidColorBrush x:Key="TextBrush" Color="{StaticResource TextColor}"/>
+    <SolidColorBrush x:Key="TextDimBrush" Color="{StaticResource TextDimColor}"/>
+    <SolidColorBrush x:Key="TextOffBrush" Color="{StaticResource TextOffColor}"/>
+    <SolidColorBrush x:Key="GoodBrush" Color="{StaticResource GoodColor}"/>
+    <SolidColorBrush x:Key="BadBrush" Color="{StaticResource BadColor}"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource DangerColor}"/>
+
+    <!-- The names the views have always used -->
+    <SolidColorBrush x:Key="Background" Color="{StaticResource PanelColor}"/>
+    <SolidColorBrush x:Key="BackgroundAlt" Color="{StaticResource PanelAltColor}"/>
+    <SolidColorBrush x:Key="BackgroundMouseOver" Color="{StaticResource RaisedColor}"/>
+    <SolidColorBrush x:Key="Foreground" Color="{StaticResource TextColor}"/>
+    <SolidColorBrush x:Key="ForegroundMouseOver" Color="{StaticResource GoldBrightColor}"/>
+    <SolidColorBrush x:Key="ForegroundDisabled" Color="{StaticResource TextOffColor}"/>
+
+    <!-- The selected row: a band of gold light that fades to the right -->
+    <LinearGradientBrush x:Key="SelectionBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#B86B5726" Offset="0"/>
+        <GradientStop Color="#666B5726" Offset="0.55"/>
+        <GradientStop Color="#006B5726" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="SelectionInactiveBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#70584B2A" Offset="0"/>
+        <GradientStop Color="#30584B2A" Offset="0.55"/>
+        <GradientStop Color="#00584B2A" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="HoverBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#504A3E22" Offset="0"/>
+        <GradientStop Color="#284A3E22" Offset="0.55"/>
+        <GradientStop Color="#004A3E22" Offset="1"/>
+    </LinearGradientBrush>
+
+    <!-- Buttons -->
+    <LinearGradientBrush x:Key="ButtonBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#2B251A" Offset="0"/>
+        <GradientStop Color="#1A1711" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonHoverBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#3D3320" Offset="0"/>
+        <GradientStop Color="#241F15" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonPressedBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#15120D" Offset="0"/>
+        <GradientStop Color="#221D14" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="ButtonCheckedBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#54451F" Offset="0"/>
+        <GradientStop Color="#2E2613" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="DangerButtonBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#5C231B" Offset="0"/>
+        <GradientStop Color="#35140F" Offset="1"/>
+    </LinearGradientBrush>
+
+    <!-- The band behind a group heading -->
+    <LinearGradientBrush x:Key="HeaderBandBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#2A2317" Offset="0"/>
+        <GradientStop Color="#14120E" Offset="1"/>
+    </LinearGradientBrush>
+
+    <!-- Lines that fade out towards one end, for dividers -->
+    <LinearGradientBrush x:Key="FadeInLineBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#00C9A961" Offset="0"/>
+        <GradientStop Color="#C9A961" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="FadeOutLineBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#C9A961" Offset="0"/>
+        <GradientStop Color="#00C9A961" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="FadeBothLineBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#00C9A961" Offset="0"/>
+        <GradientStop Color="#C9A961" Offset="0.5"/>
+        <GradientStop Color="#00C9A961" Offset="1"/>
+    </LinearGradientBrush>
+
+    <!-- Bars of the Player and Target panels -->
+    <SolidColorBrush x:Key="StatHpBrush" Color="#A33A2E"/>
+    <SolidColorBrush x:Key="StatFpBrush" Color="#3A64A8"/>
+    <SolidColorBrush x:Key="StatStaminaBrush" Color="#5C9440"/>
+    <SolidColorBrush x:Key="StatPoisonBrush" Color="#7E9A3C"/>
+    <SolidColorBrush x:Key="StatRotBrush" Color="#B4552F"/>
+    <SolidColorBrush x:Key="StatBleedBrush" Color="#A32B36"/>
+    <SolidColorBrush x:Key="StatFrostBrush" Color="#8FB7CF"/>
+    <SolidColorBrush x:Key="StatBlightBrush" Color="#B9B08A"/>
+    <SolidColorBrush x:Key="StatSleepBrush" Color="#8F7FB8"/>
+    <SolidColorBrush x:Key="StatMadnessBrush" Color="#D49A32"/>
+
+    <!-- A bar that fills from dim gold to bright gold -->
+    <LinearGradientBrush x:Key="BarFillBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#8F7841" Offset="0"/>
+        <GradientStop Color="#D9BC72" Offset="1"/>
+    </LinearGradientBrush>
+</ResourceDictionary>

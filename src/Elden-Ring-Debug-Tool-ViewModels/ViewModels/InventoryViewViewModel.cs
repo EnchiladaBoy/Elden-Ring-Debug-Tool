@@ -2,6 +2,7 @@
 using Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels;
 using Erd_Tools;
 using Erd_Tools.Models;
+using Erd_Tools.Models.Game;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -20,33 +21,12 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
     {
         internal ErdHook Hook { get; set; }
 
-        private ObservableCollection<InventoryEntryViewModel> _inventoryEntryViewModels;
-        public ObservableCollection<InventoryEntryViewModel> PlayerInventory
-        {
-            get => _inventoryEntryViewModels;
-            set
-            {
-                if (SetField(ref _inventoryEntryViewModels, value))
-                {
-                    OnPropertyChanged(nameof(InventoryCollectionView));
-                    InventoryCollectionView.Filter += FilterInventory;
-                }
-            }
-        }
-        
-        private ObservableCollection<InventoryEntryViewModel> _storageEntryViewModels;
-        public ObservableCollection<InventoryEntryViewModel> PlayerStorage
-        {
-            get => _storageEntryViewModels;
-            set
-            {
-                if (SetField(ref _storageEntryViewModels, value))
-                {
-                    OnPropertyChanged(nameof(InventoryCollectionView));
-                    InventoryCollectionView.Filter += FilterInventory;
-                }
-            }
-        }
+        /// <summary>
+        /// The entries of the list that is shown: what the player carries, or the storage box.
+        /// </summary>
+        public ObservableCollection<InventoryEntryViewModel> Entries { get; } = new();
+
+        public ICollectionView InventoryCollectionView { get; }
 
         private string _inventoryFilter = string.Empty;
         public string InventoryFilter
@@ -68,22 +48,23 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 return item.Name.Contains(InventoryFilter, StringComparison.InvariantCultureIgnoreCase) 
                     || item.Quantity.ToString().Contains(InventoryFilter, StringComparison.InvariantCultureIgnoreCase)
                     || item.ItemID.ToString().Contains(InventoryFilter, StringComparison.InvariantCultureIgnoreCase)
-                    || item.Category.ToString().Contains(InventoryFilter, StringComparison.InvariantCultureIgnoreCase);
+                    || item.Category.Contains(InventoryFilter, StringComparison.InvariantCultureIgnoreCase);
             }
 
             return false;
         }
 
-        public ICollectionView InventoryCollectionView => CollectionViewSource.GetDefaultView(ShowStorage ? PlayerStorage : PlayerInventory);
         public ICommand RemoveItemCommand { get; init; }
+        public ICommand SetQuantityCommand { get; init; }
 
         public SettingsViewViewModel SettingsViewViewModel { get; set; }
 
         public InventoryViewViewModel()
         {
-            PlayerInventory = new ObservableCollection<InventoryEntryViewModel>();
-            PlayerStorage = new ObservableCollection<InventoryEntryViewModel>();
+            InventoryCollectionView = CollectionViewSource.GetDefaultView(Entries);
+            InventoryCollectionView.Filter = FilterInventory;
             RemoveItemCommand = new RemoveItemCommand(this);
+            SetQuantityCommand = new SetItemQuantityCommand(this);
         }
 
         public void InitViewModel(ErdHook hook, SettingsViewViewModel settingsViewViewModel)
@@ -102,69 +83,126 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             {
                 if (SetField(ref _showStorage, value))
                 {
-                    if (ShowStorage)
+                    OnPropertyChanged(nameof(ListName));
+                    StatusMessage = string.Empty;
+                    if (Loaded)
                     {
-                        GetStorage();
-                    } else
-                    {
-                        GetInventory();
+                        Reading = true;
+                        UpdateCounts();
+                        Reading = false;
+                        RefreshInventory();
                     }
-                    
-                    OnPropertyChanged(nameof(InventoryCollectionView));
-                    InventoryCollectionView.Refresh();
                 }
             }
         }
 
+        /// <summary>
+        /// What the shown list is called in messages.
+        /// </summary>
+        public string ListName => ShowStorage ? "storage box" : "inventory";
 
-        private uint _lastInventoryCount { get; set; }
-        private uint _lastStorageCount { get; set; }
+        private EquipInventoryData ShownData =>
+            ShowStorage ? Hook.PlayerGameData.Storage : Hook.PlayerGameData.Inventory;
+
+        private bool _loaded;
+
+        /// <summary>
+        /// True while a character is loaded.
+        /// </summary>
+        public bool Loaded
+        {
+            get => _loaded;
+            private set => SetField(ref _loaded, value);
+        }
+
+        /// <summary>
+        /// The list is compared with the game every this many updates. An update comes every 16 ms.
+        /// </summary>
+        private const int CompareInterval = 30;
+        private int _updatesSinceCompare = CompareInterval;
+        private byte[]? _lastRaw;
+
         public void UpdateViewModel()
         {
+            Loaded = true;
             Reading = true;
-            if (_lastInventoryCount != Hook.InventoryEntries)
-                GetInventory();
-            
-            if (_lastStorageCount != Hook.StorageEntries)
-                GetStorage();
-
-            TotalInventoryEntries = Hook.TotalInventoryEntries;
-            MaxNormalItems = Hook.MaxNormalItems;
-            HeldSpecialItems = Hook.HeldSpecialItems;
-            MaxSpecialItems = Hook.MaxSpecialItems;
+            UpdateCounts();
             Reading = false;
+
+            if (++_updatesSinceCompare < CompareInterval) return;
+
+            _updatesSinceCompare = 0;
+            byte[] raw = ShownData.NormalItems.ReadRaw();
+            if (_lastRaw == null || !raw.AsSpan().SequenceEqual(_lastRaw))
+                RefreshInventory();
+        }
+
+        /// <summary>
+        /// Called when the character is unloaded or the game is closed.
+        /// </summary>
+        public void ResetViewModel()
+        {
+            Loaded = false;
+            _lastRaw = null;
+            _updatesSinceCompare = CompareInterval;
+            SelectedEntry = null;
+            Entries.Clear();
+            StatusMessage = string.Empty;
+        }
+
+        private void UpdateCounts()
+        {
+            EquipInventoryData data = ShownData;
+            InventoryCount = (int)data.NormalInventoryEntries;
+            TotalInventoryEntries = data.NormalInventoryEntries + data.KeyInventoryEntries;
+            MaxNormalItems = (int)data.NormalInventoryCap;
+            HeldSpecialItems = (int)data.KeyInventoryEntries;
+            MaxSpecialItems = (int)data.KeyInventoryCap;
         }
 
         public bool Reading { get; set; } = false;
 
-        private void GetInventory()
+        /// <summary>
+        /// Reads the shown list again. Rows that still hold the same item are updated in place, so the
+        /// selection and the scroll position stay.
+        /// </summary>
+        public void RefreshInventory()
         {
-            _lastInventoryCount = Hook.InventoryEntries;
-            IEnumerable inventory = Hook.GetInventory();
-            List<InventoryEntryViewModel> items = new();
+            InventoryItemList list = ShownData.NormalItems;
+            _lastRaw = list.ReadRaw();
+            _updatesSinceCompare = 0;
+            List<InventoryEntry> entries = list.GetInventoryList();
 
-            foreach (InventoryEntry entry in inventory)
+            bool sameRows = entries.Count == Entries.Count;
+            for (int i = 0; sameRows && i < entries.Count; i++)
             {
-                items.Add(new InventoryEntryViewModel(entry));
+                sameRows = entries[i].Index == Entries[i].Index && entries[i].RawItemId == Entries[i].RawItemId;
             }
 
-            PlayerInventory = new ObservableCollection<InventoryEntryViewModel>(items);
-            InventoryCount = PlayerInventory.Count;
-        }
-        
-        private void GetStorage()
-        {
-            _lastStorageCount = Hook.StorageEntries;
-            IEnumerable inventory = Hook.GetStorage();
-            List<InventoryEntryViewModel> items = new();
-
-            foreach (InventoryEntry entry in inventory)
+            if (sameRows)
             {
-                items.Add(new InventoryEntryViewModel(entry));
+                for (int i = 0; i < entries.Count; i++)
+                {
+                    if (!entries[i].Bytes.AsSpan().SequenceEqual(Entries[i].Entry.Bytes))
+                        Entries[i].Update(entries[i]);
+                }
+            }
+            else
+            {
+                InventoryEntryViewModel? selected = SelectedEntry;
+                Entries.Clear();
+                foreach (InventoryEntry entry in entries)
+                {
+                    Entries.Add(new InventoryEntryViewModel(entry));
+                }
+
+                SelectedEntry = selected == null
+                    ? null
+                    : Entries.FirstOrDefault(x => x.Index == selected.Index && x.RawItemId == selected.RawItemId);
             }
 
-            PlayerStorage = new ObservableCollection<InventoryEntryViewModel>(items);
-            InventoryCount = PlayerStorage.Count;
+            // The quantity of the selected row may have changed
+            OnPropertyChanged(nameof(CanEditQuantity));
         }
 
         private int _inventoryCount;
@@ -220,19 +258,56 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             get => _heldSpecialItems;
             set
             {
-                if (SetField(ref _heldSpecialItems, value) && !Reading)
+                if (SetField(ref _heldSpecialItems, value) && !Reading && !ShowStorage)
                 {
-                    Hook.HeldSpecialItems = HeldSpecialItems;
+                    Hook.PlayerGameData.HeldSpecialItems = HeldSpecialItems;
                 }
             }
         }
 
-        private InventoryEntryViewModel _selectedItem;
+        private InventoryEntryViewModel? _selectedEntry;
 
-        public InventoryEntryViewModel SelectedItem
+        /// <summary>
+        /// The row that has the focus in the list. With several rows selected it is one of them.
+        /// </summary>
+        public InventoryEntryViewModel? SelectedEntry
         {
-            get => _selectedItem;
-            set => SetField(ref _selectedItem, value);
+            get => _selectedEntry;
+            set
+            {
+                if (SetField(ref _selectedEntry, value))
+                {
+                    if (value != null) NewQuantity = Math.Max(1, value.Quantity);
+                    OnPropertyChanged(nameof(CanEditQuantity));
+                }
+            }
+        }
+
+        /// <summary>
+        /// True if the selected row is a stack, so it has a quantity that can be set.
+        /// </summary>
+        public bool CanEditQuantity => Loaded && (SelectedEntry?.IsStackable ?? false);
+
+        private int _newQuantity = 1;
+
+        /// <summary>
+        /// The quantity Set Quantity gives the selected row.
+        /// </summary>
+        public int NewQuantity
+        {
+            get => _newQuantity;
+            set => SetField(ref _newQuantity, value);
+        }
+
+        private string _statusMessage = string.Empty;
+
+        /// <summary>
+        /// What the last change to the list did.
+        /// </summary>
+        public string StatusMessage
+        {
+            get => _statusMessage;
+            set => SetField(ref _statusMessage, value);
         }
     }
 }

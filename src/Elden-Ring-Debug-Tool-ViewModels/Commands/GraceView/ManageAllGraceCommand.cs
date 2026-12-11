@@ -30,15 +30,20 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
             {
                 bool enable;
                 if (!(bool.TryParse(parameter as string, out enable)))
-                    throw new ArgumentNullException(nameof(parameter), "parameter was null. parameter must be a bool");
+                    return;
 
                 _graceViewViewModel.MassChange = true;
-                foreach (GraceViewModel grace in GraceViewModel.All)
+                try
                 {
-                    _graceViewViewModel.Hook.SetEventFlag(grace.EventFlagID, enable);
+                    foreach (GraceViewModel grace in GraceViewModel.All.ToArray())
+                    {
+                        _graceViewViewModel.Hook.SetEventFlag(grace.EventFlagID, enable);
+                    }
                 }
-
-                _graceViewViewModel.MassChange = false;
+                finally
+                {
+                    _graceViewViewModel.MassChange = false;
+                }
             });
         }
 
