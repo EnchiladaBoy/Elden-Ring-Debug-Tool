@@ -253,7 +253,13 @@
       <Maximum>9999</Maximum>
       <SortID>11000</SortID>
     </Field>
-    <Field Def="dummy8 pad3[1]">
+    <Field Def="u8 isDisableGet:1">
+      <DisplayName>isDisableGet - 製品版で入手不可か</DisplayName>
+      <Enum>EQUIP_BOOL</Enum>
+      <Description>製品版で入手不可か</Description>
+      <Maximum>1</Maximum>
+    </Field>
+    <Field Def="dummy8 pad3:7">
       <DisplayName>pad - pad</DisplayName>
       <Description>pad - pad</Description>
       <DisplayFormat>%u</DisplayFormat>

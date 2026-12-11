@@ -301,6 +301,76 @@
 2086020 (explained above)
 2086030 Unleash it upon them! A cursed blessing to all!
 2086040 (scream of pain)
+2102000 Lord brother.
+2102010 I'm going to be a god.
+2102020 If we honour our part of the vow,
+2102030 promise me you'll be my consort.
+2102040 I'll make the world a gentler place.
+2103000 O Horn-deck'd beast, from higher sphere deliver'd.
+2103005 O Horn-deck'd beast, from higher sphere deliver'd.
+2103010 Take root inside the tower's sculpted keepers.
+2103015 We beg of thee to dance and cavort.
+2103020 And perch'd within, we beg of thee; rise.
+2103025 And with the beauty of thy grand display...
+2103030 Dance and cavort, cleanse all that thou wilt.
+2103035 Cleanse away the foulness fate imposed.
+2103040 Cruelty, woe, and those who plague the tower.
+2103045 Cleanse away the strumpet's vile progeny.
+2103050 Cleanse away the strumpet's vile progeny.
+2104000 I am Radahn.
+2104010 Born of red-maned Radagon, and Rennala of the Full Moon.
+2104020 A lion bred for battle.
+2104100 My loyal blade. And champion of the festival.
+2104110 Both your deeds will ever be praised in song.
+2104120 Now, the vow will be honoured, and my Lord brother's soul will return.
+2104130 So that he may be my consort.
+2105000 I hereby swear.
+2105005 Lord brother.
+2105010 To every living being, and every living soul.
+2105015 At long last, you are returned.
+2105020 Now comes the age of our eden.
+2105030 A thousand year voyage guided by compassion.
+2105035 Tarnished one.
+2105040 Beginning here, love encompasses all.
+2105045 Aspiring Lord of the old order.
+2105050 No living thing will be denied, no deed censured.
+2105055 If you have known sin, if you grieve for this world,
+2105060 I am ready. To embrace the whole of it.
+2105065 then yield the path forward to us.
+2105070 Let us go together.
+2105075 To I, Miquella,
+2105080 Radahn, my promised consort.
+2105085 and my promised consort, Radahn.
+2106000 Mongrel intruder.
+2106005 Miquella spoke of thee...
+2106010 Thou'rt Tarnished, it seemeth.
+2106015 Thou'rt Tarnished, it seemeth.
+2106020 Mother, wouldst thou truly Lordship sanction,
+2106030 in one so bereft of light?
+2106040 Yet...my purpose standeth unchanged.
+2106050 Those stripped of the Grace of Gold shall all meet death.
+2106060 In the embrace of Messmer's flame.
+2107000 Enough...
+2107010 I have endured...more than enough...
+2107020 I ask you forgive me, dearest Nanaya...
+2107030 Ahhhhhh...
+2107040 Ahh...
+2110100 Gah...hah...
+2110110 I will not suffer...
+2110120 A lord devoid of light.
+2110130 O mother, forgive me.
+2110140 Grah!
+2110150 A-Argh...
+2110160 Gah... Phew...
+2110180 Soon, Tarnished.
+2110190 Wilt thou be taken in the jaws...
+2110200 Of the abyssal serpent, shorn of light.
+2111000 Make Miquella stop...
+2111010 Don't turn the poor thing into a god...
+2112000 Godhood would be Miquella's prison.
+2112010 A caged divinity...is beyond saving.
+2113000 You must kill Miquella...
+2113010 Grant him forgiveness.
 10001000 Have you heard of the Finger Maidens?
 10001001 They serve the Two Fingers, offering guidance, and aid, to the Tarnished.
 10001002 But you, I am afraid, are maidenless.
@@ -317,6 +387,11 @@
 10001106 It will summon a spectral steed named Torrent.
 10001107 Torrent has chosen you.
 10001108 Treat him with respect.
+10001110 Then it's settled.
+10001111 Summon me by grace to turn runes into strength.
+10001112 Ahh, another matter.
+10001113 Torrent has chosen you.
+10001114 Treat him with respect.
 10001200 I understand. I'm asking you to put faith in but a stranger.
 10001201 Yet I'm certain that we can reach an understanding.
 10001202 Summon me by grace if you should reconsider.
@@ -2379,6 +2454,8 @@
 22600403 Have you noticed the rare flowers growing in this village?
 22600404 I asked the villagers if you could pick some of them.
 22600405 And they said you'd be very welcome!
+22600410 Oh, hallo again, coz.
+22600411 I'm happy you came back.
 22600500 You know the huge vase, at the centre of our village?
 22600501 If you plant lovely flower seeds inside the big vase, coz...
 22600502 Those flowers will bloom all through the whole village!
@@ -2470,6 +2547,8 @@
 22607106 I can really have them, right?
 22607107 I understand. I'll get strong.
 22607108 Strong enough I deserve to have Uncle's insides.
+22607110 I'll begin my journey once I'm ready to go.
+22607111 As a warrior jar, in search of glory.
 22607200 I'm about to go on a journey.
 22607201 As a warrior jar, in search of glory.
 22607300 Oh, hallo again, coz.
@@ -2484,6 +2563,26 @@
 22608003 And thanks for everything.
 22608004 I'll never forget you, coz.
 22608100 I'll never forget you, coz.
+22608300 ...
+22608301 Coz...
+22608302 Tell me a story... About the big, wide world...
+22608303 ...
+22608400 ...
+22608401 Uncle Alexander, look!
+22608402 It's me! I'm a warrior jar too!
+22608403 ...
+22608500 ...
+22608501 Stop, no...
+22608502 Please, no, don't break us...
+22608503 ...
+22608600 ...
+22608601 They're wonderful, Diallos.
+22608602 So smooth, and silky...
+22608603 ...
+22608700 ...
+22608701 The tale of House Hoslow...
+22608702 ...is told in blood...
+22608703 ...
 22680000 Oh?
 22680100 What's the matter, coz?
 22680101 What's the matter, coz?
@@ -3529,6 +3628,7 @@
 30916005 Gullible, yes, but a good soul.
 30916006 Make certain that Tanith gets this.
 30916008 C'mon, Tanith, back on your high horse, where you belong.
+30916009 C'mon, Tanith, back on your high horse, where you belong.
 30916100 You're able, then?
 30916101 Then I can rest easy, my friend...
 30917000 Well, well, well?
@@ -3537,6 +3637,7 @@
 30917003 Cough up your coin, all of it!
 30917100 Hm? Wait, don't tell me, is that you?
 30917101 Oh, cripes, please, wait!
+30917105 I surrender! I surrender, I swear!
 30917200 Do you even hear me? I said "surrender", loud and clear!
 30917201 No one likes a bull-headed brute!
 30917202 You'd clobber your old mate, then, would you?
@@ -6263,6 +6364,11 @@
 33401103 If you haven't already, I advise you introduce yourself.
 33401104 Father is leader of the Roundtable.
 33401105 I'm sure talking to him will be worth your while.
+33401110 Ah, yes.
+33401111 I wonder if you've met my foster father?
+33401112 If you haven't already, I advise you introduce yourself.
+33401113 Father is leader of the Roundtable.
+33401114 I'm sure talking to him will be worth your while.
 33401200 It's about time I headed off.
 33401201 I'll see you again, warrior, should the fates deign it.
 33401800 You again...
@@ -6336,6 +6442,8 @@
 33407101 Some call me by the title of Lady, but I remain the same woman underneath.
 33407102 Though I have now abandoned my former guidance.
 33407103 I cannot express how much you've helped me.
+33407110 Should you become Elden Lord.
+33407111 I would gladly lighten your burden.
 33407200 Farewell, fellow warrior.
 33407201 I will remain, to summon the storm.
 33407202 But your guidance, and your fight...
@@ -7019,6 +7127,10 @@
 35106702 So that I can push aside these frightful thoughts...
 35106703 Ha...ha ha...
 35106704 Would that I could... Would that I could...
+35106710 It will make me forget, you say?
+35106711 So that I can push aside these frightful thoughts...
+35106712 Ha...ha ha...
+35106713 Would that I could... Would that I could...
 35107000 Oh, it's you.
 35107001 I've finally come to understand.
 35107002 The master was nothing more than a madman.
@@ -7073,6 +7185,7 @@
 70000102 Have patience. Until the time comes...and the roots call to you.
 70001000 ...
 70001001 O Marika, Queen Eternal. He is your unwanted child.
+70001002 O Marika, Queen Eternal. He is your unwanted child.
 70002000 ...
 70002001 O Sapling! Sweet sapling of glorious gold.
 70002002 Has your crystal teardrop ripened?
@@ -7510,7 +7623,1733 @@
 80187300 I've heard enough from you. Be gone.
 80187400 All that I wanted was solitude�
 95700000 <blank>
+101030000 Those stripped of the Grace of Gold shall all meet death.
+101030001 In the embrace of Messmer's flame.
+101040000 O lightless creature...
+101040001 Embrace thine oblivion, as shall I.
+101051000 Mother... Marika...
+101051001 A curse...upon thee...
+102029000 ...
+102030001 A-Ah!
+102030002 Who art thou, stranger...?
+102030003 ...by the look of thee, another of Messmer's peons, methinks.
+102030004 Tell me, dost thy kind never weary grow?
+102030005 How do these old bones fascinate thee yet?
+102030006 Our lands were by thy kind set aflame, our tower by thy kind veiled in shadow.
+102030007 Thou cam'st, robbing us of all, spoiling all. Have ye not basked in these deeds long enough?
+102030008 Listen, progeny of the wanton strumpet.
+102030009 For thy sins thou shalt have thy recompense— the sacred beast shall unleash its ire.
+102030010 Till then, with this old hag do what thou wilt, for all the good it'll do thee in the end!
+102031000 For what reason dost thou falter, villain?
+102031001 Enact thy sordid work with fullest pride.
+102031002 Else tuck away thy tail and leave for good,
+102031003 loathsome issue of the rotten strumpet!
+102032000 Be gone!
+102032001 These lands were ours since times of old.
+102040000 Well! 'Tis no surprise. Thou hast thy choice made!
+102040001 Act as thou wilt, but still must I ask... Is killing me truly within thy pow'r?
+102040002 Didst thou imagine I would beg thee cease?
+102040003 Nay, nay, do what thou wilt to this poor soul!
+102040004 Heaven shall judge thee all for thy deeds!
+102040005 Aaaaaargh!
+102041000 A-Argh!
+102041001 Again!
+102041002 Messmer's peon come to plague me!
+102041003 Act as thou wilt, but still must I ask... Is killing me truly within thy pow'r?
+102041004 Didst thou imagine I would beg thee cease?
+102041005 Nay, nay, do what thou wilt to this poor soul!
+102041006 Heaven shall judge thee all for thy deeds!
+102041007 Aaaaaargh!
+102050000 A curse upon thee, rotten miscreant.
+102050001 A curse upon the strumpet's progeny, upon Marika's children each and all.
+102050002 The curse of the omen shall strike thee down...
+102050003 In the form of the sacred beast's ire.
+102051000 May the curse strike thee...
+102051001 To the very last...
+102058000 ...
+102059000 ...A-Ah...
+102060001 ...O-Oh?
+102060002 Ah, such a joy to smell this scent again...
+102060003 Does a sculpted keeper stand before me?
+102060004 Ohh!
+102060005 As I felt the sacred beast's essence fade, a great anxiety welled up within.
+102060006 Forgive this old woman her foolish fears!
+102060007 Tis such a relief, I cannot express.
+102060008 After an eternity of the mind, our voices have at last reached the heavens.
+102060009 As evinced by thy gracious arrival.
+102060010 Ohh! Ohhh!
+102060011 A-A-Ah, Ohhh!
+102070000 I implore, vessel of the sacred beast...
+102070001 Have my son accompany thee to war.
+102070002 And dance thy dance of beauteous choler.
+102070003 Take vengeance upon Messmer and his lot.
+102070004 They who betrayed us, aye, they who burned us...
+102070005 Let them face in thy wrath their just deserts.
+102070006 My song will I sing...in service to thee.
+102071000 O Sculpted keeper, channel thy choler, into the most resplendent of dances.
+102071001 My song will I sing...in service to thee.
+102080000 O Horn-deck'd beast, from higher sphere deliver'd.
+102080001 We beg of thee to dance and cavort.
+102080002 Dance and cavort, cleanse all that thou wilt.
+102080003 Cruelty, woe, and those who plague the tower.
+102080004 Cleanse away the strumpet's vile progeny.
+102090000 Welcome,
+102090001 O glorious Sculpted Keeper.
+102090002 Thou'rt kind indeed, to this aged crone.
+102090003 ...
+102090004 Pardon me, my dear, where are my manners!
+102090005 Surely thou must hunger, O Sculpted Keeper?
+102090006 I prithee, partake of this modest dish.
+102090007 Tis only plain fare, but sup to the lees, and it will surely grant thee ample vigour.
+102091000 Shouldst thou be by hunger's pangs beset, I implore thee, partake of my stew.
+102091001 Thou'rt sure to feel thy vigour restored.
+102091002 Though, if the flavour doth thy tongue offend, I care not if thou throwest it away.
+102095000 Welcome,
+102095001 O glorious Sculpted Keeper.
+102095002 What a joy it is to see thee again.
+102095003 ...
+102095004 Thou possessest yet my scorpion stew...
+102095005 The broth is mine own little invention. 'Tis palatable for quite the long while.
+102095006 Shouldst thou be by hunger's pangs beset, I implore thee to partake of it.
+102096000 I implore thee, partake of my stew, shouldst thou be by hunger's pangs beset.
+102096001 Thou'rt sure to feel thy vigour restored.
+102096002 Though, if the flavour doth thy tongue offend, I care not if thou throwest it away.
+102097000 Welcome,
+102097001 O glorious Sculpted Keeper.
+102097002 What a joy it is to see thee again.
+102097003 ...
+102097004 Oh, I know...
+102097005 Dost thou hunger, noble guest?
+102097006 Prithee take with thee more scorpion stew.
+102097007 I've an inkling thou might have need of more.
+102098000 I implore thee, partake of my stew, shouldst thou be by hunger's pangs beset.
+102098001 Thou'rt sure to feel thy vigour restored.
+102098002 Though, if the flavour doth thy tongue offend, I care not if thou throwest it away.
+102100000 Heavens! Great and gallant Sculpted Keeper!
+102100001 I know it in my bones...
+102100002 Thy deed is done!
+102100003 A worthy deed no doubt, to bring our foes what surely was deserved recompense!
+102100004 Ohh! Ohhh!
+102100005 Heaven hath borne witness to our plight,
+102100006 thy gleaming wrath, and unparalleled dance.
+102100007 Though a trifle it might seem to thee, I have prepared a dish in celebration.
+102100008 T'would please me much if thou might partake.
+102100009 Partake, partake, until thou art sated.
+102110000 O Sculpted Keeper,
+102110001 I offer my thanks.
+102110002 Thou danced with passing wrath and beauty, such that rightfully avenged we would be...
+102110003 I have never known such joy as this.
+102120000 Sculpted Keeper,
+102120001 O great and gallant Sculpted Keeper...
+102120002 Wert thou by this old maid unduly push'd? Into facing such labours as thou didst?
+102120003 Has our grave resentment fettered thee?
+102120004 With such bounteous fury didst thou dance...
+102120005 I cannot presume thou didst not suffer...
+102120006 Please, I ask thee, allow thyself some rest.
+102120007 None of the tower would dare interfere.
+102120008 And if one should, I'll see to them myself!
+102120009 Ha ha ha...
+102121000 Apologies, O noble visitor.
+102121001 But wouldst thou permit me a little rest?
+102121002 Mine eyes are oft apt to glaze over—the years taking their toll, 'tis plain to see.
+102121003 Even telling dream from reality...is a task increasingly beyond me...
+102122000 Apologies, O noble visitor...
+102122001 But wouldst thou permit me a little rest...?
+102130000 Sculpted Keeper!
+102130001 What hath come over thee!
+102130002 Look at me! I am not thine enemy!
+102130003 Messmer and his sordid lot are elsewhere!
+102140000 Sculpted Keeper, art thou now becalmed?
+102140001 Worry not, thy deeds were not thine own.
+102140002 Twas the thrashing rage of the sacred beast, spilling out from within thee, I am sure...
+102140003 Tis bound to occur, once in a while...
+102140004 See! I am just fine. No harm done at all.
+102150000 I see thy purpose now! Clear as day!
+102150001 A sacrifice thou wouldst make of me.
+102150002 The sacred beast appeareth fully wroth, such tumult it wreaketh from within thee...
+102150003 Ohh! Ohhh!
+102150004 Feast upon these aged bones, sacred beast!
+102150005 Wolf down ev'ry crumb, and wax fully wroth!
+102150006 If this direful act serves the judgement thou shalt upon Marika's offspring loose—
+102150007 Then for thy cause will I gladly succumb!
+102150008 Aaaaaargh...
+102170000 Sculpted Keeper!
+102170001 What hath come over thee!
+102170002 I beg of thee, please halt thy hallowed hand!
+102180000 Sculpted Keeper, art thou now becalmed?
+102180001 Worry not, thy deeds were not thine own.
+102180002 Twas the thrashing rage of the sacred beast, spilling out from within thee, I am sure...
+102180003 Tis bound to occur, once in a while...
+102180004 See! I am just fine. No harm done at all.
+102190000 O sacred beast...
+102190001 I see thy purpose now! Wax wroth to thy heart's content, wild and free.
+102190002 And then...
+102190003 In exchange for this woman's life...
+102190004 Release the Sculpted Keeper from thy rage.
+102190005 I ask thee at my last, O sacred beast...
+102900000 <taking damage from different types of attacks>
+102900010 <takes a final lethal blow, and exhales a final breath>
+103010000 O-Oh... Ohh...
+103010001 O-Ohh! Ohhhhhh!
+103010002 The pain... The pain!
+103010003 My arms! My legs! Each lies a bloody ruin!
+103010004 Ah... A-Aaaaaargh!
+103010005 The pain... The exquisite pain...
+103011001 Bayle! Vile Bayle!
+103011002 O terror incarnate!
+103011003 There is life in me yet!
+103011004 I will soon feast upon your heart!
+103011005 Mark my words! You too shall know fear!
+103011006 Uaaaaargh!
+103012000 O-Oh...the pain...
+103012001 The exquisite pain...
+103020000 Please, no more.
+103020001 I am sorry. I repent!
+103020002 Come no closer. Oh, the horror.
+103020003 Please, savage me no further.
+103020004 O-Oh... Oh...
+103021000 Please, no more...
+103021001 Spare me your cruelty...
+103021002 O-Oh... Oh...
+103050000 Heh heh heh, ha ha ha!
+103050001 Ah ha ha ha!
+103050002 What a sight! A warrior true, if ever one there was!
+103050003 A fellow drake warrior!
+103050004 Igon, piteous Igon, do you not remember?
+103050005 Conjure your past! How once you were!
+103050006 When fear was yet foreign to ye!
+103050007 Heh heh... Ha ha ha!
+103060000 Ahh, drake warrior, dear friend.
+103060001 Grant me this one wish.
+103060002 Take this finger. My finger.
+103060003 Scale the jagged peak. Face Bayle the Dread. And when you do...
+103060004 Summon me. Summon my soul.
+103060005 My limbs are limbs no more. My heart is twice-over filled with fear.
+103060006 But a drake warrior I remain.
+103060007 And my soul yet lies on the mountain.
+103061000 Proud drake warrior, I beg of you.
+103061001 Scale the jagged peak. Face Bayle the Dread. And when you do...
+103061002 Summon me. Summon my soul.
+103070000 Curse you, Bayle!
+103070001 I hereby vow! You will rue this day!
+103070002 Behold, a true drake warrior! And I, Igon!
+103070003 Your fears made flesh!
+103080000 Solid of scale you might be, foul dragon...
+103080001 But I will riddle with holes your rotten hide!
+103080002 With a hail of harpoons!
+103080003 With every last drop of my being!
+103090000 Graaaaaargh!
+103090001 Bayle the Dread!
+103090002 You shall haunt me no longer!
+103100000 A-Ahhhhhh...
+103100001 B...Bayle...
+103100002 You shall know...fear yet...
+103120000 Oof!
+103121000 Pain!
+103130000 The exquisite pain!
+103130001 Graaaaaargh!
+103140000 Bayle! O terror incarnate!
+103140001 There is life in me yet!
+103150000 Bayle, terror incarnate.
+103150001 Your time will come...
+103160000 Oof!
+103161000 Drake warrior, hear me out!
+103161001 I have but one wish!
+103170000 Hah... Hah...
+103170001 ...Drake warrior, dear friend.
+103170002 Grant me this...one wish.
+103170003 Take this finger. My finger.
+103170004 Scale the jagged peak. Face Bayle the Dread. And when you do...
+103170005 Summon me. Summon my soul.
+103170006 My limbs are limbs no more. My heart is twice-over filled with fear.
+103170007 But a drake warrior I remain.
+103170008 And my soul yet lies on the mountain.
+103180000 Is this some manner of trial?
+103180001 To divine the mettle of my soul! Whether it befits a drake warrior?!
+103190000 You are no drake warrior.
+103190001 I fear ye not.
+103200000 Face Bayle the Dread, and when you do...
+103200001 Summon me. Summon my soul.
+103210000 Urgh!
+103211000 Ahh, behold!
+103211001 My soul! The soul of a drake warrior!
+103220000 Why did I entrust this fool...
+103220001 with my finger. With my soul?
+103230000 Did ye witness...?
+103230001 My soul. The soul of a drake warrior...?
+104020000 Leave now...
+104020001 Come no closer...
+104020002 No closer I say—the madness wells!
+104030000 Nyaaargh!
+104030010 Nyaaargh!
+104040002 The depths of your foolishness!
+105010000 ...
+105010010 ...
+105010020 ...
+105020000 Make Miquella stop...
+105020001 Don't turn the poor thing into a god...
+105030000 Godhood would be Miquella's prison.
+105030001 A caged divinity...is beyond saving.
+105040000 You must kill Miquella...
+105040001 Grant him forgiveness.
+106010000 Warrior true.
+106010001 Picture yourself. Feasting upon a dragon's essence.
+106010002 On the throbbing heart of the oldest, vilest dragon of them all.
+106010003 It would be the purest form of Communion.
+106010004 The fullest sating of your hunger,
+106010005 and your consummation, as a dragon whole.
+106020000 Yes, as it should be.
+106020001 Now, seek the jagged peak.
+106020002 There you will find Bayle, the oldest, and vilest, of all dragons.
+106020003 Landbound warrior. Follow your desire, and slay the foul beast.
+106020004 Devour its throbbing heart.
+106020005 I will grant you the strength required.
+106020006 In the name of my lord, Placidusax.
+106021000 Perhaps you have yet to feel true want.
+106021001 I am patient.
+106021002 There will come a day when hunger knocks.
+106022000 Warrior true. Do you feel the hunger?
+106022001 Then why not feast upon a dragon's essence.
+106022002 On the throbbing heart of the oldest, vilest dragon of them all.
+106025000 Warrior true. What is it that you need?
+106026000 Very well.
+106026001 If you hunger for Dragon Communion,
+106026002 and seek to slay Bayle, the vilest of dragons,
+106026003 then I shall grant you strength time and again.
+106026004 In the name of my lord, Placidusax.
+106030000 In a time long past, Bayle turned upon the Dragonlord.
+106030001 The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat.
+106030002 ...Becoming a sworn enemy of the brood.
+106030003 Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion.
+106030004 Landbound warrior. My lord, Placidusax, has shown your kind what must be done.
+106030005 Seek communion. Sate your boundless appetite.
+106030006 Feel the euphoria of a dragon's essence taking root in your meagre frame.
+106040000 I remember that name well.
+106040001 The broken drake warrior.
+106040002 Driven by bottomless hunger and fiery ambition.
+106040003 Precisely what the Dragonlord envisaged.
+106040004 for men who partake in Dragon Communion.
+106040005 The mad hunger and fierceness of spirit that only flows from those young and short of sight.
+106040006 He rather reminds me of Bayle, in fact.
+106040007 Such thoughts are unfathomable to ones as old as we.
+106050000 My dear lord, Placidusax.
+106050001 Tonight, like every night, my solace is yours.
+106050002 May it grant you sleep, in your place beyond time.
+106050100 ...
+106051000 Ah...
+106060000 ...
+106070000 I have broken my pledge.
+106070001 I succumbed to the deep slumber...
+106070002 ...that was meant for my Lord.
+106070003 Twas a craven act! Of a foul and lowly beast!
+106070004 Forgive me, good warrior.
+106070005 My Lord will no longer look upon me.
+106070006 I have fallen from grace. An old dragon no longer.
+106070007 Go on, leave me be.
+106071000 Go on, leave me be.
+106071001 My Lord will no longer look upon me.
+106072000 Ahh, finally, our wish is granted.
+106072001 Our dream, long yearned for, has come to pass.
+106072002 My Lord was blessed with great insight.
+106072003 He saw in the insatiable hunger and fierce spirit of man,
+106072004 the very things that would fell Bayle, our wretched nemesis.
+106072005 Warrior, you soar with the strength of dragons.
+106072100 Whereas I am fallen. Leave me be.
+106073000 Good warrior, leave me be.
+106073001 I can call myself an old dragon no longer.
+106080000 Is that the truth?
+106080001 Never, in all my years...
+106080002 How could you inflict such cruelty?
+106080003 No, that is not for me to judge.
+106080004 Whatever your hand in it, it was I who succumbed to the sweetness of slumber.
+106080005 The fault lies with me.
+106080006 I may be fallen, but I need not surrender my honour.
+106090000 ...
+106090001 On second thought,
+106090002 I believe you do owe me something for the transgression.
+106090003 On a mere whim, you've stripped me of my one and only Lord.
+106090004 As such, I require another—you.
+106090005 One day, may you become a dragon whole, a Lord of your own making.
+106090006 Lead me, and I will follow.
+106090007 My good Lord.
+106091000 My good Lord.
+106091001 Let me join you on your journey.
+106100000 My good Lord.
+107060000 Lord of the old order.
+107060001 Let us go together.
+107070000 I promise you.
+107070001 A thousand year voyage guided by compassion.
+107070010 Let your thoughts...be only of love.
+109010000 I've no interest in small talk.
+109010001 My only concerns are the concerns of Count Ymir.
+109010002 And you are not among them.
+109020000 Only, there is one thing I will say.
+109020001 Count Ymir's kindness is a gift. Should you cross him,
+109020002 you will sorely regret it.
+109021000 Be gone.
+109021001 There is nothing more to say.
+109030000 How did you...
+109030001 Did Count Ymir reward you with that?
+109030002 Hmm.
+109030003 Then I see you have gained his trust.
+109030004 And therefore, mine.
+109030005 I am Jolán. The Night is yours now to wield.
+109030500 Count Ymir spoke of you.
+109030501 That you had earned his trust.
+109030502 Hmm.
+109030503 Then you have earned mine, as well.
+109030504 I am Jolán. The Night is yours now to wield.
+109031000 Don't get the wrong idea.
+109031001 We are neither friends nor confidantes.
+109031002 I am merely honouring Count Ymir's wishes.
+109032000 Enough of you.
+109035000 Well, well, what is that...
+109035001 A reward from Count Ymir?
+109035002 Huh...
+109035003 If the Count has placed his trust in you, then so shall I.
+109035004 I am Jolán. The Night is yours now to wield.
+109035500 Ahh, who have we here...?
+109035501 Count Ymir spoke of you.
+109035502 That you had earned his trust.
+109035503 Hmm.
+109035504 Then you have earned mine, as well.
+109035505 I am Jolán. The Night is yours now to wield.
+109040000 I told you once.
+109040001 I've no interest in companionship.
+109040002 But I must admit.
+109040003 Count Ymir did seem very pleased.
+109040004 Perhaps an exception is in order.
+109045000 Ahh, who have we here...?
+109045001 Count Ymir seemed very pleased.
+109045002 And for that, I express my gratitude.
+109045003 I am Jolán. Loyal to Count Ymir.
+109045004 The Night is yours now to wield.
+109050000 Ymir is a shining star.
+109050001 In our eyes, the only star upon the black canvas of the night.
+109050002 Our meeting with the Count taught us of the star-draped sky.
+109050003 We know that we cannot reach out to touch it.
+109050004 But we can peer up at its brilliance, and heed its guidance.
+109050005 We will never again lose our way in the night.
+109051000 I have spoken far too freely.
+109051001 Pay me no mind. Let us focus on our shared purpose.
+109051002 Our service to Count Ymir.
+109052000 Now, be on your way.
+109055000 Tell me.
+109055001 Where did you find this?
+109055002 Hmm.
+109055003 No, do not explain.
+109055004 I have one star alone.
+109055005 And only his words will do...
+109055500 Stop.
+109055501 What did you just say?
+109055502 Hmmm.
+109055503 Wait, no. Say nothing.
+109055504 I have one star alone.
+109055505 And only his words will do...
+109056000 I will say this much.
+109056001 I am in your debt.
+109056002 But I will hear no more.
+109056003 I have one star alone.
+109056004 And only his words will do...
+109057000 Be on your way.
+109057001 I will hear no more about this.
+109060000 You were warned.
+109060001 Not to betray the kindness of Count Ymir.
+109060002 Appalling. Your lot never ceases to repulse me.
+109060003 Such willingness to exploit true largesse.
+109060004 Surrender. To the Night of Jolán.
+109065000 You have betrayed the kindness of Count Ymir.
+109065001 Appalling. Your lot never ceases to repulse me.
+109065002 Such willingness to exploit true largesse.
+109065003 Surrender. To the Night of Jolán.
+109070000 What have you done?
+109070001 You've wounded Count Ymir most irreparably.
+109070002 Such that he wishes for your death.
+109070003 And I must attend to the Count's concerns.
+109075000 You would abscond with it.
+109075001 The whole of Count Ymir's wisdom?
+109075002 You undeserving little miscreant.
+109075003 Surrender. To the Night of Jolán.
+109080000 You have only yourself to blame, base creature.
+109081000 Count Ymir...
+109081001 I, Jolán, am afraid that I...
+109090000 Why...
+109090001 Why did you cross Count Ymir?
+109092000 Oh, my dear star...
+109092001 A fine mother...you will be...
+109110000 Surrender. To the Night of Jolán.
+109120000 Count Ymir...
+109120001 The stars...the sky... I see them not...
+109121000 The Night is ever-dark.
+109121001 I need the stars... Give me light.
+109130000 Oh, it blinds...
+109130001 As if our Night simply never was...
+109131000 No light...anywhere at all...
+109131001 This is the night I know. Our Night...
+113010000 Those stripped of the Grace of Gold shall all meet death.
+113010001 In the embrace of Messmer's flame.
+113011000 All ye spurned by Grace.
+113011001 Kneel evermore. Before the flame of Messmer.
+113012000 Mark my words, graceless heathen.
+113012001 Thou shalt not evade the flame of Messmer.
+113020001 Thou shalt not evade the flame of Messmer.
+113021000 Queen Marika, behold!
+113021001 I have excised another. Another cancer to thy joy.
+113022000 Ahh, how could this be...
+113022001 Forsake me not...
+113022002 Queen Marika, my grace...
+113030000 Queen Marika, mother to us all.
+113030001 Favour me with thy grace.
+113030002 I have met many who would threaten or distress thee, and quelled each and all.
+113030003 And I hereby swear to never cease.
+113030004 So, please, grant me thy grace.
+113030005 Leave me with my solitary light...
+113031000 Queen Marika, I implore thee, bestow thy grace.
+113031001 Take not from me my solitary light...
+113040000 Ahh!
+113040001 Queen Marika. Dearest mother!
+113040002 I shall silence all who would trespass upon thy peace.
+113040003 As decreed by the Grace of Gold.
+113040004 Ahhh! No soul shall thy sanctity imperil!
+113050000 Ahh, ahh...
+113050001 I would not. Am I not pure? Defile thee, I would never.
+113050002 I ask, why wouldst thou think to purloin from me?
+113050003 Deignest thou not to look upon me?
+113050004 All this time, I held in my heart only thee!
+114010000 Fie, another? Treading the heels of Miquella?
+114010001 Then, as that woman would surely say, we are in our purposes well aligned...
+114010002 But understand—your kind are not forgiven.
+114010003 The Erdtree is my peoples' enemy—By Marika long betray'd, set aflame.
+114010004 I believe Miquella's apologies, when he says our delivery will come...
+114010005 But never will I see your kind as worthy.
+114020000 And yet, my oath I cannot overlook.
+114020001 If Miquella it is whom you would seek, then comrade, allow me to give you this.
+114020002 These are the sites of the crosses I've found.
+114020003 I urge you, follow after Miquella.
+114020004 As long as you abide by his footfalls, you will be no enemy to me.
+114021000 I urge you, follow after Miquella.
+114021001 As long as you abide by his footfalls, you will be no enemy to me.
+114022000 You have a knack for timing, my fellow.
+114022001 I've found the site of a new cross. Take this.
+114022005 New sites of crosses discovered. For you.
+114023000 Miquella has said as much himself—he wishes now to throw it all away.
+114023001 He says the act—though undoubtedly painful—will sear clean the Erdtree's wanton sin.
+114023002 The truth of his claim can be found at each cross.
+114023003 Tis evidence enough to earn my belief.
+114024000 Go to the misshapen tree of umbra.
+114024001 In that forsaken place, blood must spill—the blood of your fellows, the Erdtree faithful.
+114025000 Fie, another? Treading the heels of Miquella?
+114025001 Then, as that woman would surely say, we are in our purposes well aligned...
+114025002 But understand—your kind are not forgiven.
+114025003 The Erdtree is my peoples' enemy—By Marika long betray'd, set aflame.
+114025004 I believe Miquella's apologies, when he says our delivery will come...
+114025005 But never will I see your kind as worthy.
+114026000 And yet, my oath I cannot overlook.
+114026001 If Miquella it is whom you would seek, then comrade, allow me to give you this.
+114026002 It'll show you where crosses can be found.
+114027000 What's this?
+114027001 Do you think me in need of alms?
+114027002 Ah, but this dish...
+114027003 Tis fare o'the tower. I remember fondly this kin-clad scent.
+114027004 ...Brings back memories I'd all but forgot.
+114027005 This, by my troth, is but a dismal copy.
+114027006 Indeed, I think it rather plain to see...
+114027007 Things once broken can never be the same...
+114028000 Look. Take this for your troubles, won't you?
+114028001 I desire not to be in your debt.
+114029000 I've had my fill...
+114029001 Indeed, I have no wish...to wax nostalgic 'bout days gone by...
+114029002 Nor do I yearn to friendship kindle...
+114030000 Intriguing. What remains there to be said?
+114030001 Do you presume us allies, even now? Though Miquella's spell is newly broken?
+114030002 I must profess, the spell mattered little.
+114030003 Uphold his covenant Miquella shall, and in godhood redeem our rueful clan.
+114030004 Then Marika, and vilest Erdtree both, will at last be from divinity wrench'd.
+114030005 And surely I...contented I will be.
+114035000 Fie, another? Treading the heels of Miquella?
+114035001 A brazen fellow you must surely be, to loose your tongue to a stranger as I.
+114035002 Do you presume us allies, even now? Though Miquella's spell is newly broken?
+114035003 I must profess, the spell mattered little.
+114035004 Uphold his covenant Miquella shall, and in godhood redeem our rueful clan.
+114035005 Then Marika, and vilest Erdtree both, will at last be from divinity wrench'd.
+114035006 And surely I...contented I will be.
+114040000 But first, clear resounds the call of vengeance.
+114040001 The impaler, Messmer, must pay his due.
+114040002 In vengeance for the flames, my blade I wield...
+114040003 How could I allow myself to forget?
+114040004 Revenge alone assures me peace of mind.
+114050000 Think not to hinder me upon my path.
+114050001 Lest you too wish to face the reckoning.
+114060000 Messmer! Foe of my beloved people!
+114060001 In vengeance for the flames, my blade I wield!
+114061000 Have I made it known, accursed Messmer?
+114061001 My clan's suff'ring? Their pain? All that they felt?
+114061002 Do you understand now, your ugliness?
+114061003 Aaaaaargh!
+114070000 We meet again I see, comrade-in-arms.
+114070001 Upon his end, did you see Messmer's face?
+114070002 Twas sublime—a very tangle of snakes!
+114070003 To think he dared to call us savages.
+114070004 When he himself was most base of all.
+114070005 Ha ha ha ha!
+114080000 To say the least, I am to you indebted.
+114080001 Yet unquenched remains my thirst for revenge.
+114080002 The death of Messmer was merely the start.
+114080003 Now comes the piper to collect from Marika, her offspring, and all the Erdtree's denizens...
+114080004 In vengeance for the flames, my blade I wield...
+114080005 If Miquella's redemption soothes the ache...that throbs within, demanding blessed vengeance...
+114080006 Then I wish not to be by him redeemed.
+114081000 If Miquella's redemption soothes the ache...that throbs within, demanding blessed vengeance...
+114081001 Then I wish not to be by him redeemed.
+114090000 What cruelty's this...
+114090001 Who would rob me of my one vital purpose?
+114090002 Am I so feeble, witless, dull of blade...
+114090003 That vengeance was never to have been mine?
+114100000 O mother, O most cherished wife and child.
+114100001 It seems vengeance was not mine to enact.
+114100002 Where now should I point my tired blade...
+114101000 Where now should I point my tired blade...
+114110000 In the end, I knew this day would come.
+114110001 The nature of your kind, I am certain, will always show itself, given time.
+114110002 Interfere not with my business, zealot.
+114111000 What could your purpose possibly be?
+114111001 I do not recollect begging for help.
+114112000 I ask you stay back—this is my revenge.
+114120000 In the end, I knew this day would come.
+114120001 The nature of your kind, I am certain, will always show itself, given time.
+114120002 Interfere not with my business, zealot.
+114121000 So, your mongrel blood shows through at last.
+114121001 I was a fool to expect more of you.
+114121002 Small wonder Miquella employed his spells.
+114122000 Do not interfere—this is my revenge.
+114123000 Apologies...
+114123001 O Mother, wife, and...chil...
+114150000 Tis just as the woman said it would be.
+114150001 Lord of the Erdtree, Lord of Marika...
+114150002 You too deserve to face the reckoning.
+114155000 Lord of the Erdtree, Lord of Marika...
+114155001 You too deserve to face my reckoning.
+114170000 Your lord is slain.
+114170001 And you are next, Marika.
+114180000 O Miquella...
+114180001 Please...redeem our...clan...
+115010000 Hello there.
+115010001 Together, we work.
+115010002 Together, for Miquella the Kind.
+115010003 Many things, we have found.
+115011000 Many things, we have found.
+115012000 Welcome...
+115013000 Good bye.
+115020000 I like finding things.
+115020001 For you, Lady Leda, her allies, and the forager brood.
+115020002 Things bring joy to all.
+115030000 One of the forager brood was killed.
+115030001 This thing, is a tragedy.
+115030002 This thing, cannot be forgiven.
+115040000 You hurt one of the forager brood.
+115040001 This thing, cannot be forgiven.
+115050000 Oh, I know.
+115050001 This is for you.
+115050002 The forager brood
+115050003 give their thanks.
+115055000 Oh, I know.
+115055001 Give this to Thiollier.
+115055002 He asked me to find it.
+115055003 I finally found it.
+115056000 You come often.
+115056001 You enjoy things.
+115056002 I like finding things.
+115056003 I like you.
+115060000 I don't feel it. It's broken.
+115060001 Kind Miquella's light is gone.
+115060002 But I stand tall.
+115060003 Together, we work.
+115060004 Together, for Miquella the Kind.
+115061000 I never change.
+115061001 Always friend to you.
+115062000 Hello.
+115063000 Till we meet again.
+115065000 Hello there.
+115065001 Together, we work.
+115065002 Even if Kind Miquella's light is broken.
+115065003 So, I find things. Many things.
+115070000 I don't know what to do.
+115070001 Our mother abandoned her brood.
+115070002 She did not love us.
+115070003 We are her children, what should we do?
+115070004 Must we be sad forever?
+115080000 Hm.
+115080001 Maybe that's Kindly Miquella's love.
+115080002 Love for all the unloved.
+115080003 Love, to banish the pain.
+115081000 Yes.
+115081001 The unloved, every single one of us...
+115081002 can banish our pain forever.
+115090000 Hmm.
+115090001 Sad, forever.
+115090002 Sad, forever and ever.
+115091000 Sad, forever and ever.
+115100000 Good bye...
+115110000 Mm.
+115110001 I don't know either.
+115111000 I don't know how to be.
+115115000 I don't know how to be.
+115115001 Still. I have my brood.
+115115002 I enjoy foraging.
+115115003 It is enough.
+115116000 I enjoy foraging.
+115116001 It is enough.
+115120000 My brood is no more.
+115120001 No one comes to visit.
+115120002 Not Lady Leda. Not Father Dane. Not Sir Ansbach.
+115120003 Not Freyja. Not Thiollier. Not the hornsent.
+115120004 Where have they all gone?
+115121000 Thank you.
+115121001 No one comes to visit. Except you.
+115130000 Till we meet again.
+115140000 You are no friend.
+115140001 A tragedy, this is.
+115141000 You hurt...forager brood.
+115141001 Please, no more.
+115142000 Sad, forever?
+115142001 Brood always bad?
+115145000 You and I, fighting.
+115145001 A tragedy, this is.
+115146000 Miquella the Kind...
+115146001 will help us forget.
+115147000 One day, you will forget.
+115147001 The guidance...
+115148000 Sad, forever?
+116010000 You must be the Tarnished.
+116010001 I am Ansbach. Formerly in service to Lord Mohg.
+116010002 But now, like you, another soul guided by Kindly Miquella.
+116010003 I'm hardly the steady hand I once was. My fighting days are far behind me.
+116010004 Which is why I have chosen to dedicate myself to investigation.
+116010005 To discern Tender Miquella's ultimate purpose.
+116010006 I'd rather not volunteer service to a new master unless I know that I can be of use.
+116020000 May I request a service of you?
+116020001 Six crosses, identical to this one, have been discovered in these lands.
+116020002 They are akin to Tender Miquella's footprints. Or gravestones, which mark what he's left behind.
+116020003 If you discover any more crosses,
+116020004 be certain to tell me.
+116020005 I presume you, too, are keen to know.
+116020006 Just what Kind Miquella is doing here.
+116021000 If you discover any more crosses,
+116021001 be certain to tell me.
+116021002 I presume you, too, are keen to know.
+116021003 Just what Kind Miquella is doing here.
+116022000 Righteous Tarnished. What brings you here?
+116025000 Oh, you must mean Sir Moore.
+116025001 Sir Moore is a kind and stalwart ally.
+116025002 He provisions our little outfit.
+116025003 Sir Moore traffics with the forager brood.
+116025004 His brethren who collect supplies from all corners of the land.
+116025005 No doubt they find inspiration in his many virtues.
+116025006 These are not your foes, Tarnished.
+116025007 Should you spot any forager brood, be sure to mind your manners.
+116030000 Well, I am much obliged.
+116030001 As suspected, Kindly Miquella has visited the lands which hold the tower.
+116030002 And appears intent on wholly dispossessing himself of his flesh.
+116030003 He must be seeking entrance to the tower of shadow.
+116040000 Well, I am much obliged.
+116040001 I can hardly believe it, he's divested himself of his very eye...
+116040002 Tender Miquella's eye is no mere morsel of flesh.
+116040003 It is a vessel of soaring grace. Proof of his Empyrean lineage.
+116040004 I wonder, does Miquella the Kind intend to sever his very birthright?
+116040005 His fate as a child of the Erdtree?
+116045000 Well, I am much obliged.
+116045001 To think there was a cross left in such a faraway place...
+116045002 And that deep-purple water lilies would be blooming there.
+116045003 This can only mean Kindly Miquella has divested himself even of that...
+116045004 His adoring other self, his blossom of slumber.
+116050000 Righteous Tarnished. I have reasoned through my findings.
+116050001 Concerning Kind Miquella's intentions—why he is here.
+116050002 The full picture is yet to coalesce,
+116050003 but we do know that he is bound for the tower of shadow.
+116050004 And that is where he intends to rise to true godhood...
+116050005 The tower of shadow houses a divine gateway.
+116050006 A well-kept secret, it was, but...
+116050007 The gateway was once the birthplace of a god.
+116050008 A god we know all too well.
+116060000 Kindly Miquella has discarded his Great Rune.
+116060001 The fog that vexed my aging faculties has been lifted.
+116060002 And follies better left forgotten haunt me once again.
+116060003 ...
+116060004 Once, in an attempt to free Lord Mohg from his enchantment,
+116060005 I challenged Tender Miquella, only to have my own heart rather artfully stolen.
+116060006 I knew not how weak I was.
+116060007 I believed that with sufficient mastery, even an Empyrean would be within reach of my blade.
+116060008 I could not have been more mistaken...
+116060009 Miquella the Kind...is a monster.
+116060010 Pure and radiant, he wields love to shrive clean the hearts of men.
+116060011 There is nothing more terrifying.
+116061000 Righteous Tarnished. Miquella the Kind makes my blood run cold.
+116061001 I am loath to admit it, but even at this very instant I wish to run very far away indeed.
+116065000 You must be the Tarnished.
+116065001 I am Ansbach. Formerly in service to Lord Mohg.
+116065002 But now, like you, another soul guided by Kindly Miquella.
+116065003 I'm hardly the steady hand I once was. My fighting days are far behind me.
+116066000 Yes, I am well aware.
+116066001 Kindly Miquella has discarded his Great Rune.
+116066002 The fog that vexed my aging faculties has been lifted.
+116066003 And follies better left forgotten haunt me once again.
+116066004 ...
+116066005 Once, in an attempt to free Lord Mohg from his enchantment,
+116066006 I challenged Tender Miquella, only to have my own heart rather artfully stolen.
+116066007 I knew not how weak I was.
+116066008 I believed that with sufficient mastery, even an Empyrean would be within reach of my blade.
+116066009 I could not have been more mistaken...
+116066010 Miquella the Kind...is a monster.
+116066011 Pure and radiant, he wields love to shrive clean the hearts of men.
+116066012 There is nothing more terrifying.
+116070000 Righteous Tarnished. It's been some time.
+116070001 After unburdening my soul to you, I had hoped to make a fresh start.
+116070002 But there was one thought I could not dislodge from my mind.
+116070003 So here I am, quite unable to move on.
+116071000 Righteous Tarnished. It's been some time.
+116071001 ...There was one thought I could not dislodge from my mind.
+116071002 So here I am, quite unable to move on.
+116080000 After Lord Mohg's slaying at his dynastic palace,
+116080001 it appears his body has been absconded with.
+116080002 And taken straight to Kind Miquella.
+116080003 Surely you recall that I once served Lord Mohg as a Pureblood Knight.
+116080004 After failing him in every regard, and losing sight of my vows,
+116080005 I'd do anything to make amends, in whatever meagre way I can.
+116090000 What could they possibly have in mind for Lord Mohg's remains?
+116090001 The implications are rather...unnerving.
+116095000 Freyja, by the gods...
+116095001 She must be feeling the need to reaffirm her allegiance before she heads to war...
+116095002 A true Redmane she is, hardly troubled by the rot.
+116095003 But no-one is without their shortcomings...
+116095004 She has a hard road ahead...
+116096000 Hmm, it does make one think...
+116096001 Perhaps our concerns are but two sides of the same coin?
+116100000 Well, what's this...
+116100001 ...
+116100002 Yes, yes, I should have known.
+116100003 Even the truth was itself mere folly.
+116100004 As if using Lord Mohg to gain entrance to the land of shadow were not enough,
+116100005 he plans to use his corpse as the vessel of his king consort.
+116100006 He has forsaken Lord Mohg's soul. He desires only his empty shell.
+116100007 It beggars belief, but…
+116100008 I'm afraid Tender Miquella fails to grasp the humiliation implied by this act.
+116100009 One thing is certain. My dear lord deserved better.
+116110000 Righteous Tarnished. You have my gratitude.
+116110001 You have given me the answers I needed.
+116110002 But I can hardly fathom it. Such folly, unto the end.
+116110003 I am a warrior, but I've aged. I cannot afford to act hastily.
+116110004 Curse it all. I know my limits.
+116110005 I could spend the rest of my life honing my craft, and still that creature would be out of my blade's reach.
+116111000 The absolute folly of it all.
+116120000 Righteous Tarnished.
+116120001 Could you please give this to Freyja?
+116120002 Thanks to you, she, too, will have the answer she requires.
+116120003 Freyja possesses a youth I no longer have.
+116120004 This knowledge will surely stoke the flames of valour within her.
+116120005 Yes, I can see her barreling into the fray right now...
+116121000 Perhaps I shouldn't meddle in her affairs...
+116121001 But this is the only way I can help...
+116125000 Freyja, by the gods...
+116125001 She must be feeling the need to reaffirm her allegiance before she heads to war...
+116125002 A true Redmane she is, hardly troubled by the rot.
+116125003 ...
+116125004 Righteous Tarnished.
+116125005 Could you please give this to Freyja?
+116125006 Thanks to you, she, too, will have the answer she requires.
+116125007 Yes, I can see her barreling into the fray right now...
+116130000 Ha ha ha...
+116130001 I should have expected as much from Freyja!
+116130002 Some things simply never occur to her.
+116130003 Paralyzing fear. True despair.
+116131000 That's Freyja, through and through.
+116210000 Ungh...
+116210001 What on earth is the matter?
+116220000 Have you come to your senses?
+116220001 Now, there's no need for any hand-wringing.
+116220002 The way the world is, I'd say it's a wonder people don't lash out more often.
+116230000 There is no denying it, now.
+116230001 A culling appears to be on the cards.
+116230002 One that won't overlook even an aging soldier as myself...
+116240000 Righteous Tarnished.
+116240001 You should have taken stock of your limitations.
+116250000 I only wanted to play my part...
+116250001 Curse these ageing bones...
+116260000 So, you would cull an old man such as I?
+116260001 You are thorough indeed, Lady Leda. I would expect nothing less.
+116260002 As you surmise, I do have my doubts.
+116260003 And will not simply lay down and die with them.
+116270000 Have you lost your wits?
+116270001 By my troth, you have no such debt to this old man.
+116270002 Though I gladly welcome your decision.
+116270003 Now I might even live to see the morrow...
+116281000 Lady Leda, I ask you keep Kindly Miquella in your care.
+116290000 So, you would cull an old man such as I?
+116290001 You are thorough indeed, Lady Leda. I would expect nothing less.
+116290002 As you surmise, I do have my doubts.
+116290003 And will not simply lay down and die with them.
+116300000 So, you've taken Lady Leda's side.
+116300001 I'm glad she stands with an ally.
+116300002 She tends to overestimate...
+116300003 The burden she might carry alone.
+116310000 Well, this is an unexpected victory.
+116310001 It seems I have my uses yet...
+116320000 I've utterly failed you both...
+116320001 Miquella the Kind, Lord Mohg...
+116330000 I am Ansbach of the Pureblood Knights.
+116330001 I stand with blade aloft, blood afire.
+116330002 For the dignity of my lord and master, Mohg.
+116340000 Righteous Tarnished. It appears that our interests have aligned.
+116340001 A balm upon my soul it is, that we do not meet today as enemies.
+116340002 Now, my blade. Watch closely.
+116350000 Ha-hah!
+116350001 How readily the sensation returns! The runaway spirit of war!
+116360000 Lady Leda. Your suspicions were dead-on.
+116360001 In the end, I could not bury the memories.
+116360002 Of Lord Mohg, and our pact of blood.
+116370000 Well, good Freyja.
+116370001 It will be my honour to test my blade against a Redmane.
+116380000 Lord Mohg, your honour...
+116380001 Was my only...
+116385000 Righteous Tarnished. That was an astounding battle, to be sure.
+116385001 Now I suppose this leaves only one.
+116385002 But in truth, I cannot calm my quivering. Challenging a god is no small matter.
+116386000 Only one more to go.
+116386001 But in truth, I cannot calm my quivering. Challenging a god is no small matter.
+116387000 I am afraid I underestimated the lad.
+116387001 Appearing frail in both body and mind, I presumed he'd be like to stumble upon the field of battle...
+116387002 What a fool I was.
+116387003 He serves another master, but Sir Thiollier performed magnificently.
+116387004 Perhaps he too quivers with anticipation.
+116387005 As do we.
+116388000 Oh, something you want to get off your chest?
+116388001 Well, you needn't worry.
+116388002 It was you, wasn't it? Who defeated Lord Mohg.
+116388003 ...
+116388004 Fear not, I bear no grudge against you.
+116388005 His Eminence was felled in an honourable duel, and such are the risks of seeking Lordship.
+116388006 Besides, what right have I to complain? I blame the enchantment more than anything.
+116388007 Righteous Tarnished. We will have our victory.
+116388008 I swear upon my blood.
+116389000 Righteous Tarnished. We will have our victory.
+116389001 I swear upon my blood.
+116390000 General Radahn. A pleasure to see you, after all this time.
+116390001 But those remains do not belong to you.
+116390002 Lord Mohg will have his dignity.
+116400000 Righteous Tarnished. Become our new lord.
+116400001 A lord not for gods, but for men.
+117010000 Ahh, Lady Leda spoke of you.
+117010001 You're that Tarnished. Guided here by Kindly Miquella. Weren't we all.
+117010002 I am Freyja. I once fought alongside General Radahn.
+117010003 In battle, you can be sure I'll hold my own.
+117011000 Oh, another thing.
+117011001 Did you speak to our dour little friend?
+117011002 If you've yet to do so, have him give you a map of the crosses' whereabouts.
+117011003 You'll find more of them dotted about these lands.
+117011004 They are Miquella the Kind's footprints.
+117012000 If you've yet to do so, be sure to have our dour little friend share his map of crosses.
+117012001 Assuming you intend to trace Kind Miquella's path...
+117013000 In battle, you can be sure I'll hold my own.
+117020000 Ah, well met.
+117020001 That was a fine battle indeed.
+117020002 It heartens me, that another warrior stands among us. Among the beckoned.
+117021000 Ah, Lady Leda spoke of you.
+117021001 You're that Tarnished. Guided here by Kindly Miquella. Weren't we all.
+117021002 I am Freyja. I once fought alongside General Radahn.
+117021003 You demonstrated great valour in battle.
+117021004 It heartens me, that another warrior stands among us. Among the beckoned.
+117030000 Long ago, I was stricken by scarlet rot in the Swamp of Aeonia.
+117030001 Immobile, feverish, and in great pain, I was entirely resigned to death.
+117030002 I was left behind, and only Kindly Miquella was good enough to seek me out.
+117030003 My wound was swollen and festering—exuding a most pungent odour—
+117030004 and yet he drained the poison from it.
+117030005 ...Despite my wretched visage.
+117030006 Now, I consider this wound my compass.
+117031000 Let us both take Kindly Miquella's guidance to heart.
+117031001 May we meet again on the battlefield, brave warrior.
+117032000 May we meet again on the battlefield, brave warrior.
+117035000 Do you wonder why the eternally dour fellow keeps his distance?
+117035001 He's one of the tower's hornsent.
+117035002 I can only assume he fights for his own reasons, and carries his own burdens.
+117035003 But we needn't concern ourselves with his affairs.
+117035004 He, too, was charmed by Kindly Miquella, and guided here.
+117035005 And that makes us allies.
+117035006 We're not gods, you and I. Even if we did manage to dig up the secrets of his past...
+117035007 I doubt our meddling could ever amount to much.
+117040000 Oh, there you are.
+117040001 Good. If you happen to see Lady Leda,
+117040002 tell her that I'm striking out on my own.
+117040003 Don't worry. I've no mind to cross any of you.
+117040004 The guidance of Kind Miquella remains etched into my very flesh.
+117040005 It's only, there's something that I must know.
+117041000 Ah, Lady Leda spoke of you.
+117041001 You're that Tarnished. Guided here by Kindly Miquella. Weren't we all.
+117041002 I am Freyja. I once fought alongside General Radahn.
+117041003 You picked quite the time to show up, with the enchantment having faded...
+117041004 No matter. If you happen to see Lady Leda,
+117041005 tell her that I'm striking out on my own.
+117041006 Don't worry. I've no mind to cross any of you.
+117041007 The guidance of Kind Miquella remains etched into my very flesh.
+117041008 It's only, there's something that I must know.
+117042000 Ahh, Lady Leda spoke of you.
+117042001 You're that Tarnished. Guided here by Kindly Miquella. Weren't we all.
+117042002 I am Freyja. I once fought alongside General Radahn.
+117042003 You demonstrated great valour in battle.
+117042004 But this wasn't the best time to show up, now the enchantment's faded...
+117042005 No matter. If you happen to see Lady Leda,
+117042006 tell her that I'm striking out on my own.
+117042007 Don't worry. I've no mind to cross any of you.
+117042008 The guidance of Kind Miquella remains etched into my very flesh.
+117042009 It's only, there's something that I must know.
+117043000 I'll be out on my own for some time.
+117043001 There's something I must know.
+117050000 Kindly Miquella spoke...
+117050001 of the vow he once made with General Radahn.
+117050002 And...it is here the vow shall be honoured.
+117050003 I am a Redmane.
+117050004 I must know the nature of the vow.
+117060000 There is no need for concern.
+117060001 I will be true to my word.
+117060002 Though I do feel a hint of regret.
+117060003 Lady Leda, honourable Ansbach, and warriors like you, are all of a special breed.
+117060004 How glorious it would have been, had we met in battle as sworn enemies.
+117061000 There is no need for concern.
+117061001 I will be true to my word.
+117061002 Though I do feel a hint of regret.
+117061003 Lady Leda and honourable Ansbach are of a special breed.
+117061004 How glorious it would have been, had we met in battle as sworn enemies.
+117070000 Hmm, let me see...
+117070001 Fickle, fidgety little letters.
+117070002 I should wipe you clean off the page.
+117071000 Ahh... Now, now, Freyja. Don't let it rile you up.
+117071001 Take it slow, take it slow.
+117072000 By my lord...
+117072001 Will I ever make sense of this jumble?
+117080000 Oh. Hello.
+117080001 I'm afraid I'm busy.
+117080002 ...A curse upon my lack of foresight.
+117080003 I should have asked Ansbach to impart his knowledge when I had the chance.
+117081000 I'm afraid I'm busy.
+117081001 Truly, I should have asked Ansbach to impart his knowledge when I had the chance.
+117090000 From Sir Ansbach, to me?
+117090001 What on earth could it...
+117090002 Oh...? Hmm...?
+117090003 Yes, of course, I see.
+117090004 As the festival of war concluded, General Radahn's soul met an honourable end.
+117090005 But Kindly Miquella wishes to revive it.
+117090006 ...Which is fine by me.
+117090007 I know it would pain old Jerren, but war has always suited General Radahn best.
+117090008 And certainly far more than any honourable death.
+117090009 Endless war to invigorate the soul.
+117090010 As befits General Radahn, the great lion.
+117100000 Thank you. Now I've finally cast off my misgivings.
+117100001 Give my regards to honourable Ansbach.
+117100002 Tell him if we should meet in battle,
+117100003 to face your bow would be fine enough, but to face your blade would be an honour.
+117110000 Brave warrior. Perhaps next time we, too, will meet on the battlefield.
+117111000 All that remains is the fight. For our Kind Miquella.
+117210000 Ngh!
+117210001 What's the matter with you?
+117220000 Are you done?
+117220001 Kindly Miquella's enchantment has expired.
+117220002 It can be disorientating, to say the least.
+117230000 Looking for a fight, are you.
+117230001 Fine by me.
+117230002 Those squirmy little letters were driving me mad.
+117230003 And I've vigour to spare.
+117240000 Looking for a fight, are you.
+117240001 Haven't you any patience whatsoever?
+117240002 No matter. I could do with a warm-up.
+117250000 What a pitiful place to meet your end.
+117250001 A warrior should know—any fight might be your last.
+117260000 What's the matter with you...
+117260001 Lady Leda, beware.
+117270000 I am the Redmane, Freyja.
+117270001 The time has come.
+117280000 I could not hope for a worthier foe.
+117280001 This is our moment. Let's make it something to remember.
+117290000 I never could have imagined it.
+117290001 That you might be the Erdtree's rightful lord.
+117290002 Ha ha ha... Such as it is, this battle could not be more fitting.
+117290003 For the birth of a new god, and the coming of a lord!
+117300000 Thank you, Sir Ansbach.
+117300001 The mere sight of your blade sets my heart aflutter.
+117300002 All the more I yearn to crush it in my grasp!
+117310000 There can only be one lord.
+117310001 And you are not worthy.
+117320000 I offer this fight...
+117320001 To Miquella the Kind. And Rada...
+117330000 You were fine...in your part...
+117330001 Truly, a glorious battle...it was...
+118010000 Ahh, were you guided here by Kindly Miquella?
+118010001 I am Leda. And like you, I was guided by faith along his honourable path.
+118010002 Touch the withered arm, and you too, will be transported.
+118010003 To the realm of shadow where Miquella the Kind now dwells.
+118010004 My compatriots are there already.
+118010005 Like us, they have heard Kindly Miquella's call.
+118010006 If you can find them, they are certain to lend you aid.
+118020000 Come, now. Touch the withered arm, and travel to the realm of shadow.
+118020001 I will not be far behind. May we meet again.
+118030000 Hello again.
+118030001 Did you meet my compatriots?
+118030002 They're quite the congregation. From places as far and wide as you can imagine.
+118030003 Doubtless they'd have all come to blows at first glance...
+118030004 Were it not for the charm Kindly Miquella put upon us.
+118030005 This is what allows us to serve together.
+118030006 The work of a living god.
+118031000 We are all utterly captivated by Kindly Miquella.
+118031001 It is what binds us together.
+118032000 Oh, that man is known as Dane.
+118032001 He's been in the service of Miquella the Kind longer than I.
+118032002 He might be solemn of cheer, but is a fierce warrior nevertheless.
+118032003 There's no cause for concern—
+118032004 Dane's reluctance to speak to you is no fault of your own.
+118032005 We've been acquainted for quite some time, but even I am yet to hear his voice.
+118032006 Perhaps one day.
+118033000 Wondering about the hornsent, are you?
+118033001 True enough, in any other circumstance he'd be at our throats...
+118033002 Long ago, Queen Marika commanded Sir Messmer to purge the tower folk.
+118033003 A cleansing by fire.
+118033004 It's no wonder the hornsent holds the Erdtree in contempt.
+118033005 That aside, man is by nature a creature of conquest.
+118033006 And in this regard, the tower folk are no different.
+118033007 They were never saints.
+118033008 They just happened to be on the losing side of a war.
+118033009 But it's still a wretched shame.
+118035000 Ah, finally we meet.
+118035001 I am Leda. I missed my chance to speak with you last time,
+118035002 but you too must have been guided here by Kindly Miquella.
+118035003 Have you met my compatriots?
+118035004 They were drawn here by Miquella the Kind, much like you, following the path he himself trod.
+118035005 You must have been surprised to see such a band, each come from places far and wide...
+118035006 Doubtless they'd have all come to blows at first glance...
+118035007 Were it not for the charm Kindly Miquella put upon us.
+118035008 That is what allows us to serve together.
+118035009 The work of a living god.
+118040000 Oh, hello.
+118040001 Did you feel it? Miquella the Kind's enchantment appears to have broken.
+118040002 But while my devotion to Kindly Miquella remains unchanged,
+118040003 by my troth, I am not so sure about the others.
+118040004 No, wait. Perhaps this is a blessing in disguise.
+118040005 I can wield my sword to cull the undeserving, those unfit to bask in Tender Miquella's presence.
+118040006 I should've thought of this earlier.
+118041000 Right. It's time to begin ferreting out....
+118041001 Those of us who don't deserve to be at Kindly Miquella's side...
+118042000 Ah, finally we meet.
+118042001 I am Leda. I missed my chance to speak with you last time,
+118042002 but you too must have been guided here by Miquella the Kind.
+118042003 Then you must have felt it. Tender Miquella's enchantment has broken.
+118042004 But while my devotion to Kindly Miquella remains unchanged,
+118042005 by my troth, I am not so sure about the others.
+118042006 No, wait. Perhaps this is a blessing in disguise.
+118042007 I can wield my sword to cull the undeserving, those unfit to bask in Miquella the Kind's presence.
+118042008 I should've thought of this earlier.
+118045000 Thiollier, hmm.
+118045001 It's true, his devotion to St. Trina is plain to see.
+118045002 I fear his vows to Miquella the Kind are merely secondary.
+118045003 But for this very reason, Thiollier is incapable of betrayal.
+118045004 St. Trina's love for Kind Miquella is boundless.
+118045005 She is, after all, his other half. Or perhaps her feelings go beyond even that.
+118045006 Even if she was left behind, I doubt her heart would waver.
+118046000 The hornsent, hmm.
+118046001 On one hand, he trusts Miquella the Kind to bring salvation to his people.
+118046002 With the enchantment lifted, his vengeful passions may once again ignite, but surely he'd be mindful of Kindly Miquella's promise...
+118046003 On the other hand, the hornsent does present his own dangers.
+118046004 Perhaps your concerns are well-founded after all.
+118046005 Allow me some time to mull it over.
+118047000 Allow me some time to mull it over.
+118050000 Oh, there you are.
+118050001 I've made up my mind—
+118050002 The hornsent will be eliminated.
+118050003 If he were to point his blade at Sir Messmer or Queen Marika, perhaps it would not matter.
+118050004 But vengeance changes a man.
+118050005 And one day, his blade may turn towards Miquella the Kind.
+118050006 Kindly Miquella is, after all, the true golden child.
+118050007 Even if he discards every last drop of his being,
+118050008 his lineage will always remain.
+118051000 Oh, there you are.
+118051001 It took me long enough, I know, but I've made my decision.
+118051002 I believe it wisest to eliminate the hornsent.
+118051003 If he were to point his blade at Sir Messmer or Queen Marika, perhaps it would not matter.
+118051004 But vengeance changes a man.
+118051005 And one day, his blade may turn towards Miquella the Kind.
+118051006 Kindly Miquella is, after all, the true golden child.
+118051007 Even if he discards every last drop of his being,
+118051008 his lineage will always remain.
+118052000 I believe the hornsent suspects what I have in mind.
+118052001 He never placed his full trust in me, even under the effect of Kindly Miquella's spell.
+118052002 He must've recognised something. The scent of the killer that slept within me.
+118052003 The stench of crusted blood.
+118053000 I will follow the hornsent.
+118053001 To have his revenge on Sir Messmer, there is only one place he will go.
+118053002 The black keep.
+118055000 Oh, there you are.
+118055001 It took me long enough, I know, but I've made my decision.
+118055002 I'm going to leave the hornsent to his own devices.
+118055003 With his grudge against Sir Messmer settled, his blade is bent by madness.
+118055004 Wherever he goes he won't last long. I needn't bother with him.
+118055005 Unruly emotions only lead to misfortune.
+118055006 All the more reason we need someone like Miquella the Kind.
+118056000 Oh, there you are.
+118056001 It took me long enough, I know, but I've made my decision.
+118056002 I'm going to leave the hornsent to his own devices.
+118056003 With the object of his vengeance gone, his blade has grown dull.
+118056004 In that state, I don't imagine he will ever fight again. I needn't bother with him.
+118056005 Lest, of course, another target for his retribution should appear.
+118060000 Oh, there you are.
+118060001 Well fought. You have my gratitude.
+118060002 He was never going to see eye to eye with us,
+118060003 but his words were ill-founded.
+118060004 It was hard to hear, I know.
+118061000 I know I shouldn't let myself...
+118061001 But I suppose it's only natural to feel the weight of one's deeds at times like these.
+118061002 There is plenty left to be done. And I will see to it.
+118062000 Who else, I wonder....
+118062001 I don't enjoy casting suspicion on anyone I've called a comrade.
+118062002 But it's a small sacrifice in the grand scheme of things. We must eradicate all doubt...
+118065000 Oh, there you are.
+118065001 I've made up my mind—
+118065002 The hornsent is no longer a mortal danger.
+118065003 With his grudge against Sir Messmer settled, his blade is bent by madness.
+118065004 Wherever he goes he won't last long. I needn't bother with him.
+118065005 Unruly emotions only lead to misfortune.
+118065006 All the more reason we need someone like Miquella the Kind.
+118066000 Oh, there you are.
+118066001 I've made up my mind—
+118066002 The hornsent is no longer a mortal danger.
+118066003 With the object of his vengeance gone, his blade has grown dull.
+118066004 In that state, I don't imagine he will ever fight again. I needn't bother with him.
+118066005 Lest, of course, another target for his retribution should appear.
+118070000 Ah, there you are.
+118070001 I'm afraid Sir Ansbach will have to be next.
+118070002 He insists that he's nothing but a worn-down, over-the-hill soldier.
+118070003 But in his day, he was the feared commander of the Pureblood Knights,
+118070004 who cleaved open Miquella the Kind with his blood blade.
+118070005 He claims he hasn't the spirit to take up his sword again,
+118070006 but I doubt it'll be very long...
+118070007 Before he recalls, as I have, the cascading sheets of blood.
+118070008 I'm afraid he cannot be left to fester...
+118071000 I've come to a realisation...
+118071001 There's ample evidence... Without Kindly Miquella's influence...
+118071002 I'm quite mistrustful of others...
+118080000 Ah, there you are.
+118080001 I owe you for your help in battle, once again.
+118080002 Sir Ansbach must have considered it an honourable end, being felled by your hand.
+118080003 After all, the good fellow held you in the highest regard.
+118080004 When we speak of it, we may speak with pride—that we were Sir Ansbach's final adversaries.
+118080100 Ah, there you are.
+118080101 I appreciate the help in battle.
+118080102 Sir Ansbach must have considered it an honourable end, being felled by your hand.
+118080103 After all, the good fellow held you in the highest regard.
+118080104 When we speak of it, we may speak with pride—that we were Sir Ansbach's final adversaries.
+118081000 Ah, there you are.
+118081001 I owe you for your help in battle, once again.
+118081002 None can deny Sir Ansbach was truly a great man.
+118081003 We can be proud, that we were the last opponents he ever faced.
+118081100 Ah, there you are.
+118081101 I appreciate the help in battle.
+118081102 None can deny Sir Ansbach was truly a great man.
+118081103 We can be proud, that we were the last opponents he ever faced.
+118090000 You are an odd one, aren't you.
+118090001 The enchantment is broken, and yet you alone appear completely unchanged.
+118090002 As if nothing was ever cast upon you.
+118090003 ...
+118090004 No matter.
+118090005 If you found your way here, it was because Kindly Miquella wished it so.
+118090006 But I am afraid this is our farewell.
+118090007 When next we meet, let it be under the eyes of Miquella the Kind.
+118090008 Good bye, comrade.
+118091000 I'm afraid this is our farewell, comrade.
+118091001 When next we meet, let it be under the eyes of Miquella the Kind.
+118100000 Ah, I thought I'd see you here.
+118100001 It's been quite some time.
+118100002 ...
+118100003 It was never Kindly Miquella, was it? The Erdtree was leading you all along.
+118100004 So that you might ascend to lordship.
+118100005 Why come to these lands to begin with?
+118100006 I suppose it must be what his Eminence, or perhaps the Erdtree, desired all along?
+118100007 The clashing of the favoured lords, such that one would prevail?
+118100008 So be it.
+118100009 If you insist upon facing Miquella the Kind,
+118100010 Then I will run you through, whoever you might be.
+118100011 Don't tarry now.
+118110000 Worthy hornsent. I will dispose of you.
+118110001 Before your thirst for revenge beckons our undoing.
+118110002 I can no longer trust your word.
+118111000 What a surprise. That you should join me here.
+118111001 I am pleased. Now go and make yourself useful.
+118112000 Kindly Miquella never betrays a vow.
+118112001 Go. Your family awaits you.
+118113000 Y-You have bested me.
+118113001 Only...
+118114000 Worthy hornsent. I will dispose of you.
+118114001 Before your thirst for revenge beckons our undoing.
+118114002 I can no longer trust your word.
+118115000 Have you been taken in by the plight of the hornsent?
+118115001 Foolish...
+118115002 But hardly unexpected. Man is a compassionate animal, for better or worse.
+118116500 I expected things to end differently with you.
+118116501 What a pity.
+118117000 Urgh! You have bested me.
+118117001 A single betrayal, enough to turn the tides...
+118117002 Unfortunate. But I will leave you be, for now.
+118120000 Sir Ansbach. I will dispose of you.
+118120001 I find that I have a new apprehension—
+118120002 Your ambivalence. And exactly where it might lead you...
+118121000 You've come again, have you.
+118121001 Thank you. Now go and make yourself useful.
+118122000 Well, fancy meeting you here.
+118122001 I am pleased. Now go and make yourself useful.
+118123000 Thank you for all that you have done.
+118123001 Sir Ansbach.
+118124000 You are a force of nature...
+118124001 Only...
+118125000 Sir Ansbach. I will dispose of you.
+118125001 I find that I have a new apprehension—
+118125002 Your ambivalence. And exactly where it might lead you.
+118126000 So you've chosen your side, have you.
+118126001 Despite having no debt to the Lord of Blood.
+118126002 I suppose it was Sir Ansbach who won you over.
+118126003 Fine. One more heart for my blade to skewer.
+118127000 With this battle I send you on. It was an honour.
+118127001 Now, go.
+118128000 Perhaps I should have known.
+118128001 Not to challenge the two of you alone.
+118128002 I take my leave, for now.
+118130000 Don't you dare approach Miquella the Kind.
+118130001 Needle Knight Leda, Dryleaf Dane, and our allies...
+118130002 Will never allow this.
+118130100 Don't you dare approach Miquella the Kind.
+118130101 Needle Knight Leda, Dryleaf Dane, and our allies...
+118130102 Will never allow this.
+118130200 Don't you dare approach Miquella the Kind.
+118130201 Needle Knight Leda, Dryleaf Dane, and our ally...
+118130202 Will never allow this.
+118130300 Don't you dare approach Miquella the Kind.
+118130301 Needle Knight Leda, Dryleaf Dane, and our ally...
+118130302 Will never allow this.
+118131000 Don't you dare approach Miquella the Kind.
+118131001 Needle Knight Leda and Dryleaf Dane...
+118131002 Will never allow this.
+118131100 Don't you dare approach Miquella the Kind.
+118131101 Needle Knight Leda and Dryleaf Dane...
+118131102 Will never allow this.
+118132000 I am sorry.
+118132001 For speaking to you as a compatriot.
+118132002 When we stood before the withered arm.
+118132100 I am sorry.
+118132101 When we stood before the withered arm.
+118133000 By way of apology, I will reveal the marrow of my sword.
+118133001 Its needles, that will stitch you into death.
+118134000 I can't fathom your convictions.
+118134001 After knowing Kindly Miquella, what remains to pledge to your Lord of Blood?
+118135000 Thiollier.
+118135001 I seem to have made a poor judgement.
+118135002 About you. Or perhaps, St. Trina.
+118136000 With this battle I send you on. It was an honour to face a worthy lord.
+118136001 Now, go.
+118137000 Kindly Miquella...
+118137001 Make the world... A gentler place...
+119010000 Oh, hello there.
+119010001 Are you the Tarnished?
+119010002 Lady Leda spoke of you.
+119010003 Another Tarnished, guided here by Miquella the Kind.
+119010004 My name is Thiollier.
+119010005 I, too, am Tarnished, and here on Kindly Miquella's account.
+119010006 So, well...
+119010007 Here's to new beginnings, I suppose.
+119020000 Um, I'm sorry...
+119020001 But, well, I'm not much good at anything, is all.
+119020002 I'm as weak as a kitten and thick as two planks.
+119020003 I've always been this way...since the very day I was born.
+119020004 I'm afraid the only thing I’m proficient in is...is poison...
+119020005 Sorry...
+119021000 So, um, what can I help you with?
+119022000 Um...
+119022001 Just give me the word if you need any more poison.
+119025000 Oh, what's this!
+119025001 I have to say, Sir Moore has an awfully sharp eye, doesn't he.
+119025002 It's wonderful. This ebony, as lustrous as the night sky unending.
+119025003 I don't think I could ever thank him enough...
+119025004 But I'll have to think of something...
+119026000 Ahh, forgive me.
+119026001 You too deserve your share of the reward.
+119026002 I'll mix up something special.
+119026003 If you find yourself...weary of the weight of this life, then just give me the word.
+119026004 Sleep is a balm, and eternal sleep...is an elixir.
+119030000 Is that so?
+119030001 Then take this.
+119030002 This concoction can coax even the oldest of dragons to sleep.
+119030003 For you, it will grant the sweetest slumber...
+119030004 ...for all eternity.
+119040000 Oh, umm...
+119040001 Are you not affected? Even with the spell broken?
+119040002 I'm feeling rather lost. Haunted by memories.
+119040003 Of St. Trina. Her visage. Her scent. The lure of velvety sleep.
+119040004 Would Kindly Miquella chasten me?
+119040005 For falling for St. Trina, while knowing that she was the discarded half?
+119040006 The problem is...I simply cannot help it.
+119040007 I would sacrifice everything, just to gaze upon her, one last time.
+119041000 I'm feeling rather lost. Haunted by memories.
+119041001 Of St. Trina.
+119045000 Oh, hello there.
+119045001 Are you the Tarnished?
+119045002 Lady Leda spoke of you.
+119045003 Another Tarnished, guided here by Miquella the Kind.
+119045004 My name is Thiollier.
+119045005 I, too, am Tarnished, and here on Kindly Miquella's account.
+119045006 Oh, umm...
+119045007 Are you not affected? Even with the spell broken?
+119046000 I'm feeling rather lost. Haunted by memories.
+119046001 Of St. Trina. Her visage. Her scent. The lure of velvety sleep.
+119046002 Would Kindly Miquella chasten me?
+119046003 For falling for St. Trina, while knowing that she was the discarded half?
+119046004 The problem is...I simply cannot help it.
+119046005 I would sacrifice everything, just to gaze upon her, one last time.
+119050000 Umm, oh...
+119050001 I had something I wish to tell you.
+119050002 I'm heading south.
+119050003 I've recalled something that Sir Moore said.
+119050004 He discovered deep-purple water lilies blooming on the southern shore.
+119050005 That must be where St. Trina was left to wither away.
+119051000 I'm heading south.
+119051001 To the shore Sir Moore mentioned.
+119060000 Are...are you certain of this?
+119060001 Is this all a plot to make a mockery of me?
+119060002 ...
+119060003 Oh, heavens, what am I saying. Forgive me.
+119060004 You deserve my deepest gratitude.
+119060005 I will make the journey.
+119060006 To the southern coast, as you say. To venture into the depths of the fissure.
+119061000 I will make the journey.
+119061001 To the southern coast, as you say. To venture into the depths of the fissure.
+119070000 St. Trina...
+119070001 Oh, St. Trina...
+119070002 What velvety ambrosia is this?
+119070003 Your poison, and the sweet sleep that follows.
+119070004 Oh, please, let me hear your voice...
+119080000 Ah, hello.
+119080001 Thank you for your help.
+119080002 Without it, I wouldn't have seen St. Trina again.
+119080003 I'm drifting off in the sea of her poison.
+119080004 Soon, I will hear her voice.
+119080005 Let me be. I won't be long.
+119081000 Ah, hello.
+119081001 Thank you. It was all just as you said.
+119081002 To think, without your guidance, I wouldn't have seen St. Trina again.
+119081003 I'm drifting off in the sea of her poison.
+119081004 Soon, I will hear her voice.
+119081005 Let me be. I won't be long.
+119082000 Ahh, then you, too, must have paid a visit...
+119082001 To St. Trina's garden of deepest purple.
+119082002 I'm drifting off in the sea of her poison.
+119082003 Soon, I will hear her voice.
+119082004 Let me be. I won't be long.
+119090000 Oh, I almost forgot.
+119090001 You mustn't follow my example.
+119090002 St. Trina's poison would plunge you into an eternal slumber.
+119090003 It must be me, and only me.
+119091000 I am gone, adrift in sleep.
+119091001 So that I may hear St. Trina's lost voice.
+119091002 Let me be. I won't be long.
+119095000 St. Trina.
+119095001 Why won't you share your voice with me?
+119095002 Ahh, grant me more of your poison.
+119095003 That I might drift further into sleep.
+119095004 Perhaps then you'll grace me with your voice?
+119096000 Please. Leave me alone.
+119100000 I'll thank you not to lie to me.
+119100001 I am the chosen, not you.
+119100002 Only I can doze off in the sea of St. Trina.
+119100003 Why would you hear her voice, when I cannot?
+119100004 If you should utter these cruel untruths to me again I...
+119100005 I won't be held responsible for my actions...
+119101000 Never utter these cruel untruths to me again...
+119110000 Please, enough.
+119110001 I cannot believe your cheek.
+119110002 And I will stand for it no longer!
+119111000 I will never forgive you.
+119120000 Ah, you...
+119120001 I was no good to anyone, beginning to end.
+119120002 Weak as a kitten and thick as two planks.
+119120003 I suppose dying in disgrace is fitting, in a way...
+119120004 Ha...ha...
+119120005 Tell me, please.
+119120006 Assuming you spoke the truth back then...
+119120007 What did St. Trina tell you?
+119121000 Tell me, please.
+119121001 Assuming you spoke the truth back then...
+119121002 What did St. Trina tell you?
+119130000 Ahh, you are a wretched, wretched soul...
+119130001 A nightmare, come to plague me.
+119130002 Such a thing...couldn't possibly be...
+119130003 Could it? St. Trina.
+119130004 Please, let me hear your voice.
+119130005 In my everlasting slumber...
+119131000 St. Trina, let me hear your voice.
+119131001 In my everlasting slumber...
+119132000 ...A-Ah...
+119140000 I will never forgive you.
+119140001 For your trespass, you will know my poison...
+119150000 Never utter these untruths again.
+119150001 St. Trina would never say such things.
+119160000 Why did you mislead me?
+119160001 Such strength, but for what...
+119170000 I am here to serve St. Trina, evermore.
+119180000 I am deeply sorry. For doubting you.
+119180001 I am here only to grant St. Trina's singular wish.
+119180002 I will stop Miquella the Kind.
+119180003 He will never become a god.
+119190000 Not the finest blade, nor the mightiest armour...
+119190001 will spare your life. From the poison of Thiollier.
+119200000 Sir Moore. I do not wish to fight you.
+119200001 But I have new purpose I must see through.
+119210000 You have no understanding.
+119210001 Of Kind Miquella. Of St. Trina's love...
+119220000 I am here to serve St. Trina, evermore.
+119230000 Sorry. It's up to you now.
+119230001 Grant St. Trina's one wish.
+119240000 ...Ahhh...
+120010000 Well. We don't often receive visitors.
+120010001 I am Ymir. Welcome, to Manus Metyr.
+120010002 It is a pleasure to have you.
+120010003 In lands so forsaken as these, chance encounters are precious indeed.
+120010004 Seeing that we have convened here on this day,
+120010005 allow me to mark the occasion with a modest offering.
+120020000 The map I gave you charts the site of a hallowed ruin.
+120020001 It is said that after sounding the hanging bell there...
+120020002 One's fate will be guided by the stars.
+120020003 I only wish to be of service.
+120020004 To help those who fight for their purpose.
+120020005 I'm not mistaken am I? I can see it in your eyes.
+120020006 You are a fighter, are you not?
+120025000 Is something the matter?
+120025001 I've given you a map to the hallowed ruin...
+120025002 Oh, I suppose you expect a lesson of me, do you.
+120025003 I know the feeling. Those with purpose are nothing if not ravenous...
+120025004 For power. For truth.
+120026000 Is something the matter?
+120026001 Here to squeeze another lesson out of me?
+120030000 Oh, yes.
+120030001 Do mind your feet around the church.
+120030002 You wouldn't want to hurt the little boy.
+120040000 Oh my, you poor thing.
+120040001 Another bad dream, Yuri?
+120040002 Put that rotten thing out of your mind.
+120040003 That tangled mess can't hurt you.
+120050000 I am a glintstone sorcerer.
+120050001 We study the stars, and examine the life therein.
+120050002 Are you familiar with our findings?
+120050003 Long ago, we began as stardust, born of a great rupture far across the skies.
+120050004 We, too, are children of the Greater Will.
+120050005 Is that not divine? Is that not sublime?
+120050006 ...and yet, none can fathom its implications, its utter brilliance!
+120050100 I, too, am a glintstone sorcerer.
+120050101 We study the stars, and examine the life therein.
+120050102 Are you familiar with our findings?
+120050103 Long ago, we began as stardust, born of a great rupture far across the skies.
+120050104 We, too, are children of the Greater Will.
+120050105 Is that not divine? Is that not sublime?
+120050106 ...and yet, none can fathom its implications, its utter brilliance!
+120060000 Ah, you met Jolán?
+120060001 Well, I hope that she behaved, at least.
+120060002 The poor girl has overcome grave misfortune.
+120060003 Her tongue can be sharp at the best of times,
+120060004 but don't think that makes her a bad person.
+120060005 Mm. It's no surprise her little sister too, has a heart of gold.
+120070000 Oh, there you are.
+120070001 The exalted timbre of the bell has reached these ears of mine.
+120070002 Gracious, the starry sky is wondrous tonight indeed.
+120070003 Only your fate shines brighter.
+120070004 Now, these are for you.
+120070100 Think nothing of it.
+120070101 I have made my decision to be of help.
+120070102 May the gleaming stars guide you evermore.
+120071000 Oh, there you are.
+120071001 The exalted timbre of the bell has reached these ears of mine.
+120071002 Gracious, the starry sky is wondrous tonight indeed.
+120071003 Only your fate shines brighter.
+120071004 But fate can be a strange thing indeed.
+120071005 The hanging bell you sounded was not the one on the map I gave you.
+120071006 The bell you found was in fact, here.
+120071100 Please, take a second look at the original map.
+120071101 And may the gleaming stars guide you evermore.
+120072000 Oh, hello. Is something the matter?
+120073000 May the gleaming stars guide you evermore.
+120075000 Forgive me.
+120075001 I failed you. Failed to birth you whole.
+120075002 I was not ready to be your mother.
+120075003 But I can still stay here, nice and close.
+120075004 For now, my dear, sleep soundly...
+120076000 I will return shortly.
+120076001 Please, allow the two of us a moment alone.
+120077000 Hmm?
+120077001 Did you espy something unsightly, perchance?
+120077002 Well, put it out of your mind.
+120077003 The stars will reveal the truth, in time.
+120077004 Free yourself of any misconceptions, lest they bring woe upon the both of us.
+120080000 I fear that you have borne witness to the whole of it.
+120080001 The conceits—the hypocrisy—of the world built upon the Erdtree. The follies of men. Their bitter suffering.
+120080002 Is there no hope for redemption?
+120080003 The answer, sadly, is clear.
+120080004 There never was any hope. They were each of them defective. Unhinged, from the start.
+120080005 Marika herself. And the fingers that guided her.
+120080006 And this is what troubles me.
+120080007 No matter our efforts, if the roots are rotten,
+120080008 ...then we have little recourse.
+120090000 Ever-young Miquella saw things for what they were.
+120090001 He knew that his bloodline was tainted. His roots mired in madness.
+120090002 A tragedy if ever there was one.
+120090003 That he would feel compelled to renounce everything.
+120090004 When the blame...lay squarely with the mother.
+120100000 Mm. Hello there.
+120100001 I heard another sound, coloured by your essence.
+120100002 Simply exhilarating, I must say.
+120100003 The stars are dark tonight.
+120100004 But rest assured, this is no ill omen.
+120100005 On the contrary. I believe that this portends a magnificent starry cascade.
+120100006 Now, take this, my final gift to you.
+120100007 May you join the glimmering stars above.
+120101000 Mm. Hello there.
+120101001 The exalted timbre of the bells has reached these ears of mine.
+120101002 Twice, now. How very exhilarating, indeed.
+120101003 The stars are dark tonight.
+120101004 But rest assured, this is no ill omen.
+120101005 On the contrary. I believe that this portends a magnificent starry cascade.
+120101006 Now, take this, my final gift to you.
+120101007 May you join the glimmering stars above.
+120102000 Oh, yes. I believe I can feel it brewing.
+120102001 This evening is a sign, of a greater night to come.
+120103000 May you join the glimmering stars above.
+120110000 Do you recall what I said?
+120110001 That Marika, and the fingers that guided her, were unsound from the start.
+120110002 Well, the truth lies deeper still.
+120110003 It is their mother who is damaged and unhinged.
+120110004 The fingers are but unripe children. Victims in their own right.
+120110005 We all need a mother, do we not?
+120110006 A new mother, a true mother, who will not give birth to further malady.
+120120000 Forgive me.
+120120001 I failed you. Failed to birth you whole.
+120120002 But it won't be long now.
+120120003 I will soon be a mother. I will give you new life.
+120120004 I assure you, you will have life.
+120121000 Please, will you allow the two of us this time alone?
+120121001 It isn't much to ask.
+120130000 My shining star.
+120130001 Grant me a mother's strength.
+120130002 Look here. At my fingers.
+120130003 I will be the true mother.
+120130004 And I will be the only mother!
+120145000 I will be the true mother!
+120145001 Dear Yuri, dear Fingers!
+120150000 Forgive me, Yuri.
+120150001 Truly, I desired...to be your mother...
+120210000 My dear child!
+120210002 My dear children!
+120210004 My dear finger!
+120210006 My dear fingers!
+125020000 Kind Miquella…
+125020001 In godhood shall you rise…
+125030000 ...
+125040000 ...
+150010000 ...
+150010001 O Bayle, tyrant drake, do your wounds yet ache?
+150010002 Is your fury still yet to crest its zenith?
+150010003 Hurry, hurry, and lay it all to waste!
+150010004 Lay waste to the proud, the conceited, each, ev'ry last one of that arrogant lot.
+150010100 ...
+150010101 Oh, how it hurts...from very tip to toe...
+150010102 Aaah... Nnngh...
+150010103 Help me, I must ask... Am I human still?
+150010104 Is that the reason...I yet suffer so?
+150010300 ...
+150010301 Ev'ryone...burned to cinders...burned away.
+150010302 Put to the torch...by Messmer...and his lot.
+150010303 What did we do to deserve such a fate?
+150010304 We merely lived our lives... We lived in peace...
+150010600 ...
+150010601 Ah-hah, my theory is proven true!
+150010602 The finger creepers hail from these ruins.
+150010603 So now must I sound this one hanging bell,
+150010604 and sweetly cradled shall I come to be,
+150010605 at the bosom...of the exalted mother.
+150011700 ...
+150011701 I know...
+150011702 All your resentment lingers yet...
+150011703 The raw stuff from which I shall surely forge
+150011704 a curse. Upon the dastard Messmer's head. Upon Marika's children each and all.
+150012000 ...
+150012001 I was once told a coffin could convey... Its passenger upon a gentle cruise...
+150012002 To the velvet garden of deepest purple.
+150012003 Oh...to slumber in such a paradise...
+150012200 ...
+150012201 O Marika...
+150012202 I beg...embrace your child...
+150012203 And give us a sign.
+150012204 How long must this holy war stretch on?
+150012300 ...
+150012301 By Grace, if e'er I see another rock...
+150012302 I shall find it, of this I have no doubt.
+150012303 The altar of the forge cannot be far...
+150012400 ...
+150012401 By Grace, if e'er I see another rock...
+150012402 I shall find it, of this I have no doubt.
+150012403 The altar of the forge cannot be far...
+150020000 ...
+150020001 For pity's sake, your place is in the jar.
+150020002 Nigh-sainthood itself awaits you within.
+150020003 For shamans like you, this is your lot.
+150020004 Life were you accorded for this alone.
+150020800 ...
+150020801 Stop... Avert your gaze from me!
+150020802 I beg, look away!
+150020803 Aaargh!
+150021700 ...
+150021701 No, such a thing is utterly inconceivable...
+150021702 We have not been abandoned.
+150021703 Messmer is the son of Queen Marika...
+150021704 Her Grace would never abandon her own flesh and blood...
+150040000 ...
+150040001 O please, grant me the courage...
+150040002 To fly to your feet, my dearest...
+150040003 St. Trina...
+150040200 ...
+150040201 Kindly Miquella...
+150040202 I see you've thrown away...
+150040203 Something you should not have. Under any circumstances.
+150040204 How will you salvation offer...to those who cannot be saved?
+150040205 When you could not even save your other self?
+150050100 ...
+150050101 O tower of ours, hidden in shadow. O lofty spiral piercing the heavens.
+150050102 Lead him safely unto greater Godhood.
+150050103 And in divinity grant our salvation.
+150070500 ...
+150070501 I welcome you, O uninvited guest.
+150070502 But must I warn, as you venture in... Heed the words of our great master, Midra.
+150070503 "Approach not the madness—lest ye succumb."
+150070600 ...
+150070601 I beg you stop. Haven't I taken enough?
+150070602 Are we not brethren, common in our line?
+150070603 And yet, you offer only cruelty...
+150070604 I ask; what crime did great Midra commit?
+150080100 ...
+150080101 Oh please. Not the jar... Anything but that!
+150080102 I promise. I won't ever do it again!
+150080103 I swear—a living saint I'll surely be!
+150080104 Please...you must forgive me. Forgive me, please.
+150080300 ...
+150080301 Please, I can't stand the sound...
+150080302 I need no salvation.
+150080303 Please, stop, desist.
+150080304 Your wretched lamentation.
 990000000 The Tarnished will soon return.
 990000001 Guided by Grace once lost.
+999900000 Have you heard of the Finger Maidens?
+999900001 They serve the Two Fingers, offering guidance, and aid, to the Tarnished.
+999900002 But you, I am afraid, are maidenless.
+999900003 I can play the role of maiden.
+999900005 Turning runes into strength.
+999900006 To aid you in your search for the Elden Ring.
+999900007 You need only take me with you.
+999900008 To the foot of the Erdtree.
 999999997 <blank>
 999999999 <blank>

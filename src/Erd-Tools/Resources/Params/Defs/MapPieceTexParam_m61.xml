@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PARAMDEF XmlVersion="2">
+  <ParamType>MAP_PIECE_TEX_PARAM_ST_DLC02</ParamType>
+  <DataVersion>2</DataVersion>
+  <BigEndian>False</BigEndian>
+  <Unicode>True</Unicode>
+  <FormatVersion>203</FormatVersion>
+  <Fields>
+    <Field Def="u8 disableParam_NT:1">
+      <DisplayName>Do you remove it from the NT version output? - NT版出力から外すか</DisplayName>
+      <Enum>BOOL_CIRCLECROSS_TYPE</Enum>
+      <Description>Parameters marked with ○ are excluded in the NT version package. - ○をつけたパラメータをNT版パッケージでは除外します</Description>
+      <EditFlags>None</EditFlags>
+      <Maximum>1</Maximum>
+    </Field>
+    <Field Def="dummy8 disableParamReserve1:7">
+      <DisplayName>Reserve for package output 1 - パッケージ出力用リザーブ1</DisplayName>
+      <Description>Reserve for package output 1 - パッケージ出力用リザーブ1</Description>
+      <SortID>301</SortID>
+    </Field>
+    <Field Def="dummy8 disableParamReserve2[3]">
+      <DisplayName>Reserve for package output 2 - パッケージ出力用リザーブ2</DisplayName>
+      <Description>Reserve for package output 2 - パッケージ出力用リザーブ2</Description>
+      <SortID>302</SortID>
+    </Field>
+    <Field Def="u8 srcR">
+      <DisplayName>R - R</DisplayName>
+      <Description>Color information (R) of the map image before conversion. Pixels with matching RGB values are associated with this parameter - 変換前の地図画像のカラー情報（R）。RGB値が一致したピクセルとこのパラメータが紐づく</Description>
+      <DisplayFormat>%u</DisplayFormat>
+      <EditFlags>None</EditFlags>
+      <SortID>110</SortID>
+      <UnkC8>画像色情報</UnkC8>
+    </Field>
+    <Field Def="u8 srcG">
+      <DisplayName>G - G</DisplayName>
+      <Description>Color information (G) of the map image before conversion. Pixels with matching RGB values are associated with this parameter - 変換前の地図画像のカラー情報（G）。RGB値が一致したピクセルとこのパラメータが紐づく</Description>
+      <DisplayFormat>%u</DisplayFormat>
+      <EditFlags>None</EditFlags>
+      <SortID>120</SortID>
+      <UnkC8>画像色情報</UnkC8>
+    </Field>
+    <Field Def="u8 srcB">
+      <DisplayName>B - B</DisplayName>
+      <Description>Color information (B) of the map image before conversion. Pixels with matching RGB values are associated with this parameter - 変換前の地図画像のカラー情報（B）。RGB値が一致したピクセルとこのパラメータが紐づく</Description>
+      <DisplayFormat>%u</DisplayFormat>
+      <EditFlags>None</EditFlags>
+      <SortID>130</SortID>
+      <UnkC8>画像色情報</UnkC8>
+    </Field>
+    <Field Def="dummy8 pad1[1]">
+      <DisplayName>pad - パッド</DisplayName>
+      <Description>pad. For the time being, leave it open for "image color information (A)" - パッド。一応「画像色情報（A）」用で空けておく</Description>
+      <SortID>303</SortID>
+    </Field>
+    <Field Def="s32 saveMapNameId = -1">
+      <DisplayName>Map name ID_for saving data display - マップ名ID_セーブデータ表示用</DisplayName>
+      <Description>Map name ID for displaying save data [PlaceName] (0: invalid value) - セーブデータ表示用のマップ名ID[PlaceName](0:無効値)</Description>
+      <EditFlags>None</EditFlags>
+      <SortID>200</SortID>
+    </Field>
+    <Field Def="s32 multiPlayAreaId = -1">
+      <DisplayName>Multiplayer area ID - マルチプレイエリアID</DisplayName>
+      <Description>Multiplayer area ID (-1: invalid value) - マルチプレイエリアID(-1:無効値)</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>-1</Minimum>
+      <Maximum>1999999999</Maximum>
+      <SortID>300</SortID>
+    </Field>
+    <Field Def="u8 isUseHeightInfo">
+      <DisplayName>isUseHeightInfo - 高所低所分けて設定するか？</DisplayName>
+      <Enum>BOOL_CIRCLECROSS_TYPE</Enum>
+      <Description>高所低所分けて設定するか？〇の場合は高所低所分けたほうのデータを参照します</Description>
+      <EditFlags>None</EditFlags>
+      <Maximum>1</Maximum>
+      <SortID>1000</SortID>
+    </Field>
+    <Field Def="dummy8 pad2[3]">
+      <DisplayName>Pad 2 - パッド2</DisplayName>
+      <SortID>3005</SortID>
+    </Field>
+    <Field Def="s16 borderHeight">
+      <DisplayName>borderHeight - 高所低所境界高さ[m]</DisplayName>
+      <Description>高所低所境界高さ[m]</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>-32768</Minimum>
+      <Maximum>32767</Maximum>
+      <Increment>0</Increment>
+      <SortID>1001</SortID>
+    </Field>
+    <Field Def="dummy8 pad3[2]">
+      <DisplayName>Pad 3 - パッド3</DisplayName>
+      <SortID>3006</SortID>
+    </Field>
+    <Field Def="s32 saveMapNameIdLowPlace = -1">
+      <DisplayName>saveMapNameIdLowPlace - マップ名ID_セーブデータ表示用_低所</DisplayName>
+      <Description>セーブデータ表示用のマップ名ID_低所[PlaceName](0:無効値)</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>-2147483648</Minimum>
+      <Maximum>2147483647</Maximum>
+      <SortID>2000</SortID>
+    </Field>
+    <Field Def="s32 saveMapNameIdHighPlace = -1">
+      <DisplayName>saveMapNameIdHighPlace - マップ名ID_セーブデータ表示用_高所</DisplayName>
+      <Description>セーブデータ表示用のマップ名ID_高所[PlaceName](0:無効値)</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>-2147483648</Minimum>
+      <Maximum>2147483647</Maximum>
+      <SortID>2001</SortID>
+    </Field>
+    <Field Def="s32 multiPlayAreaIdLowPlace = -1">
+      <DisplayName>multiPlayAreaIdLowPlace - マルチプレイエリアID_低所</DisplayName>
+      <Description>Multiplayer area ID (-1: invalid value) - マルチプレイエリアID(-1:無効値)</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>-1</Minimum>
+      <Maximum>1999999999</Maximum>
+      <SortID>3000</SortID>
+    </Field>
+    <Field Def="s32 multiPlayAreaIdHighPlace = -1">
+      <DisplayName>multiPlayAreaIdHighPlace - マルチプレイエリアID_高所</DisplayName>
+      <Description>Multiplayer area ID (-1: invalid value) - マルチプレイエリアID(-1:無効値)</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>-1</Minimum>
+      <Maximum>1999999999</Maximum>
+      <SortID>3001</SortID>
+    </Field>
+  </Fields>
+</PARAMDEF>

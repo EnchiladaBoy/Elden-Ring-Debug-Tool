@@ -125,7 +125,14 @@
       <Maximum>1</Maximum>
       <SortID>810</SortID>
     </Field>
-    <Field Def="dummy8 pad2_0:6">
+    <Field Def="u8 dispMask10:1">
+      <DisplayName>dispMask10 - 表示設定M10</DisplayName>
+      <Enum>BOOL_CIRCLECROSS_TYPE</Enum>
+      <Description>M10で表示するか</Description>
+      <Maximum>1</Maximum>
+      <SortID>820</SortID>
+    </Field>
+    <Field Def="dummy8 pad2_0:5">
       <DisplayName>pad - パッド</DisplayName>
       <Description>pad2_0 - pad2_0</Description>
       <SortID>2904</SortID>
@@ -531,58 +538,65 @@
       <SortID>1900</SortID>
       <UnkC8>FE</UnkC8>
     </Field>
-    <Field Def="dummy8 pad4[9]">
+    <Field Def="dummy8 pad5[1]">
+      <DisplayName>pad - パッド</DisplayName>
+      <SortID>2907</SortID>
+    </Field>
+    <Field Def="u16 iconId_npc">
+      <DisplayName>iconId_npc</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad4[6]">
       <DisplayName>pad - パッド</DisplayName>
       <Description>pad3 - pad3</Description>
       <SortID>2907</SortID>
     </Field>
-    <Field Def="s32 unkC0">
-      <DisplayName>unkC0 - unkC0</DisplayName>
+    <Field Def="s32 textEnableFlag2Id1">
+      <DisplayName>textEnableFlag2Id1</DisplayName>
     </Field>
-    <Field Def="s32 unkC4">
-      <DisplayName>unkC4 - unkC4</DisplayName>
+    <Field Def="s32 textEnableFlag2Id2">
+      <DisplayName>textEnableFlag2Id2</DisplayName>
     </Field>
-    <Field Def="s32 unkC8">
-      <DisplayName>unkC8 - unkC8</DisplayName>
+    <Field Def="s32 textEnableFlag2Id3">
+      <DisplayName>textEnableFlag2Id3</DisplayName>
     </Field>
-    <Field Def="s32 unkCC">
-      <DisplayName>unkCC - unkCC</DisplayName>
+    <Field Def="s32 textEnableFlag2Id4">
+      <DisplayName>textEnableFlag2Id4</DisplayName>
     </Field>
-    <Field Def="s32 unkD0">
-      <DisplayName>unkD0 - unkD0</DisplayName>
+    <Field Def="s32 textEnableFlag2Id5">
+      <DisplayName>textEnableFlag2Id5</DisplayName>
     </Field>
-    <Field Def="s32 unkD4">
-      <DisplayName>unkD4 - unkD4</DisplayName>
+    <Field Def="s32 textEnableFlag2Id6">
+      <DisplayName>textEnableFlag2Id6</DisplayName>
     </Field>
-    <Field Def="s32 unkD8">
-      <DisplayName>unkD8 - unkD8</DisplayName>
+    <Field Def="s32 textEnableFlag2Id7">
+      <DisplayName>textEnableFlag2Id7</DisplayName>
     </Field>
-    <Field Def="s32 unkDC">
-      <DisplayName>unkDC - unkDC</DisplayName>
+    <Field Def="s32 textEnableFlag2Id8">
+      <DisplayName>textEnableFlag2Id8</DisplayName>
     </Field>
-    <Field Def="s32 unkE0">
-      <DisplayName>unkE0 - unkE0</DisplayName>
+    <Field Def="s32 textDisableFlag2Id1">
+      <DisplayName>textDisableFlag2Id1</DisplayName>
     </Field>
-    <Field Def="s32 unkE4">
-      <DisplayName>unkE4 - unkE4</DisplayName>
+    <Field Def="s32 textDisableFlag2Id2">
+      <DisplayName>textDisableFlag2Id2</DisplayName>
     </Field>
-    <Field Def="s32 unkE8">
-      <DisplayName>unkE8 - unkE8</DisplayName>
+    <Field Def="s32 textDisableFlag2Id3">
+      <DisplayName>textDisableFlag2Id3</DisplayName>
     </Field>
-    <Field Def="s32 unkEC">
-      <DisplayName>unkEC - unkEC</DisplayName>
+    <Field Def="s32 textDisableFlag2Id4">
+      <DisplayName>textDisableFlag2Id4</DisplayName>
     </Field>
-    <Field Def="s32 unkF0">
-      <DisplayName>unkF0 - unkF0</DisplayName>
+    <Field Def="s32 textDisableFlag2Id5">
+      <DisplayName>textDisableFlag2Id5</DisplayName>
     </Field>
-    <Field Def="s32 unkF4">
-      <DisplayName>unkF4 - unkF4</DisplayName>
+    <Field Def="s32 textDisableFlag2Id6">
+      <DisplayName>textDisableFlag2Id6</DisplayName>
     </Field>
-    <Field Def="s32 unkF8">
-      <DisplayName>unkF8 - unkF8</DisplayName>
+    <Field Def="s32 textDisableFlag2Id7">
+      <DisplayName>textDisableFlag2Id7</DisplayName>
     </Field>
-    <Field Def="s32 unkFC">
-      <DisplayName>unkFC - unkFC</DisplayName>
+    <Field Def="s32 textDisableFlag2Id8">
+      <DisplayName>textDisableFlag2Id8</DisplayName>
     </Field>
   </Fields>
 </PARAMDEF>

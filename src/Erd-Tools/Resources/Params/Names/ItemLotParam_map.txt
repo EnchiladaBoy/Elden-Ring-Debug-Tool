@@ -1,3 +1,4 @@
+2 Flask of Crimson Tears
 2000 Flask of Crimson Tears
 2001 Flask of Cerulean Tears
 2010 Roped Fire Pot
@@ -87,6 +88,22 @@
 10340 [Nokron - Mimic Tear] Larval Tear
 10341 [Nokron - Mimic Tear] Silver Tear Mask
 10350 [Deeproot Depths - Fia's Champions] Fia's Mist
+10400 Remembrance of the Dancing Lion
+10420 Leda's Sword
+10430 Remembrance of a God and a Lord
+10440 [Incantation] Aspects of the Crucible: Thorns
+10441 Scadutree Fragment
+10460 Remembrance of the Impaler
+10461 Messmer's Kindling
+10480 Remembrance of Putrescence
+10550 Remembrance of the Mother of Fingers
+10560 Remembrance of the Lord of Frenzied Flame
+10600 Remembrance of the Saint of the Bud
+10610 Barbed Staff-Spear
+10620 Remembrance of the Shadow Sunflower
+10621 Miquella's Great Rune
+10630 Heart of Bayle
+10640 Remembrance of the Wild Boar Rider
 10730 [Mountaintops - Sanguine Noble] Sanguine Noble Hood
 10731 [Mountaintops - Sanguine Noble] Sanguine Noble Robe
 10732 [Mountaintops - Sanguine Noble] Sanguine Noble Bracelets
@@ -99,6 +116,7 @@
 10821 [Shaded Castle - Elemer of the Briar] Briar Greatshield
 10830 [Redmane Castle - Misbegotten Warrior/Crucible Knight] Ruins Greatsword
 10840 [Castle Sol - Commander Niall] Veteran's Prosthesis
+10900 Remembrance of the Twin Moon Knight
 20000 [Tombsward Catacombs - Cemetery Shade] Lhutel the Headless
 20010 [Impaler's Catacombs - Erdtree Burial Watchdog] Demi-Human Ashes
 20020 [Stormfoot Catacombs - Erdtree Burial Watchdog] Noble Sorcerer Ashes
@@ -168,6 +186,15 @@
 20672 [Sellia Crystal Tunnel - Fallingstar Beast] Gravity Stone Chunk
 20673 [Sellia Crystal Tunnel - Fallingstar Beast] Somberstone Miner's Bell Bearing [1]
 20680 [Yelough Anix Tunnel - Astel] Meteorite of Astel
+20700 Death Knight's Twin Axes
+20701 Crimson Amber Medallion +3
+20710 Death Knight's Longhaft Axe
+20711 Cerulean Amber Medallion +3
+20750 Demi-Human Swordsman Yosh
+20760 Curseblade Meera
+20770 Lamenter's Mask
+20800 Bloodfiend Hexer's Ashes
+20810 Dragon-Hunter's Great Katana
 30100 [Limgrave - Field - Tree Sentinel] Golden Halberd
 30110 [Limgrave - Field - Flying Dragon Agheel] Dragon Heart
 30120 [Limgrave - Evergaol - Crucible Knight] Aspects of the Crucible: Tail
@@ -240,6 +267,50 @@
 30556 [Consecrated Snowfield - Field - Putrid Avatar] Ruptured Crystal Tear
 30600 [Lake of Rot - Dragonkin Soldier] Dragonscale Blade
 30620 [Siofra River - Dragonkin Soldier] Dragon Halberd
+30800 Dragon Heart
+30801 Dragonscale Flesh
+30805 Ancient Dragon Smithing Stone
+30806 Somber Ancient Dragon Smithing Stone
+30810 Dancing Blade of Ranah
+30811 Dancer's Hood
+30812 Dancer's Dress
+30813 Dancer's Bracer
+30814 Dancer's Trousers
+30820 Greatsword of Solitude
+30821 Helm of Solitude
+30822 Armor of Solitude
+30823 Gauntlets of Solitude
+30824 Greaves of Solitude
+30830 Rakshasa's Great Katana
+30831 Rakshasa Helm
+30832 Rakshasa Armor
+30833 Rakshasa Gauntlets
+30834 Rakshasa Greaves
+30840 Dragon Heart
+30841 Somber Ancient Dragon Smithing Stone
+30845 Star-Lined Sword
+30850 Dragon Heart
+30851 Dragonscale Flesh
+30855 Ash of War: Ghostflame Call
+30860 Dragon Heart
+30861 Somber Ancient Dragon Smithing Stone
+30865 Moonrithyll's Knight Sword
+30900 Red Bear's Claw
+30901 Fang Helm
+30902 Iron Rivet Armor
+30903 Iron Rivet Gauntlets
+30904 Iron Rivet Greaves
+30910 [Incantation] Roar of Rugalea
+30930 Pelt of Ralva
+30935 Blessing of Marika
+30940 [Incantation] Divine Beast Tornado
+30945 Dragon Heart
+30946 Somber Ancient Dragon Smithing Stone
+30950 Blessing of Marika
+30955 Black Steel Greatshield
+30960 [Sorcery] Gravitational Missile
+30965 Ash of War: Aspects of the Crucible: Wings
+30995 Rimed Rowa
 40100 [Teardrop Scarab - Stormhill] Ash of War: Storm Wall
 40104 [Teardrop Scarab - Stormhill] Ash of War: Wild Strikes
 40108 [Teardrop Scarab - Agheel Lake] Ash of War: Determination
@@ -358,6 +429,17 @@
 40684 Golden Rune [1]
 40686 [Teardrop Scarab - Mohgwyn Dynasty] Ash of War: Blood Tax
 40772 [Teardrop Scarab - Crumbling Farum Azula] Golden Lightning Fortification
+40900 Ash of War: Carian Sovereignty
+40902 Ash of War: Piercing Throw
+40904 Ash of War: Rolling Sparks
+40906 Ash of War: Raging Beast
+40910 Ash of War: Scattershot Throw
+40912 Somber Smithing Stone [9]
+40914 Somber Smithing Stone [7]
+40916 Ash of War: The Poison Flower Blooms Twice
+40920 Somber Smithing Stone [8]
+40922 Somber Smithing Stone [8]
+40998 Rimed Rowa
 50000 [Info Item] About Sites of Grace
 50010 [Info Item] About Sorceries and Incantations
 50020 [Info Item] About Bows
@@ -394,6 +476,9 @@
 80040 [Stormveil Castle] "Prophecy" Painting
 80050 [Leyndell - Fortifed Manor] "Flightless Bird" Painting
 80060 [Caelid - Sellia] "Redmane" Painting
+80100 "Incursion" Painting
+80110 "The Sacred Tower" Painting
+80120 "Domain of Dragons" Painting
 80300 [Reward - "Homing Instinct" Painting] Incantation Scarab
 80310 [Reward - "Resurrection" Painting] Juvenile Scholar Cap
 80311 [Reward - "Resurrection" Painting] Juvenile Scholar Robe
@@ -403,6 +488,10 @@
 80340 [Reward - "Prophecy" Painting] Warhawk Ashes
 80350 [Reward - "Flightless Bird" Painting] Fire's Deadly Sin
 80360 [Reward - "Redmane" Painting] Ash of War: Rain of Arrows
+80400 Serpent Crest Shield
+80410 Spiraltree Seal
+80420 Rock Heart
+80600 Message from Leda
 100000 [Melina - Third Grace Found] Spectral Steed Whistle
 100010 [Melina - Morgott Killed] Rold Medallion
 100100 [Unknown]
@@ -432,6 +521,8 @@
 100711 [Tanith] Consort's Robe
 100712 [Tanith] Consort's Trousers
 100720 [Tanith] Drawing-Room Key
+100725 Drawing-Room Key
+100726 Tonic of Forgetfulness
 100730 [Tanith] Letter from Volcano Manor
 100740 [Tanith] Letter from Volcano Manor
 100750 [Tanith] Red Letter
@@ -595,11 +686,14 @@
 103601 [Thops] Academy Glintstone Staff
 103602 [Thops] Thops's Barrier
 103700 [Brother Corhyn] Corhyn's Bell Bearing
+103701 [Brother Corhyn] Flail
+103702 [Brother Corhyn] Corhyn's Robe
 103800 [Dung Eater] Sewer-Gaol Key
 103820 [Dung Eater] Omen Helm
 103821 [Dung Eater] Omen Armor
 103822 [Dung Eater] Omen Gauntlets
 103823 [Dung Eater] Omen Greaves
+103824 Sword of Milos
 103900 [Ranni the Witch] Spirit Calling Bell
 103901 [Ranni the Witch] Lone Wolf Ashes
 103910 [Ranni the Witch] Carian Inverted Statue
@@ -638,6 +732,151 @@
 105000 [Goldmask] Goldmask's Rags
 105001 [Goldmask] Gold Bracelets
 105002 [Goldmask] Gold Waistwrap
+105100 Great Stars
+105101 Somber Smithing Stone [6]
+105900 Lacerating Crossed-Tree
+105910 Retaliatory Crossed-Tree
+105920 Ash of War: Swift Slash
+105921 Leda's Rune
+105930 Ansbach's Longbow
+105931 Leda's Rune
+105940 Leda's Armor
+106000 Golden Lion Shield
+106010 Freyja's Greatsword
+106011 Freyja's Helm
+106012 Freyja's Armor
+106013 Freyja's Gauntlets
+106014 Freyja's Greaves
+106100 Cross Map
+106110 Furnace Visage
+106120 Cross Map
+106121 New Cross Map
+106130 New Cross Map
+106131 Furnace Visage
+106140 Cross Map
+106141 New Cross Map
+106142 Furnace Visage
+106200 Letter for Freyja
+106210 Wise Man's Mask
+106211 Ansbach's Attire
+106212 Ansbach's Manchettes
+106213 Ansbach's Boots
+106214 Ansbach's Longbow
+106220 Wise Man's Mask
+106221 Ansbach's Attire
+106222 Ansbach's Manchettes
+106223 Ansbach's Boots
+106224 Obsidian Lamina
+106225 [Incantation] Furious Blade of Ansbach
+106230 Wise Man's Mask
+106231 Ansbach's Attire
+106232 Ansbach's Manchettes
+106233 Ansbach's Boots
+106234 Ansbach's Longbow
+106235 Letter for Freyja
+106300 Thiollier's Concoction
+106310 St. Trina's Smile
+106320 Thiollier's Hidden Needle
+106321 Thiollier's Mask
+106322 Thiollier's Garb
+106323 Thiollier's Gloves
+106324 Thiollier's Trousers
+106330 Thiollier's Mask
+106331 Thiollier's Garb
+106332 Thiollier's Gloves
+106333 Thiollier's Trousers
+106400 Forager Brood Cookbook [7]
+106410 Black Syrup
+106420 Moore's Bell Bearing
+106421 Verdigris Greatshield
+106422 Verdigris Helm
+106423 Verdigris Armor
+106424 Verdigris Gauntlets
+106425 Verdigris Greaves
+106600 Hole-Laden Necklace
+106601 Ruins Map
+106610 Ruins Map (2nd)
+106611 Beloved Stardust
+106620 Ruins Map (3rd)
+106630 Ruins Map (2nd)
+106631 Beloved Stardust
+106632 Ruins Map (3rd)
+106640 Ymir's Bell Bearing
+106641 Maternal Staff
+106642 High Priest Hat
+106643 High Priest Robe
+106644 High Priest Gloves
+106645 High Priest Undergarments
+106650 [Sorcery] Cherishing Fingers
+106700 Swordhand of Night Jolán
+106710 Sword of Night
+106720 Claws of Night
+106900 Fire Knight Queelign
+106910 Queelign's Greatsword
+106920 Crusade Insignia
+106930 Ash of War: Flame Skewer
+106931 Prayer Room Key
+107000 Ancient Dragon's Blessing
+107010 Ancient Dragon Florissax
+107020 [Incantation] Dragonbolt of Florissax
+107030 Priestess Heart
+107031 Flowerstone Gavel
+107100 Igon's Furled Finger
+107110 Igon's Greatbow - Igon's Great Hunt
+107111 Igon's Helm
+107112 Igon's Armor
+107113 Igon's Gauntlets
+107114 Igon's Loincloth
+107115 Igon's Bell Bearing
+107120 Igon's Greatbow
+107121 Igon's Helm
+107122 Igon's Armor
+107123 Igon's Gauntlets
+107124 Igon's Loincloth
+107125 Igon's Bell Bearing
+107200 Scorpion Stew
+107210 Scorpion Stew
+107211 [Sorcery] Watchful Spirit
+107220 Gourmet Scorpion Stew
+107230 Gourmet Scorpion Stew
+107300 Dryleaf Arts - Palm Blast
+107301 Dane's Hat
+107310 Dane's Footwork
+107400 St. Trina's Blossom
+107500 Forager Brood Cookbook [1]
+107501 Glintslab Firefly
+107510 Forager Brood Cookbook [5]
+107511 Pearlescent Scale
+107520 Forager Brood Cookbook [6]
+107521 Dewgem
+107530 Forager Brood Cookbook [2]
+107531 Black Pyrefly
+107540 Forager Brood Cookbook [3]
+107541 Yellow Fulgurbloom
+107550 Forager Brood Cookbook [4]
+107551 Shadow Sunflower
+107600 Swordhand of Night Jolán
+107610 Swordhand of Night Jolán +1
+107620 Swordhand of Night Jolán +2
+107630 Swordhand of Night Jolán +3
+107640 Swordhand of Night Jolán +4
+107650 Swordhand of Night Jolán +5
+107660 Swordhand of Night Jolán +6
+107670 Swordhand of Night Jolán +7
+107680 Swordhand of Night Jolán +8
+107690 Swordhand of Night Jolán +9
+107700 Swordhand of Night Jolán +10
+107800 Jolan and Anna
+107810 Jolan and Anna +1
+107820 Jolan and Anna +2
+107830 Jolan and Anna +3
+107840 Jolan and Anna +4
+107850 Jolan and Anna +5
+107860 Jolan and Anna +6
+107870 Jolan and Anna +7
+107880 Jolan and Anna +8
+107890 Jolan and Anna +9
+107900 Jolan and Anna +10
 110300 [Corpse - White-Faced Varre - Invasion] Varre's Bouquet
 110301 [Corpse - White-Faced Varre - Invasion] Festering Bloody Finger
 110400 [Corpse - Unknown]
@@ -774,6 +1013,36 @@
 114501 [Corpse - Juno Hoslow] Diallos's Mask
 114600 [Corpse - Jar Bairn] Living Jar Shard
 114799 [Corpse - Unknown]
+115900 Leda's Rune
+115910 Leda's Rune
+116000 Freyja's Greatsword
+116001 Freyja's Helm
+116002 Freyja's Armor
+116003 Freyja's Gauntlets
+116004 Freyja's Greaves
+116100 Falx
+116101 Caterpillar Mask
+116102 Braided Cord Robe
+116103 Braided Arm Wraps
+116104 Soiled Loincloth
+116200 Wise Man's Mask
+116201 Ansbach's Attire
+116202 Ansbach's Manchettes
+116203 Ansbach's Boots
+116204 Ansbach's Longbow
+116400 Moore's Bell Bearing
+116401 Verdigris Greatshield
+116402 Verdigris Helm
+116403 Verdigris Armor
+116404 Verdigris Gauntlets
+116405 Verdigris Greaves
+117100 Igon's Furled Finger
+117101 Igon's Greatbow
+117102 Igon's Helm
+117103 Igon's Armor
+117104 Igon's Gauntlets
+117105 Igon's Loincloth
+117106 Igon's Bell Bearing
 119000 [Corpse - Merchant] Nomadic Merchant's Bell Bearing [1]
 119005 [Corpse - Merchant] Nomadic Merchant's Bell Bearing [2]
 119010 [Corpse - Merchant] Nomadic Merchant's Bell Bearing [3]
@@ -883,6 +1152,41 @@
 999370 [Material] Ghost Glovewort [8]
 999380 [Material] Ghost Glovewort [9]
 999390 [Material] Great Ghost Glovewort
+4636500 Rada Fruit
+4636600 Redflesh Mushroom
+4636610 Whiteflesh Mushroom
+4636700 Knot Resin
+4636800 Dewgem
+4636900 Black Pyrefly
+4637000 Glintslab Firefly
+4637100 Yellow Fulgurbloom
+4637200 Shadow Sunflower
+4637300 Toxic Mossling
+4637400 Scarlet Bud
+4637500 Sanguine Amaryllis
+4637600 Frozen Maggot
+4637700 Deep-Purple Lily
+4637710 Nectarblood Burgeon
+4637800 Winter-Lantern Fly
+4637810 Swollen Grape
+4637900 Grave Keeper's Brainpan
+4638000 Horn-Strewn Excrement
+4638100 Gas Stone
+4638200 Ghostflame Bloom
+4638300 Grave Cricket
+4638400 Dragon's Calorbloom
+4638500 Finger Mimic
+4638600 Empyrean-Blood Burgeon
+4638700 Congealed Putrescence
+4638800 Roundrock
+4638900 Spiritgrave Stone
+4639000 Rauh Burrow
+4639100 Ember of Messmer
+4639200 Blessed Bone Shard
+4639300 Red Fulgurbloom
+4639400 Nailstone
+4639500 Sharp Gravel Stone
+4639600 Furnace Visage
 9930000 Veteran's Helm
 9931000 Soft Cotton
 9990120 Cracked Pot
@@ -1965,6 +2269,438 @@
 18000081 [LD - Stranded Graveyard] Finger Severer
 18000900 [LD - Stranded Graveyard] Erdtree Greatbow
 18000901 [LD - Stranded Graveyard] Great Arrow
+20000000 Shadow Realm Rune [1]
+20000010 Fireproof Dried Liver
+20000020 Black Pyrefly
+20000030 Neutralizing Boluses
+20000040 Knot Resin
+20000050 Stimulating Boluses
+20000060 Somber Smithing Stone [3]
+20000070 Messmerfire Grease
+20000080 Black Pyrefly
+20000090 Silver Horn Tender
+20000100 Silver Horn Tender
+20000110 Somber Smithing Stone [4]
+20000120 Rada Fruit
+20000130 Rada Fruit
+20000140 Rada Fruit
+20000150 Rada Fruit
+20000160 Rada Fruit
+20000170 Revered Spirit Ash
+20000180 Rada Fruit
+20000190 Rada Fruit
+20000200 Messmerfire Grease
+20000210 Smithing Stone [2]
+20000220 Thin Beast Bones
+20000230 Sliver of Meat
+20000240 Broken Rune
+20000250 Smithing Stone [3]
+20000260 Poisonbone Dart
+20000270 Neutralizing Boluses
+20000280 Serpent Arrow
+20000290 Beast Liver
+20000300 Poisoned Hand
+20000310 Knot Resin
+20000320 Whiteflesh Mushroom
+20000330 Euporia
+20000340 Rada Fruit
+20000350 Rada Fruit
+20000360 Rada Fruit
+20000370 Rada Fruit
+20000380 Rada Fruit
+20000390 Rada Fruit
+20000400 Black Pyrefly
+20000410 Ash of War: Shriek of Sorrow
+20000420 Dewgem
+20000430 Arrow
+20000440 Black Pyrefly
+20000450 Thin Beast Bones
+20000460 Redflesh Mushroom
+20000470 String
+20000480 Storeroom Key
+20000490 Throwing Dagger
+20000500 Whiteflesh Mushroom
+20000510 Well Depths Key
+20000520 Flight Pinion
+20000530 Smithing Stone [2]
+20000540 Rada Fruit
+20000550 Rada Fruit
+20000560 Rada Fruit
+20000570 Rada Fruit
+20000580 Rada Fruit
+20000590 Rada Fruit
+20000600 Bone Bow
+20000610 Thin Beast Bones
+20000620 Scadutree Fragment
+20000630 Dried Bouquet
+20000640 Glass Shard
+20000650 Stanching Boluses
+20000660 Redflesh Mushroom
+20000670 Fly Mold
+20000680 Broken Rune
+20000690 Black Pyrefly
+20000700 Revered Spirit Ash
+20000710 Somber Smithing Stone [1]
+20000730 Black Pyrefly
+20000740 Rada Fruit
+20000750 Rada Fruit
+20000760 Rada Fruit
+20000770 Rada Fruit
+20000780 Rada Fruit
+20000790 Rada Fruit
+20000800 Revered Spirit Ash
+20000810 Divine Beast Head
+20000820 Scadutree Fragment
+20000830 Tower of Shadow Message
+20001991 Immunizing Horn Charm +2
+20001993 Horned Warrior's Sword
+20010000 Somber Smithing Stone [9]
+20010010 Rada Fruit
+20010020 Rada Fruit
+20010030 Messmerfire Grease
+20010040 Somber Smithing Stone [5]
+20010050 Rada Fruit
+20010060 Rada Fruit
+20010070 Rada Fruit
+20010080 Rada Fruit
+20010090 Rada Fruit
+20010100 Rada Fruit
+20010110 Broken Rune
+20010120 Rada Fruit
+20010130 Rune Arc
+20010140 Budding Horn
+20010150 Rada Fruit
+20010160 Lightningproof Pickled Liver
+20010170 Thin Beast Bones
+20010180 Whiteflesh Mushroom
+20010190 Redflesh Mushroom
+20010200 Revered Spirit Ash
+20010210 Rada Fruit
+20010220 Furlcalling Finger Remedy
+20010230 [Sorcery] Spira
+20010240 Rada Fruit
+20010250 Rada Fruit
+20010260 Rada Fruit
+20010270 Rada Fruit
+20010280 Rada Fruit
+20010290 Rada Fruit
+20010300 Dragonbolt Grease
+20010310 Inquisitor Ashes
+20010320 Drawstring Golden Grease
+20010330 Fire Arrow
+20010340 Golden Bolt
+20010350 Scadutree Fragment
+20010360 Rada Fruit
+20010370 Rada Fruit
+20010380 Smithing Stone [8]
+20010390 Rada Fruit
+20010400 Revered Spirit Ash
+20010410 Silver Horn Tender
+20010420 Horned Warrior Ashes
+20010430 Neutralizing Boluses
+20010440 Stanching Boluses
+20010450 Golden Horn Tender
+20010460 Rada Fruit
+20010470 Scadutree Fragment
+20010480 Sunwarmth Stone
+20010490 Somber Smithing Stone [6]
+20010500 Gravebird Helm
+20010510 Rada Fruit
+20010520 Somber Ancient Dragon Smithing Stone
+20010530 Rada Fruit
+20010540 Rada Fruit
+20010550 Scadutree Fragment
+20010560 Rada Fruit
+20010570 Rada Fruit
+20010580 Rada Fruit
+20010590 Rada Fruit
+20010600 Fireproof Pickled Liver
+20010610 Rada Fruit
+20010620 Holyproof Pickled Liver
+20010630 Smithing Stone [8]
+20010640 Lordsworn's Bolt
+20010650 Somber Smithing Stone [5]
+20010660 Fireproof Pickled Liver
+20010670 Rada Fruit
+20010680 Rada Fruit
+20010690 Rada Fruit
+20011981 Circlet of Light
+20011991 Horned Warrior's Greatsword
+21000000 Festive Grease
+21000010 Smithing Stone [1]
+21000020 Main-gauche
+21000030 Redflesh Mushroom
+21000040 Golden Vow
+21000050 Shadow Realm Rune [6]
+21000060 Smithing Stone [5]
+21000070 Talisman of Lord's Bestowal
+21000080 Smithing Stone [8]
+21000090 Golden Vow
+21000100 Smithing Stone [1]
+21000110 Holyproof Pickled Liver
+21000120 Messmerfire Grease
+21000130 Drawstring Golden Grease
+21000140 Smithing Stone [8]
+21000160 Somber Smithing Stone [8]
+21000170 Bone Dart
+21000180 Smithing Stone [2]
+21000190 Silver-Pickled Fowl Foot
+21000200 Rada Fruit
+21000210 Rada Fruit
+21000220 Rada Fruit
+21000230 Rada Fruit
+21000240 Rada Fruit
+21000250 Rada Fruit
+21000260 Rada Fruit
+21000270 Rada Fruit
+21000280 Rada Fruit
+21000290 Rada Fruit
+21000300 Thin Beast Bones
+21000310 Strip of White Flesh
+21000320 Great Grave Glovewort
+21000330 Fireproof Pickled Liver
+21000340 Ember of Messmer
+21000350 Slumbering Egg
+21000360 Stormhawk Feather
+21000370 Lightningproof Pickled Liver
+21000380 Rune of an Unsung Hero
+21000390 Ember of Messmer
+21000400 Scadutree Fragment
+21000410 Hefty Beast Bone
+21000420 Crab Eggs
+21000430 Rada Fruit
+21000440 Rada Fruit
+21000450 Rada Fruit
+21000460 Rada Fruit
+21000470 Rada Fruit
+21000480 Rada Fruit
+21000490 Rada Fruit
+21000500 Rada Fruit
+21000510 Rada Fruit
+21000520 Rada Fruit
+21000530 Rada Fruit
+21000540 Rada Fruit
+21000550 Somber Smithing Stone [5]
+21000560 Well-Pickled Turtle Neck
+21000570 Crab Eggs
+21000580 Ghost Glovewort [1]
+21000590 Somber Smithing Stone [5]
+21000600 Shadow Realm Rune [5]
+21000610 Kukri
+21000620 Smithing Stone [4]
+21000630 Crab Eggs
+21000640 Shadow Sunflower
+21000650 Fire Knight's Seal
+21000660 Battlefield Priest's Cookbook [1]
+21000670 Rada Fruit
+21000680 String
+21000690 Rada Fruit
+21000700 Rada Fruit
+21000710 Rada Fruit
+21000720 Rada Fruit
+21000730 Rada Fruit
+21000740 Rada Fruit
+21000750 Rada Fruit
+21000760 Rada Fruit
+21000770 Rada Fruit
+21000780 Rada Fruit
+21000790 Rada Fruit
+21000800 Iris of Grace
+21000810 Marika's Rune
+21000820 Rada Fruit
+21000830 Rada Fruit
+21000840 Rada Fruit
+21000850 Rada Fruit
+21000860 Rada Fruit
+21000870 Rada Fruit
+21000880 Rada Fruit
+21000890 Rada Fruit
+21000900 Rada Fruit
+21000910 Rada Fruit
+21000920 Rada Fruit
+21000930 Rada Fruit
+21000940 Rada Fruit
+21000950 Rada Fruit
+21000960 Rada Fruit
+21000970 Rada Fruit
+21000980 Rada Fruit
+21000990 Rada Fruit
+21001991 [Sorcery] Mantle of Thorns
+21001993 Iris of Occultation
+21001995 Death Mask Helm
+21010000 Fireproof Pickled Liver
+21010010 Rune Arc
+21010020 Revered Spirit Ash
+21010030 Ember of Messmer
+21010040 Fire Coil
+21010050 Hefty Beast Bone
+21010060 Smithing Stone [8]
+21010070 Black Pyrefly
+21010080 Beast Horn
+21010090 Smithing Stone [5]
+21010100 Boltdrake Talisman +3
+21010110 Beast Horn
+21010120 Pearldrake Talisman +3
+21010130 Blessed Bone Shard
+21010140 Furlcalling Finger Remedy
+21010150 Dueling Shield - Shield Strike
+21010160 Lump of Flesh
+21010170 Beast Horn
+21010180 Storehouse Cross Message
+21010200 Scadutree Fragment
+21010210 Rada Fruit
+21010220 Rada Fruit
+21010230 Rada Fruit
+21010240 Rada Fruit
+21010250 Rada Fruit
+21010260 Rada Fruit
+21010270 Rada Fruit
+21010280 Rada Fruit
+21010290 Rada Fruit
+21010300 Stormhawk Feather
+21010310 Black Pyrefly
+21010320 Shadow Realm Rune [5]
+21010330 Holyproof Pickled Liver
+21010340 Secret Rite Scroll
+21010350 Redflesh Mushroom
+21010360 Ember of Messmer
+21010370 Rada Fruit
+21010380 Rada Fruit
+21010390 Rada Fruit
+21010400 Smithing Stone [6]
+21010410 Fire Coil
+21010420 Smithing Stone [7]
+21010430 Silver-Pickled Fowl Foot
+21010440 Spirit Calculus
+21010450 Sliver of Meat
+21010460 Revered Spirit Ash
+21010470 Ember of Messmer
+21010480 Shadow Realm Rune [5]
+21010490 Ember of Messmer
+21010500 Scadutree Fragment
+21010510 [Sorcery] Impenetrable Thorns
+21010520 Rada Fruit
+21010530 Rada Fruit
+21010540 Rada Fruit
+21010550 Rada Fruit
+21010560 Rada Fruit
+21010570 Rada Fruit
+21010580 Rada Fruit
+21010590 Rada Fruit
+21010600 Somber Smithing Stone [9]
+21010610 Glintslab Firefly
+21010620 Carian Thrusting Shield
+21010630 Fire Coil
+21010640 Ghost Glovewort [3]
+21010650 [Incantation] Fire Serpent
+21010660 Shadow Sunflower
+21010670 Blessed Bone Shard
+21010680 Rada Fruit
+21010690 Rada Fruit
+21010700 Rada Fruit
+21010710 Rada Fruit
+21010720 Rada Fruit
+21010730 Rada Fruit
+21010740 Rada Fruit
+21010750 Thin Beast Bones
+21010760 Smithing Stone [7]
+21010770 Somber Smithing Stone [8]
+21010780 [Incantation] Wrath from Afar
+21010790 Rune of an Unsung Hero
+21010800 Fire Knight Hilde
+21010819 Rada Fruit
+21010820 Rada Fruit
+21010830 Rada Fruit
+21010840 Rada Fruit
+21010850 Rada Fruit
+21010860 Rada Fruit
+21010870 Rada Fruit
+21010880 Rada Fruit
+21010890 Rada Fruit
+21010900 Rada Fruit
+21010910 Rada Fruit
+21010920 Rada Fruit
+21010930 Rada Fruit
+21010940 Rada Fruit
+21010950 Rada Fruit
+21010960 Rada Fruit
+21010970 Rada Fruit
+21010980 Rada Fruit
+21010990 Rada Fruit
+21011991 Winged Serpent Helm
+21011992 Ash of War: Flame Spear
+21020000 Rada Fruit
+21020010 Gold-Pickled Fowl Foot
+21020020 Ash of War: Wall of Sparks
+21020030 Battlefield Priest's Cookbook [4]
+21020040 Iris of Grace
+21020050 Innard Meat
+21020060 Hefty Cracked Pot
+21020070 Rada Fruit
+21020080 Rada Fruit
+21020090 Rada Fruit
+21020100 Rada Fruit
+21020110 Rada Fruit
+21020120 Rada Fruit
+21020130 Rada Fruit
+21020140 Rada Fruit
+21020150 Rada Fruit
+21020160 Rada Fruit
+21020170 Rada Fruit
+21020180 Rada Fruit
+21020190 Rada Fruit
+21020200 Smithing Stone [3]
+21020210 Beast Liver
+21020220 Beast Blood
+21020230 Smithing Stone [4]
+21020240 Redflesh Mushroom
+21020250 Thin Beast Bones
+21020260 Somber Smithing Stone [2]
+21020270 Somber Smithing Stone [9]
+21020280 Rada Fruit
+21020290 Rada Fruit
+21020300 Rada Fruit
+21020310 Rada Fruit
+21020320 Rada Fruit
+21020330 Rada Fruit
+21020340 Rada Fruit
+21020350 Rada Fruit
+21020360 Rada Fruit
+21020370 Rada Fruit
+21020380 Rada Fruit
+21020390 Rada Fruit
+21020400 Rada Fruit
+21021991 Salza's Hood
+21021992 [Incantation] Rain of Fire
+22000000 Scadutree Fragment
+22000010 St. Trina Disciple's Cookbook [3]
+22000100 Congealed Putrescence
+22000110 St. Trina's Arrow
+22000120 Deep-Purple Lily
+22000130 Shadow Realm Rune [3]
+22000140 Grave Glovewort [8]
+22000150 Velvet Sword of St. Trina
+22000160 Grave Glovewort [3]
+22000170 Grave Glovewort [2]
+22000190 Smithing Stone [6]
+22000200 Grave Glovewort [7]
+22000210 [Sorcery] Mass of Putrescence
+22000220 Congealed Putrescence
+22000230 Dewgem
+22000240 Grave Glovewort [6]
+22000900 [Incantation] Multilayered Ring of Light
+28000000 Swollen Grape
+28000010 Torn Diary Page
+28000020 Swollen Grape
+28000030 Thin Beast Bones
+28000040 Shadow Realm Rune [6]
+28000050 Surging Frenzied Flame
+28000060 Mad Craftsman's Cookbook [3]
+28000070 Golden Horn Tender
+28000080 Shadow Realm Rune [7]
+28000090 Swollen Grape
+28000100 Nanaya's Torch
+28000110 Revered Spirit Ash
 30000010 [Weeping Peninsula - Tombsward Catacombs] Human Bone Shard
 30000020 [Weeping Peninsula - Tombsward Catacombs] Golden Rune [2]
 30000030 [Weeping Peninsula - Tombsward Catacombs] Nomadic Warrior's Cookbook [9]
@@ -2091,6 +2827,7 @@
 31000000 [Limgrave - Murkwater Cave] Mushroom
 31000010 [Limgrave - Murkwater Cave] Cloth Garb
 31000011 [Limgrave - Murkwater Cave] Cloth Trousers
+31000030 Glass Shard
 31010000 [Weeping Peninsula - Earthbore Cave] Golden Rune [1]
 31010010 [Weeping Peninsula - Earthbore Cave] Glowstone
 31010020 [Weeping Peninsula - Earthbore Cave] Kukri
@@ -2454,14 +3191,156 @@
 39200501 [Ruin-Strewn Precipice] Bull-Goat Armor
 39200502 [Ruin-Strewn Precipice] Bull-Goat Gauntlets
 39200503 [Ruin-Strewn Precipice] Bull-Goat Greaves
+40000000 Grave Glovewort [1]
+40000010 Ancient Dragon Knight's Cookbook [1]
+40000020 Knot Resin
+40000040 Dragonbolt Grease
+40000050 Grave Glovewort [2]
+40000060 Glass Shard
+40000070 Broken Rune
+40000080 Ghost Glovewort [4]
+40000090 [Incantation] Electrocharge
+40000100 Ghost Glovewort [5]
+40000110 Grave Glovewort [7]
+40000120 Rada Fruit
+40000800 Great Ghost Glovewort
+40000810 Black Knight Commander Andreas
+40000820 Shadow Realm Rune [3]
+40000900 Ash of War: Blinkbolt
+40010000 Rejuvenating Boluses
+40010010 Grave Glovewort [3]
+40010020 Redflesh Mushroom
+40010030 Ghost Glovewort [5]
+40010040 Ghost Glovewort [3]
+40010050 Black Knight Captain Huw
+40010060 Ghost Glovewort [6]
+40010070 Imp Head (Lion)
+40010080 [Incantation] Knight's Lightning Spear
+40010090 Yellow Fulgurbloom
+40010100 Grave Glovewort [4]
+40010110 Rejuvenating Boluses
+40010120 Great Ghost Glovewort
+40010130 Ghost Glovewort [8]
+40010140 Shadow Realm Rune [4]
+40010150 Broken Rune
+40010900 Ancient Dragon Knight's Cookbook [2]
+40020000 Grave Glovewort [5]
+40020010 Grave Glovewort [1]
+40020020 Viridian Amber Medallion +3
+40020100 Ghost Glovewort [2]
+40020110 Thin Beast Bones
+40020120 Shadow Realm Rune [5]
+40020130 Death Knight Helm
+40020131 Death Knight Armor
+40020132 Death Knight Gauntlets
+40020133 Death Knight Greaves
+40020140 Ghost Glovewort [9]
+40020200 Ghost Glovewort [8]
+40020210 Ghost Glovewort [4]
+40020220 Bigmouth Imp Ashes
+41000000 Frozen Maggot
+41000010 Silver Horn Tender
+41000020 Frozen Maggot
+41000100 Broken Rune
+41000110 Thawfrost Boluses
+41000120 Shadow Realm Rune [3]
+41000130 Glass Shard
+41000140 Hefty Cracked Pot
+41000200 Smithing Stone [6]
+41000210 Innard Meat
+41000220 Hefty Cracked Pot
+41000230 Hefty Cracked Pot
+41000240 Greater Potentate's Cookbook [11]
+41000250 Greatjar
+41000260 Smithing Stone [3]
+41000270 Lost Ashes of War
+41010000 Hefty Cracked Pot
+41010010 Bolt
+41010020 Stalwart Horn Charm +2
+41010030 Frozen Maggot
+41010100 Broken Rune
+41010110 Smithing Stone [2]
+41010120 Invigorating Cured Meat
+41010130 Broken Rune
+41010200 Broken Rune
+41010210 Lost Ashes of War
+41010220 Shield of Night
+41010230 Innard Meat
+41010240 Raw Meat Dumpling
+41010300 Helm of Night
+41010301 Armor of Night
+41010302 Gauntlets of Night
+41010303 Greaves of Night
+41010310 Silver Horn Tender
+41020000 Gaol Upper Level Key
+41020010 Prattling Pate "Lamentation"
+41020100 Chilling Perfume Bottle
+41020110 Call of Tibia
+41020120 Shadow Realm Rune [4]
+41020130 Lamenting Visage
+41020200 Innard Meat
+41020210 Clarifying Horn Charm +2
+41020300 Living Jar Shard
+41020310 Hefty Cracked Pot
+41020320 Gaol Lower Level Key
+42000000 Anvil Hammer
+42000001 Ancient Dragon Smithing Stone
+42000100 Smithing Stone [5]
+42000110 Smithing Stone [2]
+42000120 Greater Potentate's Cookbook [13]
+42000130 Smithing Stone [4]
+42000140 Smithing Stone [7]
+42000150 Smithscript Dagger
+42000160 Somber Smithing Stone [6]
+42000170 Somber Smithing Stone [2]
+42000180 Glass Shard
+42020000 Ancient Meteoric Ore Greatsword
+42020001 Ancient Dragon Smithing Stone
+42020010 Glass Shard
+42020020 Somber Smithing Stone [7]
+42020030 Smithing Talisman
+42020040 Somber Smithing Stone [8]
+42020050 Smithscript Spear
+42020060 Smithscript Cirque
+42020070 Smithing Stone [3]
+42020080 Smithing Stone [8]
+42030000 Taylew the Golem Smith
+42030001 Ancient Dragon Smithing Stone
+42030100 Smithscript Axe
+42030110 Ancient Dragon Smithing Stone
+42030120 Smithscript Shield
+42030130 Somber Smithing Stone [3]
+42030140 Somber Smithing Stone [8]
+42030150 Shadow Realm Rune [3]
+42030160 Smithscript Greathammer
+42030170 Smithing Stone [4]
+42030180 Smithing Stone [8]
+43000000 Sliver of Meat
+43000010 Hefty Beast Bone
+43000020 Shadow Realm Rune [1]
+43000030 Sanguine Amaryllis
+43000040 Sacred Bloody Flesh
+43000050 Sacred Bloody Flesh
+43010000 Smithing Stone [1]
+43010010 Shadow Realm Rune [2]
+43010020 Knot Resin
+43010030 Smithing Stone [5]
+43010040 Smithing Stone [4]
+43010900 Dragon Heart
+43010901 Ancient Dragon Smithing Stone
 99010000 Golden Rune [1]
 99010000 Golden Rune [1]
 99010010 Golden Rune [1]
 900003000 Golden Rune [1]
+900003100 Broken Rune
+934490010 [Troll Carriage]
+942370020 [Troll Carriage]
 942370060 [Troll Carriage - Gatefront Ruins] Flail
 942370070 [Troll Carriage - Gatefront Ruins] Lordsworn's Greatsword
 944350050 Flame Sling
 944360200 [Troll Carriage - Waypoint Ruins] Greataxe
+944390010 [Troll Carriage]
+945370040 [Troll Carriage]
 1033400100 [Moonlight Altar] Ranni's Dark Moon
 1033410000 [Moonlight Altar] Smithing Stone [7]
 1033410010 [Moonlight Altar] Smithing Stone [8]
@@ -3738,3 +4617,537 @@
 1054550000 [Mountaintops of the Giants - First Church of Marika] Smithing Stone [7]
 1054550310 [Mountaintops of the Giants - First Church of Marika] Somberstone Miner's Bell Bearing [3]
 1054550800 [Mountaintops of the Giants - First Church of Marika] Sacred Tear
+2044410000 Ghost Glovewort [4]
+2044450000 Scadutree Fragment
+2044450010 Four-Toed Fowl Foot
+2044450020 Spiritgrave Stone
+2044450900 Talisman of All Crucibles
+2044460000 Revered Spirit Ash
+2044460010 Dappled White Cured Meat
+2044460020 Immunizing Cured Meat
+2044460030 Shadow Realm Rune [4]
+2044460040 [Incantation] Pest-Thread Spears
+2044460050 Knot Resin
+2044460060 Smithing Stone [2]
+2044460070 Fly Mold
+2044460080 Scarlet Bud
+2044460100 Greater Potentate's Cookbook [9]
+2044460110 [Incantation] Divine Bird Feathers
+2044470000 Ghost Glovewort [2]
+2044470010 Leather Headband
+2044470011 Gloried Attire
+2044470012 Leather Arm Wraps
+2044470013 Leather Leg Wraps
+2044470020 Beast Blood
+2044470030 Lump of Flesh
+2044470040 Throwing Dagger
+2044470050 Somber Smithing Stone [1]
+2044470900 Larval Tear
+2045410000 Beast Blood
+2045410010 Whiteflesh Mushroom
+2045410020 Sanguine Amaryllis
+2045410030 Somber Smithing Stone [4]
+2045410040 Smithing Stone [4]
+2045410050 Great Arrow
+2045410700 Revered Spirit Ash
+2045410710 String-Seller's Bell Bearing
+2045410800 Outer God Heirloom
+2045410900 Larval Tear
+2045420000 Smithing Stone [3]
+2045420700 Scadutree Fragment
+2045430000 Shadow Realm Rune [1]
+2045430700 Ash of War: Savage Lion's Claw
+2045440000 Whiteflesh Mushroom
+2045440010 Great Katana - Overhead Stance
+2045440020 Gravebird Armor
+2045450000 Kukri
+2045450010 Grave Glovewort [5]
+2045450020 Spirit Calculus
+2045460000 Beast Horn
+2045460020 Smithing Stone [7]
+2045460040 Golden Horn Tender
+2045460050 Shadow Realm Rune [7]
+2045460060 Smithing Stone [7]
+2045460070 Gravebird's Blackquill Armor
+2045460080 Whiteflesh Mushroom
+2045460090 Preserving Boluses
+2045460500 Furnace Visage
+2045460501 Crimson-Sapping Cracked Tear
+2045460900 Mottled Necklace +2
+2045460910 Beast Horn
+2045470010 Shadow Realm Rune [7]
+2045470020 Flight Pinion
+2045470040 [Incantation] Aspects of the Crucible: Bloom
+2045470050 Broken Rune
+2045470060 Dewgem
+2045470070 Rauh Burrow
+2045470400 Devonia's Hammer
+2045470401 Crucible Hammer-Helm
+2045470500 Sword of Light
+2045470510 Sword of Light+1
+2045470520 Sword of Light+2
+2045470530 Sword of Light+3
+2045470540 Sword of Light+4
+2045470550 Sword of Light+5
+2045470560 Sword of Light+6
+2045470570 Sword of Light+7
+2045470580 Sword of Light+8
+2045470590 Sword of Light+9
+2045470600 Sword of Light+10
+2045470700 Sword of Darkness
+2045470710 Sword of Darkness+1
+2045470720 Sword of Darkness+2
+2045470730 Sword of Darkness+3
+2045470740 Sword of Darkness+4
+2045470750 Sword of Darkness+5
+2045470760 Sword of Darkness+6
+2045470770 Sword of Darkness+7
+2045470780 Sword of Darkness+8
+2045470790 Sword of Darkness+9
+2045470800 Sword of Darkness+10
+2045470900 Stone-Sheathed Sword
+2045480000 Fine Crucible Feather Talisman
+2045480700 Greater Potentate's Cookbook [8]
+2046380000 Lost Ashes of War
+2046380010 Shadow Realm Rune [3]
+2046380020 String
+2046380030 Spiritgrave Stone
+2046380040 Crab Eggs
+2046380050 Somber Smithing Stone [4]
+2046380060 Grave Keeper's Cookbook [1]
+2046380070 Perfumed Oil of Ranah
+2046390000 Grave Glovewort [2]
+2046390020 Great Grave Glovewort
+2046390030 Fireproof Pickled Liver
+2046390040 Gravebird Ashes
+2046390050 Grave Glovewort [8]
+2046390060 Furnace Visage
+2046390061 Glovewort Crystal Tear
+2046400000 Pata
+2046400001 Oathseeker Knight Helm
+2046400002 Oathseeker Knight Armor
+2046400003 Oathseeker Knight Gauntlets
+2046400004 Oathseeker Knight Greaves
+2046400010 Greater Potentate's Cookbook [5]
+2046400040 Great Grave Glovewort
+2046400050 Ghost Glovewort [7]
+2046400060 Ghost Glovewort [9]
+2046400700 Blessed Blue Dew Talisman
+2046420700 Scadutree Fragment
+2046420980 Furnace Visage
+2046420981 Deflecting Hardtear
+2046430000 Ballista Bolt
+2046430010 Lost Ashes of War
+2046430020 Shadow Realm Rune [1]
+2046430030 Greater Potentate's Cookbook [2]
+2046430040 Smithing Stone [6]
+2046430700 Furnace Visage
+2046430710 Furnace Visage
+2046440000 Broken Rune
+2046440010 Human Bone Shard
+2046440020 Fly Mold
+2046440030 Ailment Talisman
+2046440040 Greater Potentate's Cookbook [10]
+2046440050 Silver Horn Tender
+2046440060 Fly Mold
+2046440070 Black Pyrefly
+2046440700 Revered Spirit Ash
+2046440710 Mushroom-Seller's Bell Bearing [1]
+2046440900 Larval Tear
+2046450000 Two-Headed Turtle Talisman
+2046450020 Arrow
+2046450030 Beast Blood
+2046450040 Scadutree Fragment
+2046450050 Spiritgrave Stone
+2046450060 Somber Smithing Stone [3]
+2046450070 Smithing Stone [3]
+2046450710 Map: Rauh Ruins
+2046450720 Revered Spirit Ash
+2046450910 Two-Handed Sword Talisman
+2046450920 Divine Bird Warrior Ornis
+2046460000 Scadutree Fragment
+2046460010 Redflesh Mushroom
+2046460020 Smithing Stone [8]
+2046460800 Larval Tear
+2046470000 Throwing Dagger
+2046470010 Shadow Realm Rune [6]
+2046470020 Spider Scorpion Ashes
+2046470030 Somber Smithing Stone [9]
+2046470060 Fire Spritestone
+2046470070 Somber Smithing Stone [6]
+2046470090 Dewgem
+2046470100 Thin Beast Bones
+2046470120 Sliver of Meat
+2046470130 Scorpion Liver
+2046470140 Glass Shard
+2046470150 Ash of War: Dryleaf Whirlwind
+2046470160 Beast Horn
+2046470700 Ancient Ruins Cross Message
+2046470720 Verdigris Discus
+2046470750 Scadutree Fragment
+2046480000 Shadow Realm Rune [5]
+2046480010 Bondstone
+2046480011 Antiquity Scholar's Cookbook [2]
+2047350000 Shadow Realm Rune [1]
+2047350010 St. Trina Disciple's Cookbook [2]
+2047360000 Grave Glovewort [8]
+2047360010 Deep-Purple Lily
+2047370000 Whiteflesh Mushroom
+2047370010 Hefty Cracked Pot
+2047380000 Grave Glovewort [7]
+2047380010 Grave Glovewort [9]
+2047390000 Spirit Sword
+2047390030 Greater Potentate's Cookbook [14]
+2047390040 Grave Glovewort [9]
+2047390050 Ghostflame Bloom
+2047390070 Scadutree Fragment
+2047390080 Grave Glovewort [9]
+2047390090 Smithing Stone [6]
+2047400000 Glass Shard
+2047400010 Black Pyrefly
+2047400020 Arrow
+2047400030 Lump of Flesh
+2047400100 Scadutree Fragment
+2047400900 Larval Tear
+2047400980 Beast Claw - Savage Claws
+2047410000 Black Pyrefly
+2047410010 Shadow Realm Rune [2]
+2047410020 Furlcalling Finger Remedy
+2047410030 Hefty Cracked Pot
+2047410040 Redflesh Mushroom
+2047410050 Greater Potentate's Cookbook [1]
+2047410060 Black Pyrefly
+2047410100 Thin Beast Bones
+2047410110 Mushroom-Seller's Bell Bearing [2]
+2047410700 Revered Spirit Ash
+2047410710 Herbalist's Bell Bearing
+2047410800 Blade of Mercy
+2047410900 Map: Gravesite Plain
+2047420000 Grave Glovewort [3]
+2047420020 Greater Potentate's Cookbook [12]
+2047420030 Somber Smithing Stone [4]
+2047420040 Somber Smithing Stone [6]
+2047420700 Backhand Blade - Blind Spot
+2047430000 Grave Glovewort [5]
+2047430010 Spread Crossbow
+2047430020 Smithing Stone [5]
+2047430030 Swift Spear
+2047430040 Shadow Realm Rune [2]
+2047430050 Somber Smithing Stone [4]
+2047430700 Revered Spirit Ash
+2047430980 Horned Bairn
+2047440000 Fire Knight's Cookbook [2]
+2047440010 Black Pyrefly
+2047440020 Somber Smithing Stone [1]
+2047440030 Broken Rune
+2047440040 Glintslab Firefly
+2047440050 Flight Pinion
+2047440060 Silver-Pickled Fowl Foot
+2047440070 Somber Smithing Stone [3]
+2047440080 Somber Smithing Stone [6]
+2047440090 [Sorcery] Glintblade Trio
+2047440100 Somber Smithing Stone [2]
+2047440110 Glintslab Firefly
+2047440120 Dewgem
+2047440130 Somber Smithing Stone [1]
+2047440140 Arrow
+2047440150 Bolt
+2047440160 Shadow Realm Rune [2]
+2047440170 Glintslab Firefly
+2047440180 Grave Glovewort [4]
+2047440190 Spelldrake Talisman +3
+2047440200 Drawstring Royal Magic Grease
+2047440210 Knot Resin
+2047440600 Shadow Realm Rune [4]
+2047440610 Starlight Shards
+2047440620 Shadow Realm Rune [2]
+2047440700 Rellana's Cameo
+2047440710 Castle Cross Message
+2047440720 Scadutree Fragment
+2047440730 Starlight Shards
+2047440750 Scadutree Fragment
+2047440800 Milady
+2047440810 Loyal Knight's Cookbook
+2047440820 Carian Sorcery Sword
+2047440830 Wolf Crest Shield
+2047440840 Firespark Perfume Bottle
+2047440900 Somber Smithing Stone [9]
+2047440901 Royal Magic Grease
+2047450000 Black Pyrefly
+2047450010 Smithing Stone [3]
+2047450020 Somber Smithing Stone [2]
+2047450030 Greater Potentate's Cookbook [3]
+2047450040 Messmerfire Grease
+2047450070 Redflesh Mushroom
+2047450080 Fire Arrow
+2047450700 Smithing Stone [8]
+2047450800 Larval Tear
+2047450900 Serpent Flail
+2047450910 Arrow's Soaring Sting Talisman
+2047450920 Smithing Stone [7]
+2047460000 Rune Arc
+2047460010 Rauh Burrow
+2047460030 Rauh Burrow
+2047460500 Scadutree Fragment
+2047470000 Somber Smithing Stone [8]
+2047470010 Golden Horn Tender
+2047470020 Spirit Calculus
+2047470030 Sacred Bloody Flesh
+2047470040 Sanguine Amaryllis
+2047470050 Smithing Stone [7]
+2047470070 Shadow Realm Rune [3]
+2047470900 Pearl Shield Talisman
+2048370010 Grave Glovewort [9]
+2048370020 Great Grave Glovewort
+2048370030 Grave Glovewort [9]
+2048370040 Map: Southern Shore
+2048370050 Scadutree Fragment
+2048370060 St. Trina Disciple's Cookbook [1]
+2048380000 Grave Cricket
+2048380010 Great Grave Glovewort
+2048380020 Tibia's Cookbook
+2048380030 Great Grave Glovewort
+2048390000 Smithing Stone [7]
+2048390010 Grave Cricket
+2048390020 Human Bone Shard
+2048390030 Call of Tibia
+2048390040 Grave Glovewort [7]
+2048390050 [Sorcery] Rings of Spectral Light
+2048400000 Lightning Perfume Bottle
+2048400010 Spirit Glaive
+2048400020 Furnace Visage
+2048400021 Viridian Hidden Tear
+2048410000 Fire Coil
+2048410010 Blessing of Marika
+2048410030 Smithing Stone [2]
+2048410700 Scadutree Fragment
+2048410800 Ancient Dragon Smithing Stone
+2048410980 Black Steel Greathammer
+2048420000 Festive Grease
+2048420010 Mad Craftsman's Cookbook [1]
+2048420020 Gravebird Bracelets
+2048420900 Larval Tear
+2048430000 Deep-Purple Lily
+2048430010 Toxic Mossling
+2048430020 Shadow Realm Rune [1]
+2048430030 Grave Glovewort [6]
+2048430700 Scadutree Fragment
+2048440000 Knot Resin
+2048440010 Shadow Realm Rune [2]
+2048440020 Hefty Beast Bone
+2048440030 String
+2048440040 Lump of Flesh
+2048440050 Somber Smithing Stone [5]
+2048440060 Somber Smithing Stone [6]
+2048440070 Somber Smithing Stone [4]
+2048440080 Ghost Glovewort [7]
+2048440500 Scadutree Fragment
+2048440800 Imbued Sword Key
+2048440810 Ash of War: Wing Stance
+2048450000 Black Pyrefly
+2048450500 Map: Scadu Altus
+2048450510 Monk's Missive
+2048450520 Scadutree Fragment
+2048460010 Golden Vow
+2048460020 Battlefield Priest's Cookbook [3]
+2048460030 Somber Smithing Stone [6]
+2048460040 Ember of Messmer
+2048460050 Drawstring Messmerfire Grease
+2048460060 Smithing Stone [3]
+2048460090 Shadow Sunflower
+2048460500 Shadow Realm Rune [4]
+2048460510 Scadutree Fragment
+2048460700 Crimsonburst Dried Tear
+2048460701 Furnace Visage
+2048460710 Black Steel Twinblade
+2049370000 Arrow
+2049380000 Dragon Communion Harpoon
+2049380010 Dragon Communion Harpoon
+2049380020 Dragon Communion Grease
+2049380030 Dragon Communion Harpoon
+2049380040 Grave Keeper's Cookbook [2]
+2049380050 Finger-Weaver's Cookbook [1]
+2049380060 Smithing Stone [2]
+2049390000 Red Fulgurbloom
+2049390010 Igon's Cookbook [1]
+2049420000 Talisman of the Dread
+2049420010 Somber Smithing Stone [7]
+2049420700 Swollen Grape
+2049420720 Swollen Grape
+2049430000 Repeating Crossbow
+2049430200 Rune Arc
+2049430210 Blessed Bone Shard
+2049430220 Broken Rune
+2049430230 Messmer Soldier Ashes
+2049430240 Knot Resin
+2049430250 Marika's Rune
+2049430260 Broken Rune
+2049430270 Flamedrake Talisman +3
+2049430280 Spiritgrave Stone
+2049430290 Dewgem
+2049430300 Fireproof Pickled Liver
+2049430310 Blessed Bone Shard
+2049430320 Broken Rune
+2049430330 Ghost Glovewort [1]
+2049430340 Broken Rune
+2049430350 Redflesh Mushroom
+2049430360 Throwing Dagger
+2049430370 Shadow Realm Rune [4]
+2049430380 Festive Grease
+2049430400 Greater Potentate's Cookbook [7]
+2049430500 Smithing Stone [6]
+2049430510 Battlefield Priest's Cookbook [2]
+2049430520 Smithing Stone [8]
+2049430600 Smithing Stone [5]
+2049430610 Fireproof Pickled Liver
+2049430620 Blessing of Marika
+2049430900 Broken Rune
+2049430901 Shadow Realm Rune [2]
+2049430902 Shadow Realm Rune [3]
+2049430910 Broken Rune
+2049430911 Shadow Realm Rune [2]
+2049430912 Shadow Realm Rune [3]
+2049430920 Blessed Bone Shard
+2049430930 Blessed Bone Shard
+2049430940 Iris of Occultation
+2049440000 Fire Knight's Cookbook [1]
+2049440020 Shadow Sunflower
+2049440030 String
+2049440040 Shadow Realm Rune [3]
+2049440050 Golden Horn Tender
+2049440060 Whiteflesh Mushroom
+2049440070 Smithing Stone [1]
+2049440090 Shattered Stone Talisman
+2049440500 Revered Spirit Ash
+2049440530 Scadutree Fragment
+2049440900 [Sorcery] Golden Arcs
+2049450000 Shadow Sunflower
+2049450010 Shadow Realm Rune [3]
+2049450050 Four-Toed Fowl Foot
+2049450200 Leather Crown
+2049450201 Highland Attire
+2049450202 Leather Arm Wraps
+2049450203 Leather Leg Wraps
+2049450500 [Incantation] Heal from Afar
+2049450510 Scadutree Fragment
+2049460010 Gravebird Anklets
+2049460510 Furnace Visage
+2049460520 Furnace Visage
+2049460530 Furnace Visage
+2049460540 Furnace Visage
+2049460550 Furnace Visage
+2049460560 Furnace Visage
+2049460570 Furnace Visage
+2049460580 Furnace Visage
+2049460590 Furnace Visage
+2049460600 Furnace Visage
+2049460900 Larval Tear
+2049470000 Furnace Keeper's Note
+2049470500 Furnace Visage
+2049470510 Furnace Visage
+2049480000 Scadutree Fragment
+2049490500 Scadutree Fragment
+2049490510 Sharpshot Talisman
+2049490520 Scadutree Fragment
+2049490530 Scadutree Fragment
+2049490540 Scadutree Fragment
+2049490550 Scadutree Fragment
+2050380000 Shadow Realm Rune [2]
+2050380010 Grave Glovewort [9]
+2050400000 Crimson Seed Talisman +1
+2050410000 Mad Craftsman's Cookbook [2]
+2050410010 Clarifying Boluses
+2050410700 Swollen Grape
+2050420700 Swollen Grape
+2050430000 Silver Horn Tender
+2050430010 Scadutree Fragment
+2050430040 Smithing Stone [7]
+2050430220 Smithing Stone [6]
+2050430500 Scadutree Fragment
+2050430720 Revered Spirit Ash
+2050440000 Smithing Stone [3]
+2050440010 Shadow Realm Rune [4]
+2050440020 Living Jar Shard
+2050440030 Living Jar Shard
+2050440040 Raw Meat Dumpling
+2050440050 Bonny Butchering Knife
+2050440060 Human Bone Shard
+2050440070 Glass Shard
+2050440090 Broken Rune
+2050440100 Kukri
+2050440110 Hefty Cracked Pot
+2050440120 Human Bone Shard
+2050440130 Hefty Cracked Pot
+2050440140 Golden Horn Tender
+2050440500 Revered Spirit Ash
+2050440710 Man-Fly Ashes
+2050440720 Dryleaf Robe
+2050440721 Dryleaf Arm Wraps
+2050440722 Dryleaf Cuissardes
+2050440730 Moldmonger's Bell Bearing
+2050440740 Somber Smithing Stone [8]
+2050450000 Thin Beast Bones
+2050450060 Fly Mold
+2050450080 Somber Smithing Stone [7]
+2050450510 O Mother
+2050450720 Dryleaf Seal
+2050450730 Scadutree Fragment
+2050460000 Smithing Stone [8]
+2050460020 Lost Ashes of War
+2050460030 Ember of Messmer
+2050460040 Whiteflesh Mushroom
+2050460500 Furnace Visage
+2050460501 Bloodsucking Cracked Tear
+2050460510 Furnace Visage
+2050460511 Oil-Soaked Tear
+2050460700 Revered Spirit Ash
+2050460710 Furnace Visage
+2050460720 Furnace Visage
+2050460730 Furnace Visage
+2050460800 Larval Tear
+2050460900 Stone-Sheathed Sword
+2050460910 [Sorcery] Giant Golden Arc
+2050470010 Grave Glovewort [6]
+2050470020 Blessed Bone Shard
+2051410000 Ghost Glovewort [7]
+2051410010 Greater Potentate's Cookbook [6]
+2051410700 Aged One's Exultation
+2051410710 Swollen Grape
+2051420000 Shadow Realm Rune [7]
+2051440000 Tooth Whip
+2051440010 Nascent Butterfly
+2051440020 Smithing Stone [1]
+2051440030 Fly Mold
+2051440040 Scorpion Liver
+2051440500 Scadutree Fragment
+2051440510 Scadutree Fragment
+2051450000 Glinting Nail
+2051450010 Greater Potentate's Cookbook [4]
+2051450530 Starlight Shards
+2051450700 Furnace Visage
+2051450701 Cerulean-Sapping Cracked Tear
+2051460010 Finger-Weaver's Cookbook [2]
+2051460020 Spellmachinist's Bell Bearing
+2051460500 Greasemonger's Bell Bearing
+2051460900 Rabbath's Cannon
+2051470010 Shadow Sunflower
+2051470020 Pearlescent Scale
+2051470030 Fingerprint Nostrum
+2051470500 [Incantation] Minor Erdtree
+2051470510 Golden Braid
+2052400010 Somber Smithing Stone [6]
+2052410000 Shadow Realm Rune [7]
+2052410010 Clarifying Boluses
+2052410600 Map: Abyss
+2052420500 Madding Hand
+2053390010 Somber Ancient Dragon Smithing Stone
+2053390020 Scadutree Fragment
+2053400000 Red Fulgurbloom
+2053410000 Frenzyflame Perfume Bottle
+2053410020 Clarifying Boluses
+2053410500 Scadutree Fragment
+2053460600 Cerulean Seed Talisman +1
+2053480000 Fingercreeper Ashes
+2053480010 Shadow Realm Rune [6]
+2054390000 Ancient Dragon Smithing Stone
+2054400000 Igon's Cookbook [2]

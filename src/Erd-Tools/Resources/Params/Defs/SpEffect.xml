@@ -2516,12 +2516,70 @@
       <Maximum>1</Maximum>
       <SortID>78100</SortID>
     </Field>
-    <Field Def="u8 unk353_4:1">
-      <DisplayName>unk353_4 - unk353_4</DisplayName>
+    <Field Def="u8 isMaxHpExpression:1">
+      <DisplayName>isMaxHpExpression - 最大HP減少表現をする</DisplayName>
       <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>最大HP減少表現をする</Description>
       <Maximum>1</Maximum>
+      <SortID>21500</SortID>
     </Field>
-    <Field Def="dummy8 pad2[1]">
+    <Field Def="u8 isUseNpcParamDamageCorrect:1">
+      <DisplayName>isUseNpcParamDamageCorrect - NPCパラメータのダメージ倍率補正を適応するか</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>NPCパラメータのダメージ倍率補正を適応するか</Description>
+      <Maximum>1</Maximum>
+      <SortID>17600</SortID>
+    </Field>
+    <Field Def="u8 excludeSpecifiedNpcOnAttackApply:1">
+      <DisplayName>excludeSpecifiedNpcOnAttackApply - 特殊効果_指定エネミー除外</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特殊効果_指定エネミー除外</Description>
+      <Maximum>1</Maximum>
+      <SortID>480000</SortID>
+    </Field>
+    <Field Def="u8 isWeakA:1">
+      <DisplayName>isWeakA - 特攻Aか？</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特攻ダメージAが効くようになる。防御側のキャラに掛ける</Description>
+      <Maximum>1</Maximum>
+      <SortID>46560</SortID>
+    </Field>
+    <Field Def="u8 isWeakB:1">
+      <DisplayName>isWeakB - 特攻Bか？</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特攻ダメージBが効くようになる。防御側のキャラに掛ける</Description>
+      <Maximum>1</Maximum>
+      <SortID>46561</SortID>
+    </Field>
+    <Field Def="u8 isWeakC:1">
+      <DisplayName>isWeakC - 特攻Cか？</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特攻ダメージCが効くようになる。防御側のキャラに掛ける</Description>
+      <Maximum>1</Maximum>
+      <SortID>46562</SortID>
+    </Field>
+    <Field Def="u8 isWeakD:1">
+      <DisplayName>isWeakD - 特攻Dか？</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特攻ダメージDが効くようになる。防御側のキャラに掛ける</Description>
+      <Maximum>1</Maximum>
+      <SortID>46563</SortID>
+    </Field>
+    <Field Def="u8 isWeakE:1">
+      <DisplayName>isWeakE - 特攻Eか？</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特攻ダメージEが効くようになる。防御側のキャラに掛ける</Description>
+      <Maximum>1</Maximum>
+      <SortID>46564</SortID>
+    </Field>
+    <Field Def="u8 isWeakF:1">
+      <DisplayName>isWeakF - 特攻Fか？</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>特攻ダメージFが効くようになる。防御側のキャラに掛ける</Description>
+      <Maximum>1</Maximum>
+      <SortID>46565</SortID>
+    </Field>
+    <Field Def="dummy8 pad2:3">
       <DisplayName>pad - pad</DisplayName>
       <SortID>470001</SortID>
     </Field>
@@ -2633,17 +2691,14 @@
       <Increment>0.001</Increment>
       <SortID>300040</SortID>
     </Field>
-    <Field Def="f32 unk2">
-      <DisplayName>pad</DisplayName>
+    <Field Def="f32 guardStaminaMult = 1">
+      <DisplayName>guardStaminaMult - pad</DisplayName>
       <DisplayFormat>%f</DisplayFormat>
       <EditFlags>Wrap</EditFlags>
       <SortID>470002</SortID>
     </Field>
-    <Field Def="dummy8 unk3[4]">
-      <DisplayName>pad</DisplayName>
-      <DisplayFormat>%f</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>470002</SortID>
+    <Field Def="s32 spiritDeathSpEffectId">
+      <DisplayName>spiritDeathSpEffectId</DisplayName>
     </Field>
   </Fields>
 </PARAMDEF>

@@ -499,7 +499,25 @@
       <Maximum>999999999</Maximum>
       <SortID>7400</SortID>
     </Field>
-    <Field Def="dummy8 reserved41[52]">
+    <Field Def="f32 duelExtraFlaskRate">
+      <DisplayName>duelExtraFlaskRate</DisplayName>
+    </Field>
+    <Field Def="s32 duelExtraFlaskCount">
+      <DisplayName>duelExtraFlaskCount</DisplayName>
+    </Field>
+    <Field Def="f32 brawlExtraFlaskRate">
+      <DisplayName>brawlExtraFlaskRate</DisplayName>
+    </Field>
+    <Field Def="s32 brawlExtraFlaskCount">
+      <DisplayName>brawlExtraFlaskCount</DisplayName>
+    </Field>
+    <Field Def="f32 teamMatchExtraFlaskRate">
+      <DisplayName>teamMatchExtraFlaskRate</DisplayName>
+    </Field>
+    <Field Def="s32 teamMatchExtraFlaskCount">
+      <DisplayName>teamMatchExtraFlaskCount</DisplayName>
+    </Field>
+    <Field Def="dummy8 reserved41[28]">
       <DisplayName>reserve - 予約</DisplayName>
       <Description>(dummy8) - (dummy8)</Description>
       <SortID>8037</SortID>

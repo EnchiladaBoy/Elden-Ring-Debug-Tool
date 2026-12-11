@@ -222,22 +222,53 @@
       <Maximum>999999</Maximum>
       <SortID>750</SortID>
     </Field>
-    <Field Def="u32 Unk1" />
-    <Field Def="u32 Unk2" />
-    <Field Def="s32 Unk3" />
-    <Field Def="s32 Unk4" />
-    <Field Def="s32 Unk5" />
-    <Field Def="s32 Unk6" />
-    <Field Def="s32 Unk7" />
-    <Field Def="s32 Unk8" />
-    <Field Def="s32 Unk9" />
-    <Field Def="s32 Unk10" />
-    <Field Def="u32 Unk11" />
-    <Field Def="s32 Unk12" />
-    <Field Def="s32 Unk13" />
-    <Field Def="s32 Unk14" />
-    <Field Def="s32 Unk15" />
-    <Field Def="s32 Unk16" />
-    <Field Def="u32 Unk17" />
+    <Field Def="s32 arenaDopingSpEffect_1">
+      <DisplayName>arenaDopingSpEffect_1</DisplayName>
+    </Field>
+    <Field Def="s32 arenaDopingSpEffect_2">
+      <DisplayName>arenaDopingSpEffect_2</DisplayName>
+    </Field>
+    <Field Def="s32 arenaDopingSpEffect_3">
+      <DisplayName>arenaDopingSpEffect_3</DisplayName>
+    </Field>
+    <Field Def="s32 arenaDopingSpEffect_4">
+      <DisplayName>arenaDopingSpEffect_4</DisplayName>
+    </Field>
+    <Field Def="s32 arenaDopingSpEffect_5">
+      <DisplayName>arenaDopingSpEffect_5</DisplayName>
+    </Field>
+    <Field Def="s32 arenaFriendlySpEffect_1">
+      <DisplayName>arenaFriendlySpEffect_1</DisplayName>
+    </Field>
+    <Field Def="s32 arenaFriendlySpEffect_2">
+      <DisplayName>arenaFriendlySpEffect_2</DisplayName>
+    </Field>
+    <Field Def="s32 arenaFriendlySpEffect_3">
+      <DisplayName>arenaFriendlySpEffect_3</DisplayName>
+    </Field>
+    <Field Def="s32 arenaFriendlySpEffect_4">
+      <DisplayName>arenaFriendlySpEffect_4</DisplayName>
+    </Field>
+    <Field Def="s32 arenaFriendlySpEffect_5">
+      <DisplayName>arenaFriendlySpEffect_5</DisplayName>
+    </Field>
+    <Field Def="u32 arenaHostileSpEffect_1">
+      <DisplayName>arenaHostileSpEffect_1</DisplayName>
+    </Field>
+    <Field Def="s32 arenaHostileSpEffect_2">
+      <DisplayName>arenaHostileSpEffect_2</DisplayName>
+    </Field>
+    <Field Def="s32 arenaHostileSpEffect_3">
+      <DisplayName>arenaHostileSpEffect_3</DisplayName>
+    </Field>
+    <Field Def="s32 arenaHostileSpEffect_4">
+      <DisplayName>arenaHostileSpEffect_4</DisplayName>
+    </Field>
+    <Field Def="s32 arenaHostileSpEffect_5">
+      <DisplayName>arenaHostileSpEffect_5</DisplayName>
+    </Field>
+    <Field Def="dummy8 Reserve4[8]">
+      <DisplayName>Reserve4</DisplayName>
+    </Field>
   </Fields>
 </PARAMDEF>

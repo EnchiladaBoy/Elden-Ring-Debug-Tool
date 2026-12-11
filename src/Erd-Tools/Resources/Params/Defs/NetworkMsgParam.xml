@@ -305,7 +305,22 @@
       <Maximum>999999999</Maximum>
       <SortID>1030</SortID>
     </Field>
-    <Field Def="dummy8 pad2[28]">
+    <Field Def="s32 npc17">
+      <DisplayName>npc17</DisplayName>
+    </Field>
+    <Field Def="s32 npc18">
+      <DisplayName>npc18</DisplayName>
+    </Field>
+    <Field Def="s32 npc19">
+      <DisplayName>npc19</DisplayName>
+    </Field>
+    <Field Def="s32 npc20">
+      <DisplayName>npc20</DisplayName>
+    </Field>
+    <Field Def="s32 npc21">
+      <DisplayName>npc21</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad2_new[8]">
       <DisplayName>reserve - 予約</DisplayName>
       <Description>reserve - 予約</Description>
       <SortID>2002</SortID>

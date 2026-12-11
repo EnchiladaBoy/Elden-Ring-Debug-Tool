@@ -45,13 +45,13 @@
       <Maximum>60000</Maximum>
       <SortID>3000</SortID>
     </Field>
-    <Field Def="u16 spQualifiedId">
+    <Field Def="u16 spQualifiedId_old">
       <DisplayName>Special condition ID - 特殊条件のID</DisplayName>
       <Description>Special condition ID - 特殊条件のID</Description>
       <Maximum>9999</Maximum>
       <SortID>8000</SortID>
     </Field>
-    <Field Def="u16 spQualifiedId2">
+    <Field Def="u16 spQualifiedId2_old">
       <DisplayName>Special condition ID 2 - 特殊条件のID 2</DisplayName>
       <Description>Special condition ID part 2 - 特殊条件のIDその2</Description>
       <Maximum>9999</Maximum>
@@ -143,7 +143,13 @@
       <Maximum>999999999</Maximum>
       <SortID>13000</SortID>
     </Field>
-    <Field Def="dummy8 pad2[40]">
+    <Field Def="s32 spQualifiedId_new">
+      <DisplayName>spQualifiedId_new</DisplayName>
+    </Field>
+    <Field Def="s32 spQualifiedId2_new">
+      <DisplayName>spQualifiedId2_new</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad2[32]">
       <DisplayName>pad2 - pad2</DisplayName>
       <SortID>13002</SortID>
     </Field>

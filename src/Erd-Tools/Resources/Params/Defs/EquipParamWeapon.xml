@@ -1229,11 +1229,14 @@
       <Maximum>1</Maximum>
       <SortID>2530</SortID>
     </Field>
-    <Field Def="dummy8 pad2:3">
-      <DisplayName>pad - pad</DisplayName>
-      <DisplayFormat>%d</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>30103</SortID>
+    <Field Def="u8 isDisableGet:1">
+      <DisplayName>isDisableGet</DisplayName>
+    </Field>
+    <Field Def="u8 quickMatchReplenish:1">
+      <DisplayName>quickMatchReplenish</DisplayName>
+    </Field>
+    <Field Def="u8 isWeaponCatalyst:1">
+      <DisplayName>isWeaponCatalyst</DisplayName>
     </Field>
     <Field Def="u8 correctType_Magic">
       <DisplayName>Correction type (magic attack power) - 補正タイプ（魔法攻撃力）</DisplayName>
@@ -1937,7 +1940,20 @@
       <Increment>0.001</Increment>
       <SortID>7830</SortID>
     </Field>
-    <Field Def="dummy8 pad[8]">
+    <Field Def="u8 isThrowingWep:1">
+      <DisplayName>isThrowingWep - 投擲武器か？</DisplayName>
+      <Enum>EQUIP_BOOL</Enum>
+      <Description>投擲武器か？</Description>
+      <Maximum>1</Maximum>
+      <SortID>1951</SortID>
+    </Field>
+    <Field Def="dummy8 pad2:7">
+      <DisplayName>pad - pad</DisplayName>
+      <DisplayFormat>%d</DisplayFormat>
+      <EditFlags>Wrap</EditFlags>
+      <SortID>30103</SortID>
+    </Field>
+    <Field Def="dummy8 pad[7]">
       <DisplayName>pad - pad</DisplayName>
       <Description>pad - pad</Description>
       <SortID>30104</SortID>

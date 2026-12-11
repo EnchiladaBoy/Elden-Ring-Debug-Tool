@@ -99,9 +99,9 @@ A18:KnockBackParam
 2560:MapGridCreateHeightLimitInfoParam:MapGridCreateHeightLimitInfo
 1708:MapMimicryEstablishmentParam
 2E18:MapNameTexParam
-35B0:MapNameTexParam_m61:MapNameTexParam
+35B0:MapNameTexParam_m61
 2DD0:MapPieceTexParam
-3568:MapPieceTexParam_m61:MapPieceTexParam
+3568:MapPieceTexParam_m61
 1558:MaterialExParam:MaterialEx
 5E0:MenuColorTableParam:MenuParamColorTable
 28C0:MenuCommonParam
@@ -110,7 +110,7 @@ DC0:MenuPropertyLayoutParam
 D78:MenuPropertySpecParam
 E08:MenuValueTableParam:MenuValueTableSpecParam
 33B8:MimicryEstablishmentTexParam
-3640:MimicryEstablishmentTexParam_m61:MimicryEstablishmentTexParam
+3640:MimicryEstablishmentTexParam_m61
 6B8:MoveParam
 15E8:MPEstusFlaskRecoveryParam:EstusFlaskRecoveryParam
 1828:MultiHPEstusFlaskBonusParam:MultiEstusFlaskBonusParam
@@ -171,7 +171,7 @@ B38:PlayRegionParam
 22D8:WeatherAssetReplaceParam
 2248:WeatherLotParam
 2E60:WeatherLotTexParam
-35F8:WeatherLotTexParam_m61:WeatherLotTexParam
+35F8:WeatherLotTexParam_m61
 2200:WeatherParam
 1000:WepAbsorpPosParam
 1750:WetAspectParam

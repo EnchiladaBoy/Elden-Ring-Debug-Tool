@@ -381,7 +381,10 @@
       <Maximum>1</Maximum>
       <SortID>19100</SortID>
     </Field>
-    <Field Def="dummy8 pad:6">
+    <Field Def="u8 mayRemoteDetonate:1">
+      <DisplayName>mayRemoteDetonate</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad:5">
       <DisplayName>pad - pad</DisplayName>
       <DisplayFormat>%d</DisplayFormat>
       <EditFlags>Wrap</EditFlags>
@@ -651,8 +654,8 @@
       <Maximum>1</Maximum>
       <SortID>20100</SortID>
     </Field>
-    <Field Def="dummy8 pad1:1">
-      <DisplayName>pad - pad</DisplayName>
+    <Field Def="u8 isDisableAiProjectileDodge:1">
+      <DisplayName>isDisableAiProjectileDodge - pad</DisplayName>
       <DisplayFormat>%d</DisplayFormat>
       <EditFlags>Wrap</EditFlags>
       <SortID>99204</SortID>

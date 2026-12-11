@@ -33,12 +33,9 @@
       <UnkC0>NET_COMMON_PARAM</UnkC0>
       <UnkC8>共通</UnkC8>
     </Field>
-    <Field Def="dummy8 pad[4]">
+    <Field Def="dummy8 pad_0[4]">
       <DisplayName>reserve - 予約</DisplayName>
       <SortID>3</SortID>
-      <UnkB8>common</UnkB8>
-      <UnkC0>NET_COMMON_PARAM</UnkC0>
-      <UnkC8>共通</UnkC8>
     </Field>
     <Field Def="f32 signPuddleActiveMessageIntervalSec = 1">
       <DisplayName>Message display interval [seconds] during registration of signature accumulation - サイン溜まり登録中メッセージ表示間隔[秒]</DisplayName>
@@ -50,57 +47,30 @@
       <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
       <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="f32 keyGuideHeight = 1">
-      <DisplayName>Key guide vertical range [m] - キーガイド垂直範囲[m]</DisplayName>
-      <Minimum>1</Minimum>
-      <Maximum>1000</Maximum>
-      <Increment>1</Increment>
-      <SortID>101</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
+    <Field Def="f32 signPuddleSendInterval = 1">
+      <DisplayName>signPuddleSendInterval</DisplayName>
     </Field>
-    <Field Def="f32 reloadSignIntervalTime1 = 1">
-      <DisplayName>Waiting time for reacquisition of summoning sign (during depopulation) [seconds] - 召喚サイン再取得待機時間(過疎時)[秒]</DisplayName>
-      <Minimum>1</Minimum>
-      <Maximum>1000</Maximum>
-      <Increment>1</Increment>
-      <SortID>102</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
+    <Field Def="s32 signPuddleMatchAreasNum = 1">
+      <DisplayName>signPuddleMatchAreasNum</DisplayName>
     </Field>
-    <Field Def="f32 reloadSignIntervalTime2 = 1">
-      <DisplayName>Summon sign reacquisition waiting time [seconds] - 召喚サイン再取得待機時間[秒]</DisplayName>
-      <Minimum>1</Minimum>
-      <Maximum>1000</Maximum>
-      <Increment>1</Increment>
-      <SortID>103</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
+    <Field Def="f32 signPuddleUpdateSignInterval = 1">
+      <DisplayName>signPuddleUpdateSignInterval</DisplayName>
     </Field>
-    <Field Def="u32 reloadSignTotalCount = 1">
+    <Field Def="u32 reloadSignTotalCount_0 = 1">
       <DisplayName>Maximum number of summon signs you can have (overall) - 召喚サイン所持可能数上限(全体)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>20</Maximum>
       <SortID>105</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="u32 reloadSignCellCount = 1">
+    <Field Def="u32 reloadSignCellCount_0 = 1">
       <DisplayName>Maximum number of summon signs you can have (cell) - 召喚サイン所持可能数上限(セル)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>99</Maximum>
       <SortID>106</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
     <Field Def="f32 updateSignIntervalTime = 1">
       <DisplayName>Summon sign update waiting time [seconds] - 召喚サイン更新待機時間[秒]</DisplayName>
@@ -112,25 +82,19 @@
       <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
       <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="f32 basicExclusiveRange = 1">
+    <Field Def="f32 basicExclusiveRange_0 = 1">
       <DisplayName>Exclusive horizontal range for drawing between summon signs [m] - 召喚サイン間描画排他水平範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>108</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="f32 basicExclusiveHeight = 1">
+    <Field Def="f32 basicExclusiveHeight_0 = 1">
       <DisplayName>Exclusive vertical range for drawing between summon signs [m] - 召喚サイン間描画排他垂直範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>109</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
     <Field Def="f32 previewChrWaitingTime = 1">
       <DisplayName>Summon sign character model drawing waiting time [seconds] - 召喚サインキャラモデル描画待機時間[秒]</DisplayName>
@@ -142,45 +106,33 @@
       <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
       <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="f32 signVisibleRange = 1">
+    <Field Def="f32 signVisibleRange_0 = 1">
       <DisplayName>Summon sign PC drawing distance [m] - 召喚サインPC間描画距離[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>112</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupHorizontalRange = 1">
+    <Field Def="u32 cellGroupHorizontalRange_0 = 1">
       <DisplayName>Summon sign acquisition cell range (horizontal) - 召喚サイン取得セル範囲(水平)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>113</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupTopRange = 1">
+    <Field Def="u32 cellGroupTopRange_0 = 1">
       <DisplayName>Summon sign acquisition cell range (upward) - 召喚サイン取得セル範囲(上方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>114</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupBottomRange = 1">
+    <Field Def="u32 cellGroupBottomRange_0 = 1">
       <DisplayName>Summon sign acquisition cell range (downward) - 召喚サイン取得セル範囲(下方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>115</SortID>
-      <UnkB8>summonSign</UnkB8>
-      <UnkC0>NET_SUMMON_SIGN_PARAM</UnkC0>
-      <UnkC8>召喚サイン</UnkC8>
     </Field>
     <Field Def="f32 minWhitePhantomLimitTimeScale = 1">
       <DisplayName>White spirit sign display time limit lower limit magnification - 白霊サイン表示制限時間下限倍率</DisplayName>
@@ -309,14 +261,11 @@
       <UnkC0>NET_BREAKIN_PARAM</UnkC0>
       <UnkC8>乱入</UnkC8>
     </Field>
-    <Field Def="dummy8 pad[4]">
-      <DisplayName>reserve - 予約</DisplayName>
-      <DisplayFormat>%f</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>203</SortID>
-      <UnkB8>breakIn</UnkB8>
-      <UnkC0>NET_BREAKIN_PARAM</UnkC0>
-      <UnkC8>乱入</UnkC8>
+    <Field Def="u8 breakInRequestAreaCount">
+      <DisplayName>breakInRequestAreaCount</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad_1[3]">
+      <DisplayName>pad_1</DisplayName>
     </Field>
     <Field Def="f32 keyGuideRange = 1">
       <DisplayName>Key guide horizontal range [m] - キーガイド水平範囲[m]</DisplayName>
@@ -328,26 +277,20 @@
       <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
       <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="f32 keyGuideHeight = 1">
+    <Field Def="f32 keyGuideHeight_1 = 1">
       <DisplayName>Key guide vertical range [m] - キーガイド垂直範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>301</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="u32 reloadSignTotalCount = 1">
+    <Field Def="u32 reloadSignTotalCount_1 = 1">
       <DisplayName>Number of blood characters acquired (overall) - 血文字取得数(全体)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>99</Maximum>
       <SortID>302</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
     <Field Def="u32 reloadNewSignCellCount = 1">
       <DisplayName>Number of blood characters acquired (cell, new order) - 血文字取得数(セル、新順)</DisplayName>
@@ -371,57 +314,42 @@
       <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
       <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="u32 maxSignTotalCount = 1">
+    <Field Def="u32 maxSignTotalCount_0 = 1">
       <DisplayName>Upper limit of the number of blood characters that can be possessed (overall) - 血文字所持可能数上限(全体)</DisplayName>
       <Description>Actually u16 is enough - 本当はu16くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>999</Maximum>
       <SortID>305</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="u32 maxSignCellCount = 1">
+    <Field Def="u32 maxSignCellCount_0 = 1">
       <DisplayName>Upper limit of the number of blood characters that can be possessed (cell) - 血文字所持可能数上限(セル)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>100</Maximum>
       <SortID>307</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="f32 basicExclusiveRange = 1">
+    <Field Def="f32 basicExclusiveRange_1 = 1">
       <DisplayName>Blood character drawing exclusive horizontal range [m] - 血文字間描画排他水平範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>308</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="f32 basicExclusiveHeight = 1">
+    <Field Def="f32 basicExclusiveHeight_1 = 1">
       <DisplayName>Blood character drawing exclusive vertical range [m] - 血文字間描画排他垂直範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>309</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="f32 signVisibleRange = 1">
+    <Field Def="f32 signVisibleRange_1 = 1">
       <DisplayName>Blood character PC drawing distance [m] - 血文字PC間描画距離[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>310</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
     <Field Def="u32 maxWriteSignCount = 1">
       <DisplayName>Maximum number of written blood characters history - 書いた血文字履歴件数上限</DisplayName>
@@ -443,66 +371,44 @@
       <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
       <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="f32 reloadSignIntervalTime = 1">
-      <DisplayName>Blood character reacquisition waiting time [seconds] - 血文字再取得待機時間[秒]</DisplayName>
-      <Minimum>0</Minimum>
-      <Maximum>1000</Maximum>
-      <Increment>1</Increment>
-      <SortID>313</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
+    <Field Def="f32 bloodMessageDownloadTime = 1">
+      <DisplayName>bloodMessageDownloadTime</DisplayName>
     </Field>
-    <Field Def="u32 cellGroupHorizontalRange = 1">
+    <Field Def="u32 cellGroupHorizontalRange_1 = 1">
       <DisplayName>Blood character acquisition cell range (horizontal) - 血文字取得セル範囲(水平)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>314</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupTopRange = 1">
+    <Field Def="u32 cellGroupTopRange_1 = 1">
       <DisplayName>Blood character acquisition cell range (upward) - 血文字取得セル範囲(上方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>315</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupBottomRange = 1">
+    <Field Def="u32 cellGroupBottomRange_1 = 1">
       <DisplayName>Blood character acquisition cell range (downward) - 血文字取得セル範囲(下方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>316</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="u32 lifeTime = 1">
+    <Field Def="u32 lifeTime_0 = 1">
       <DisplayName>Blood character data retention period upper limit [seconds] - 血文字データ保持期間上限[秒]</DisplayName>
       <Description>Actually u16 is enough - 本当はu16くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>1800</Maximum>
       <SortID>317</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="f32 downloadSpan">
+    <Field Def="f32 downloadSpan_0">
       <DisplayName>Blood character download interval - 血文字ダウンロード間隔</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>10000</Maximum>
       <Increment>0.1</Increment>
       <SortID>318</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
     <Field Def="f32 downloadEvaluationSpan">
       <DisplayName>Blood character evaluation number Download interval - 血文字評価数ダウンロード間隔</DisplayName>
@@ -514,12 +420,9 @@
       <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
       <UnkC8>血文字</UnkC8>
     </Field>
-    <Field Def="dummy8 pad[4]">
+    <Field Def="dummy8 pad_2[4]">
       <DisplayName>reserve - 予約</DisplayName>
       <SortID>319</SortID>
-      <UnkB8>bloodMessage</UnkB8>
-      <UnkC0>NET_BLOOD_MESSAGE_PARAM</UnkC0>
-      <UnkC8>血文字</UnkC8>
     </Field>
     <Field Def="f32 deadingGhostStartPosThreshold = 1">
       <DisplayName>Allowable distance between bloodstain position and illusion start position [m] - 血痕位置と幻影開始位置間の許容距離[m]</DisplayName>
@@ -532,15 +435,12 @@
       <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
       <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="f32 keyGuideHeight = 1">
+    <Field Def="f32 keyGuideHeight_2 = 1">
       <DisplayName>Key guide vertical range [m] - キーガイド垂直範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>402</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
     <Field Def="f32 keyGuideRangePlayer = 1">
       <DisplayName>Player Bloodstain Key Guide Horizontal Range [m] - プレイヤー血痕キーガイド水平範囲[m]</DisplayName>
@@ -562,126 +462,86 @@
       <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
       <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 reloadSignTotalCount = 1">
+    <Field Def="u32 reloadSignTotalCount_2 = 1">
       <DisplayName>Number of blood stains acquired (overall) - 血痕取得数(全体)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>99</Maximum>
       <SortID>405</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 reloadSignCellCount = 1">
+    <Field Def="u32 reloadSignCellCount_1 = 1">
       <DisplayName>Number of blood stains obtained (cell) - 血痕取得数(セル)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>99</Maximum>
       <SortID>406</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 maxSignTotalCount = 1">
+    <Field Def="u32 maxSignTotalCount_1 = 1">
       <DisplayName>Upper limit of the number of blood stains that can be possessed (overall) - 血痕所持可能数上限(全体)</DisplayName>
       <Description>Actually u16 is enough - 本当はu16くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>100</Maximum>
       <SortID>407</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 maxSignCellCount = 1">
+    <Field Def="u32 maxSignCellCount_1 = 1">
       <DisplayName>Maximum number of blood stains (cell) - 血痕所持可能数上限(セル)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>99</Maximum>
       <SortID>408</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="f32 reloadSignIntervalTime = 1">
-      <DisplayName>Waiting time for reacquisition of blood stains [seconds] - 血痕再取得待機時間[秒]</DisplayName>
-      <Minimum>0</Minimum>
-      <Maximum>1000</Maximum>
-      <Increment>1</Increment>
-      <SortID>409</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
+    <Field Def="f32 bloodStainDownloadTime = 1">
+      <DisplayName>bloodStainDownloadTime</DisplayName>
     </Field>
-    <Field Def="f32 signVisibleRange = 1">
+    <Field Def="f32 signVisibleRange_2 = 1">
       <DisplayName>Bloodstain PC drawing distance [m] - 血痕PC間描画距離[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>410</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="f32 basicExclusiveRange = 1">
+    <Field Def="f32 basicExclusiveRange_2 = 1">
       <DisplayName>Exclusive horizontal range for drawing between blood stains [m] - 血痕間描画排他水平範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>411</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="f32 basicExclusiveHeight = 1">
+    <Field Def="f32 basicExclusiveHeight_2 = 1">
       <DisplayName>Exclusive vertical range for drawing between blood stains [m] - 血痕間描画排他垂直範囲[m]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>1000</Maximum>
       <Increment>1</Increment>
       <SortID>412</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupHorizontalRange = 1">
+    <Field Def="u32 cellGroupHorizontalRange_2 = 1">
       <DisplayName>Blood stain acquisition cell range (horizontal) - 血痕取得セル範囲(水平)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>413</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupTopRange = 1">
+    <Field Def="u32 cellGroupTopRange_2 = 1">
       <DisplayName>Blood stain acquisition cell range (upward) - 血痕取得セル範囲(上方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>414</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupBottomRange = 1">
+    <Field Def="u32 cellGroupBottomRange_2 = 1">
       <DisplayName>Blood stain acquisition cell range (downward) - 血痕取得セル範囲(下方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>415</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="u32 lifeTime = 1">
+    <Field Def="u32 lifeTime_1 = 1">
       <DisplayName>Bloodstain data retention period upper limit [seconds] - 血痕データ保持期間上限[秒]</DisplayName>
       <Description>Actually u16 is enough - 本当はu16くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Minimum>1</Minimum>
       <Maximum>1800</Maximum>
       <SortID>416</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
     <Field Def="f32 recordDeadingGhostTotalTime">
       <DisplayName>Death illusion record total time [seconds] - 死亡幻影記録合計時間[秒]</DisplayName>
@@ -704,15 +564,12 @@
       <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
       <UnkC8>血痕</UnkC8>
     </Field>
-    <Field Def="f32 downloadSpan">
+    <Field Def="f32 downloadSpan_1">
       <DisplayName>Bloodstain download interval - 血痕ダウンロード間隔</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>10000</Maximum>
       <Increment>0.1</Increment>
       <SortID>419</SortID>
-      <UnkB8>bloodstain</UnkB8>
-      <UnkC0>NET_BLOODSTAIN_PARAM</UnkC0>
-      <UnkC8>血痕</UnkC8>
     </Field>
     <Field Def="f32 statueCreatableDistance = 80">
       <DisplayName>Petrified blood stain drawing limit distance [m] - 石化血痕描画制限距離[m]</DisplayName>
@@ -908,25 +765,19 @@
       <UnkC0>NET_GHOST_PARAM</UnkC0>
       <UnkC8>幻影</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupHorizontalRange = 1">
+    <Field Def="u32 cellGroupHorizontalRange_3 = 1">
       <DisplayName>Phantom acquisition cell range (horizontal) - 幻影取得セル範囲(水平)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>518</SortID>
-      <UnkB8>ghost</UnkB8>
-      <UnkC0>NET_GHOST_PARAM</UnkC0>
-      <UnkC8>幻影</UnkC8>
     </Field>
-    <Field Def="u32 cellGroupTopRange = 1">
+    <Field Def="u32 cellGroupTopRange_3 = 1">
       <DisplayName>Phantom acquisition cell range (upward) - 幻影取得セル範囲(上方向)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>1</Maximum>
       <SortID>519</SortID>
-      <UnkB8>ghost</UnkB8>
-      <UnkC0>NET_GHOST_PARAM</UnkC0>
-      <UnkC8>幻影</UnkC8>
     </Field>
     <Field Def="s32 replayBonfirePhantomParamIdForCodename">
       <DisplayName>Phantom bonfire mode phantom parameter ID (codename) - 幻影篝火モードファントムパラメータID(コードネーム)</DisplayName>
@@ -1383,15 +1234,12 @@
       <UnkC0>QUICK_MATCH</UnkC0>
       <UnkC8>クイックマッチ</UnkC8>
     </Field>
-    <Field Def="u32 AvatarMatchSearchMax = 1">
+    <Field Def="f32 quickMatchSearchTimeout = 1">
       <DisplayName>Maximum number of people when searching for avatar battles (unused) - アバター戦検索時の最大人数(未使用)</DisplayName>
       <Description>Actually u8 is enough - 本当はu8くらいで十分</Description>
       <DisplayFormat>%u</DisplayFormat>
       <Maximum>255</Maximum>
       <SortID>1070</SortID>
-      <UnkB8>QuickMatch</UnkB8>
-      <UnkC0>QUICK_MATCH</UnkC0>
-      <UnkC8>クイックマッチ</UnkC8>
     </Field>
     <Field Def="u32 BattleRoyalMatchSearchMin = 1">
       <DisplayName>Minimum number of people when searching for battle royale (unused) - バトルロイヤル戦検索時の最少人数(未使用)</DisplayName>
@@ -1440,15 +1288,12 @@
       <UnkC0>VISITOR</UnkC0>
       <UnkC8>訪問</UnkC8>
     </Field>
-    <Field Def="f32 DownloadSpan = 1">
+    <Field Def="f32 VisitorDownloadSpan = 1">
       <DisplayName>Visitor list download interval [seconds] - 訪問者リストダウンロード間隔[秒]</DisplayName>
       <Minimum>0</Minimum>
       <Maximum>10000</Maximum>
       <Increment>0.1</Increment>
       <SortID>1530</SortID>
-      <UnkB8>Visitor</UnkB8>
-      <UnkC0>VISITOR</UnkC0>
-      <UnkC8>訪問</UnkC8>
     </Field>
     <Field Def="f32 VisitorGuestRequestMessageIntervalSec = 1">
       <DisplayName>Visit search message display interval [seconds] - 訪問先検索メッセージ表示間隔[秒]</DisplayName>
@@ -1513,14 +1358,11 @@
       <UnkC0>YELLOW_MONK_PARAM</UnkC0>
       <UnkC8>黄衣の翁</UnkC8>
     </Field>
-    <Field Def="dummy8 pad14[4]">
+    <Field Def="dummy8 pad14_0[4]">
       <DisplayName>reserve - 予約</DisplayName>
       <SortID>2030</SortID>
-      <UnkB8>YellowMonk</UnkB8>
-      <UnkC0>YELLOW_MONK_PARAM</UnkC0>
-      <UnkC8>黄衣の翁</UnkC8>
     </Field>
-    <Field Def="dummy8 pad14[8]">
+    <Field Def="dummy8 pad14_1[8]">
       <DisplayName>reserve - 予約</DisplayName>
       <SortID>2031</SortID>
     </Field>

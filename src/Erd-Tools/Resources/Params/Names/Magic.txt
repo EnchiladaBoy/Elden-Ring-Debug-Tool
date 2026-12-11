@@ -171,3 +171,147 @@
 7530 [Incantation] Black Blade
 7900 [Incantation] Fire's Deadly Sin
 7903 [Incantation] Golden Lightning Fortification
+8000 [Incantation] Briars of Sin
+8001 [Incantation] Briars of Punishment
+53010 [NPC: Incantation] Catch Flame
+53011 [NPC: Incantation] Bloodflame Blade
+53012 [NPC: Incantation] Swarm of Flies 1
+53040 [NPC: Incantation] Lightning Strike
+53041 [NPC: Incantation] Fortissax's Lightning Spear
+53042 [NPC: Incantation] Vyke's Dragonbolt
+53043 [NPC: Incantation] The Flame of Frenzy
+53044 [NPC: Incantation] Frenzied Burst
+53045 [NPC: Incantation] Howl of Shabriri (Variant)
+53110 [NPC: Incantation] Wrath of Gold 1
+53111 [NPC: Incantation] Golden Vow 1
+53120 [NPC: Sorcery] Magic Glintblade 1
+53160 [NPC: Sorcery] Glintstone Cometshard
+53161 [NPC: Sorcery] Founding Rain of Stars
+53162 [NPC: Sorcery] Shattering Crystal
+53163 [NPC: Sorcery] Crystal Release
+53180 [NPC: Incantation] Inescapable Frenzy (Variant)
+53181 [NPC: Incantation] Unendurable Frenzy (Variant)
+53182 [NPC: Incantation] Unendurable Frenzy (Variant)
+53183 [NPC: Incantation] Howl of Shabriri (Variant)
+53190 [NPC: Incantation] Litany of Proper Death
+53191 [NPC: Incantation] Beast Claw 1
+53192 [NPC: Incantation] Discus of Light
+53210 [NPC: Incantation] Wrath of Gold 2
+53240 [NPC: Sorcery] Comet
+53241 [NPC: Sorcery] Comet Azur
+53242 [NPC: Sorcery] Carian Phalanx
+53243 [NPC: Incantation] Black Flame Ritual
+53244 [NPC: Incantation] Triple Rings of Light 1
+53245 [NPC: Incantation] Law of Causality
+53246 [NPC: Sorcery] Rykard's Rancor
+53247 [NPC: Incantation] Bloodboon
+53248 [NPC: Incantation] Scarlet Aeonia
+53250 [NPC: Sorcery] Glintstone Pebble
+53251 [NPC: Sorcery] Magic Downpour 1
+53252 [NPC: Sorcery] Scholar's Armament
+53260 [NPC: Incantation] Protection of The Erdtree
+53261 [NPC: Incantation] Golden Vow 2
+53270 [NPC: Incantation] Agheel's Flame
+53271 [NPC: Incantation] Greyoll's Roar
+53290 [NPC: Sorcery] Rancorcall
+53291 [NPC: Sorcery] Fia's Mist
+53330 [NPC: Sorcery] Great Glintstone Shard
+53350 [NPC: Incantation] Triple Rings of Light 2
+53390 [NPC: Sorcery] Collapsing Stars
+53510 [NPC: Incantation] Heal
+53520 [NPC: Sorcery] Loretta's Greatbow 1
+53521 [NPC: Sorcery] Loretta's Greatbow 2
+53522 [NPC: Sorcery] Greatblade Phalanx
+53523 [NPC: Sorcery] Magic Downpour 2
+53524 [NPC: Sorcery] Carian Slicer 1
+53560 [NPC: Incantation] O, Flame!
+53561 [NPC: Incantation] Flame of The Fell God
+53590 [NPC: Sorcery] Carian Piercer
+53610 [NPC: Sorcery] Carian Slicer 2
+53630 [NPC: Incantation] Great Heal
+53720 [NPC: Incantation] Poison Mist
+53750 [NPC: Sorcery] Carian Phalanx
+53751 [NPC: Sorcery] Magic Glintblade 2
+53760 [NPC: Incantation] Tibia's Summons
+53770 [NPC: Sorcery] Great Glintstone Shard
+53800 [NPC: Sorcery] Crystal Burst
+53801 [NPC: Sorcery] Stars of Ruin
+53802 [NPC: Sorcery] Ambush Shard 1
+53803 [NPC: Sorcery] Night Comet 1
+53804 [NPC: Sorcery] Ambush Shard 2
+53805 [NPC: Sorcery] Night Comet 2
+53820 [NPC: Incantation] Catch Flame
+53821 [NPC: Incantation] Burn, O Flame!
+53822 [NPC: Incantation] Surge, O Flame!
+53830 [NPC: Incantation] Whirl, O Flame!
+53850 [NPC: Sorcery] Glintstone Icecrag
+53851 [NPC: Sorcery] Freezing Mist
+53852 [NPC: Sorcery] Briars of Sin
+53860 [NPC: Sorcery] Bloodflame Talons
+53861 [NPC: Sorcery] Swarm of Flies 2
+53900 [NPC: Sorcery] Pest Threads
+53910 [NPC: Incantation] Bestial Sling
+53911 [NPC: Incantation] Beast Claw 2
+53912 [NPC: Incantation] Gurranq's Beast Claw
+2004300 [Sorcery] Miriam's Vanishing
+2004310 [Sorcery] Glintblade Trio
+2004320 [Sorcery] Rellana's Twin Moons
+2004500 [Sorcery] Glintstone Nail
+2004510 [Sorcery] Glintstone Nails
+2004700 [Sorcery] Blades of Stone
+2004710 [Sorcery] Gravitational Missile
+2004900 [Sorcery] Mantle of Thorns
+2004910 [Sorcery] Impenetrable Thorns
+2005000 [Sorcery] Rings of Spectral Light
+2006200 [Sorcery] Vortex of Putrescence
+2006210 [Sorcery] Mass of Putrescence
+2006300 [Incantation] Furious Blade of Ansbach
+2006400 [Incantation] Heal from Afar
+2006650 [Incantation] Aspects of the Crucible: Thorns
+2006660 [Incantation] Aspects of the Crucible: Bloom
+2006670 [Incantation] Minor Erdtree
+2006680 [Incantation] Land of Shadow
+2006690 [Incantation] Wrath from Afar
+2006700 [Incantation] Light of Miquella
+2006710 [Incantation] Multilayered Ring of Light
+2006800 [Incantation] Roar of Rugalea
+2006900 [Incantation] Knight's Lightning Spear
+2006910 [Incantation] Dragonbolt of Florissax
+2006920 [Incantation] Electrocharge
+2007000 [Incantation] Bayle's Tyranny
+2007010 [Incantation] Bayle's Flame Lightning
+2007020 [Incantation] Ghostflame Breath
+2007200 [Incantation] Rotten Butterflies
+2007210 [Incantation] Pest-Thread Spears
+2007300 [Incantation] Midra's Flame of Frenzy
+2007410 [Sorcery] Fleeting Microcosm
+2007420 [Sorcery] Cherishing Fingers
+2007600 [Sorcery] Watchful Spirit
+2007700 [Sorcery] Golden Arcs
+2007710 [Sorcery] Giant Golden Arc
+2007720 [Sorcery] Spira
+2007730 [Incantation] Divine Beast Tornado
+2007740 [Incantation] Divine Bird Feathers
+2007800 [Incantation] Fire Serpent
+2007810 [Incantation] Rain of Fire
+2007820 [Incantation] Messmer's Orb
+2050000 [NPC: Incantation] Dragonclaw
+2050001 [NPC: Incantation] Greyoll's Roar
+2050010 [NPC: Incantation]
+2050011 [NPC: Incantation] Dragonbolt of Florissax
+2050020 [NPC: Incantation] Magma Breath
+2050021 [NPC: Incantation] Dragonmaw
+2050030 [NPC: Incantation] Fire Serpent
+2050040 [NPC: Incantation] Multilayered Ring of Light
+2050050 [NPC: Incantation] Furious Blade of Ansbach
+2050060 [NPC: Sorcery] Miriam's Vanishing
+2050061 [NPC: Sorcery] Glintstone Nails
+2050062 [NPC: Sorcery] Cherishing Fingers
+2050063 [NPC: Sorcery] Fleeting Microcosm
+2050064 [NPC: Sorcery] Fleeting Microcosm
+2050070 [NPC: Incantation] Roar of Rugalea
+2050080 [NPC: Incantation] Lord's Heal
+2050081 [NPC: Incantation] Golden Vow
+2050082 [NPC: Incantation] Discus of Light
+2050090 [NPC: Incantation] The Flame of Frenzy
+999999999 [NPC: Incantation] Golden Lightning Fortification

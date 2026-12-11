@@ -1,11 +1,20 @@
 0 Host of Fingers
 1 Furled Finger
 2 Duelist
+3 Ghost
+5 NPC
 8 Host of Fingers
+10 Bloodstain Ghost
+11 Bonfire Ghost
+13 Arena - Vow 0
+14 Message Ghost - Vow 0
 15 Bloody Finger
 16 Recusant
 17 Hunter
 18 Bloody Finger
+19 NPC Furled Finger - Vow 0
+20 NPC Bloody Finger - Vow 0
+21 NPC Recusant - Vow 0
 10001 Hunter
 10002 Hunter
 20001 Furled Finger
@@ -24,3 +33,10 @@
 80002 Furled Finger
 90001 Hunter
 90002 Hunter
+1000001 Group Password Furled Finger
+1000002 Group Password Duelist
+1000003 Group Password Ghost
+1000010 Group Password Bloodstain Ghost
+1000014 Group Password Message Ghost
+1000000001 Npc Pseudo Invasion Session Host
+1000000002 Npc Pseudo Invasion Session Guest

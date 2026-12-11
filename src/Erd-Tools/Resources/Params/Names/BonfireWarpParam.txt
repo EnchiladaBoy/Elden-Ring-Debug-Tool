@@ -88,6 +88,40 @@
 180000 [Stranded Graveyard] Cave of Knowledge
 180001 [Stranded Graveyard] Stranded Graveyard
 190000 [Elden Throne] Fractured Marika
+200000 [Belurat, Tower Settlement] Theatre of the Divine Beast
+200001 [Belurat, Tower Settlement] Belurat, Tower Settlement
+200002 [Belurat, Tower Settlement] Small Private Altar
+200003 [Belurat, Tower Settlement] Stagefront
+200100 [Enir-Ilim] Gate of Divinity
+200102 [Enir-Ilim] Enir-Ilim: Outer Wall
+200103 [Enir-Ilim] First Rise
+200104 [Enir-Ilim] Spiral Rise
+200105 [Enir-Ilim] Cleansing Chamber Anteroom
+200106 [Enir-Ilim] Divine Gate Front Staircase
+210001 [Shadow Keep] Main Gate Plaza
+210002 [Shadow Keep] Shadow Keep Main Gate
+210006 [Shadow Keep, Church District] Church District Entrance
+210007 [Shadow Keep, Church District] Sunken Chapel
+210008 [Shadow Keep, Church District] Tree,Worship Passage
+210009 [Shadow Keep, Church District] Tree,Worship Sanctum
+210100 [Specimen Storehouse] Messmer's Dark Chamber
+210101 [Specimen Storehouse] Storehouse, First Floor
+210102 [Specimen Storehouse] Storehouse, Fourth Floor
+210103 [Specimen Storehouse] Storehouse, Seventh Floor
+210104 [Specimen Storehouse] Dark Chamber Entrance
+210105 [Specimen Storehouse] Storehouse, Back Section
+210106 [Specimen Storehouse] Storehouse, Loft
+210201 [Specimen Storehouse] West Rampart
+220000 [Stone Coffin Fissure] Garden of Deep Purple
+220001 [Stone Coffin Fissure] Stone Coffin Fissure
+220002 [Stone Coffin Fissure] Fissure Cross
+220003 [Stone Coffin Fissure] Fissure Waypoint
+220004 [Stone Coffin Fissure] Fissure Depths
+250000 [Scadu Altus] Finger Birthing Grounds
+280000 [Midra's Manse] Discussion Chamber
+280001 [Midra's Manse] Manse Hall
+280002 [Midra's Manse] Midra's Library
+280003 [Midra's Manse] Second Floor Chamber
 300000 [Weeping Peninsula] Tombsward Catacombs
 300100 [Weeping Peninsula] Impaler's Catacombs
 300200 [Limgrave] Stormfoot Catacombs
@@ -158,6 +192,18 @@
 390000 [Ruin-Strewn Precipice] Magma Wyrm
 390001 [Ruin-Strewn Precipice] Ruin-Strewn Precipice
 390002 [Ruin-Strewn Precipice] Ruin-Strewn Precipice Overlook
+400000 [Gravesite Plain] Fog Rift Catacombs
+400100 [Rauh Base] Scorpion River Catacombs
+400200 [Scadu Altus] Darklight Catacombs
+410000 [Gravesite Plain] Belurat Gaol
+410100 [Scadu Altus] Bonny Gaol
+410200 [Charo's Hidden Grave] Lamenter's Gaol
+420000 [Gravesite Plain] Ruined Forge Lava Intake
+420200 [Scadu Altus] Ruined Forge of Starfall Past
+420300 [Rauh Base] Taylew's Ruined Forge
+430000 [Gravesite Plain] Rivermouth Cave
+430100 [Gravesite Plain] Dragon's Pit
+430101 [Gravesite Plain] Dragon's Pit Terminus
 61413200 [Weeping Peninsula] Isolated Merchant's Shack
 61413300 [Weeping Peninsula] Fourth Church of Marika
 61413500 [Limgrave] Church of Dragon Communion
@@ -187,7 +233,20 @@
 61443900 [Limgrave] Summonwater Village Outskirts
 61453300 [Weeping Peninsula] Beside the Crater-Pocked Glade
 61453600 [Limgrave] Fort Haight West
+61454100 [Gravesite Plain] Cliffroad Terminus
+61454200 [Gravesite Plain] Main Gate Cross
 61463800 [Limgrave] Third Church of Marika
+61464000 [Gravesite Plain] Gravesite Plain
+61464200 [Gravesite Plain] Three,Path Cross
+61464400 [Gravesite Plain] Greatbridge, North
+61474100 [Gravesite Plain] Scorched Ruins
+61474300 [Gravesite Plain] Ellac River Cave
+61474400 [Gravesite Plain] Castle Front
+61474401 [Castle Ensis] Castle Ensis Checkpoint
+61484200 [Gravesite Plain] Pillar Path Waypoint
+61484300 [Gravesite Plain] Pillar Path Cross
+61484400 [Castle Ensis] Ensis Moongazing Grounds
+61484401 [Castle Ensis] Castle,Lord's Chamber
 62334000 [Moonlight Altar] Altar South
 62334400 [Liurnia of the Lakes] Revenger's Shack
 62334600 [Liurnia of the Lakes] Foot of the Four Belfries
@@ -202,6 +261,7 @@
 62344900 [Liurnia of the Lakes] Road to the Manor
 62345000 [Liurnia of the Lakes] Ranni's Chamber
 62345000 [Liurnia of the Lakes] Ranni's Chamber
+62345001 [Liurnia of the Lakes] Ranni's Chamber
 62354200 [Moonlight Altar] Cathedral of Manus Celes
 62354300 [Liurnia of the Lakes] Folly on the Lake
 62354500 [Liurnia of the Lakes] South Raya Lucaria Gate
@@ -312,3 +372,49 @@
 65535200 [Flame Peak] Fire Giant
 65545300 [Flame Peak] Forge of the Giants
 65545500 [Mountaintops of the Giants] First Church of Marika
+68463900 [Cerulean Coast] Cerulean Coast West
+68473600 [Cerulean Coast] The Fissure
+68474101 [Gravesite Plain] Ellac River Downstream
+68483700 [Cerulean Coast] Cerulean Coast Cross
+68483900 [Cerulean Coast] Cerulean Coast
+68483901 [Charo's Hidden Grave] Charo's Hidden Grave
+68484300 [Abyssal Woods] Divided Falls
+68493900 [Foot of the Jagged Peak] Grand Altar of Dragon Communion
+68503800 [Cerulean Coast] Finger Ruins of Rhia
+68504200 [Abyssal Woods] Abyssal Woods
+68514200 [Abyssal Woods] Woodland Trail
+68524000 [Foot of the Jagged Peak] Foot of the Jagged Peak
+68524300 [Abyssal Woods] Forsaken Graveyard
+68533900 [Jagged Peak] Jagged Peak Mountainside
+68534100 [Abyssal Woods] Church Ruins
+68543900 [Jagged Peak] Jagged Peak Summit
+68553900 [Jagged Peak] Rest of the Dread Dragon
+69444500 [Ancient Ruins of Rauh] Ancient Ruins, Grand Stairway
+69444501 [Ancient Ruins of Rauh] Church of the Bud
+69444600 [Ancient Ruins of Rauh] Church of the Bud, Main Entrance
+69454501 [Ancient Ruins of Rauh] Rauh Ancient Ruins, West
+69454600 [Rauh Base] Temple Town Ruins
+69454700 [Rauh Base] Ravine North
+69464700 [Ancient Ruins of Rauh] Rauh Ancient Ruins, East
+69474500 [Scadu Altus] Scadu Altus, West
+69474700 [Ancient Ruins of Rauh] Viaduct Minor Tower
+69484500 [Scadu Altus] Highroad Cross
+69484700 [Rauh Base] Ancient Ruins Base
+69494300 [Scadu Altus] Moorth Highway, South
+69494301 [Scadu Altus] Fort of Reprimand
+69494302 [Scadu Altus] Behind the Fort of Reprimand
+69494400 [Scadu Altus] Moorth Ruins
+69494401 [Scadu Altus] Bonny Village
+69494700 [Scadu Altus] Castle Watering Hole
+69494800 [Scaduview] Scaduview
+69494801 [Scaduview] Shadow Keep, Back Gate
+69504300 [Scadu Altus] Scaduview Cross
+69504400 [Scadu Altus] Recluses' River Downstream
+69504500 [Scadu Altus] Recluses' River Upstream
+69504800 [Scaduview] Hinterland
+69504801 [Scaduview] Scadutree Base
+69514400 [Scadu Altus] Bridge Leading to the Village
+69514500 [Scadu Altus] Cathedral of Manus Metyr
+69514700 [Scadu Altus] Church District Highroad
+69514800 [Scaduview] Fingerstone Hill
+69514801 [Scaduview] Hinterland Bridge

@@ -1,0 +1,5 @@
+0 Default
+1000 White Sign Summon
+2000 Red Sign Summon
+3000 Invasion
+4000 Hunter

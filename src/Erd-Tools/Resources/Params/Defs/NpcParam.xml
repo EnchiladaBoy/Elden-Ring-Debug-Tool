@@ -1610,11 +1610,8 @@
       <Maximum>100</Maximum>
       <SortID>63400</SortID>
     </Field>
-    <Field Def="dummy8 pad1[1]">
-      <DisplayName>pad - pad</DisplayName>
-      <DisplayFormat>%d</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>2000003</SortID>
+    <Field Def="u8 spEffectDamageCorrectRate">
+      <DisplayName>spEffectDamageCorrectRate</DisplayName>
     </Field>
     <Field Def="s32 lockCameraParamId = -1">
       <DisplayName>Lock camera parameter ID - ロックカメラパラメータID</DisplayName>
@@ -1971,11 +1968,8 @@
       <Maximum>3</Maximum>
       <SortID>470010</SortID>
     </Field>
-    <Field Def="dummy8 pad7[1]">
-      <DisplayName>pad - pad</DisplayName>
-      <DisplayFormat>%d</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>2000004</SortID>
+    <Field Def="u8 onAttackSpecialEffectSpecifiedExclude">
+      <DisplayName>onAttackSpecialEffectSpecifiedExclude</DisplayName>
     </Field>
     <Field Def="u8 wheelRotType">
       <DisplayName>Wheel control type - 車輪制御タイプ</DisplayName>
@@ -2191,7 +2185,10 @@
       <Increment>0.1</Increment>
       <SortID>461000</SortID>
     </Field>
-    <Field Def="dummy8 pad12[8]">
+    <Field Def="s32 dlcGameClearSpEffectID">
+      <DisplayName>dlcGameClearSpEffectID</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad12[4]">
       <DisplayName>Padding 12 - パディング12</DisplayName>
       <SortID>2000005</SortID>
     </Field>

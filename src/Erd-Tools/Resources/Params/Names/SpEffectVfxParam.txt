@@ -1,0 +1,8 @@
+5050 [Item] No Great Rune Activation Sfx
+5051 [Item] Godrick's Great Rune Activation Sfx
+5052 [Item] Radahn's Great Rune Activation Sfx
+5053 [Item] Morgott's Great Rune Activation Sfx
+5054 [Item] Rykard's Great Rune Activation Sfx
+5055 [Item] Mohg's Great Rune Activation Sfx
+5056 [Item] Malenia's Great Rune Activation Sfx
+57000 Spirit Summon Phantom Color

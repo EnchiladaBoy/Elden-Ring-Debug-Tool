@@ -3,11 +3,20 @@
 10 Duelist's Furled Finger - Create Invasion Sign
 11 Bloody Finger - Attempt Invasion
 16 Festering/Recusant Finger - Attempt Invasion
+20 Message appraise HP restoration
+23 Animation Offset +10k - Unknown
+26 Stake of Marika
+28 [Item] Taunter's Tongue - Icon
+30 HKS - Unk Throw Def Invalid
 31 [Behavior] Counter Frames
+32 HKS - Unk Jump Throw Def Invalid
 38 AI Observe - Throw Trigger
+45 [HKS] Counter Frames
 70 Blight [Cycle]
 79 AI Observe - Unknown
 81 Spectral Steed Whistle
+89 HKS - Unk Toughness Increase
+98 HKS - Unk Is Jump Attacking
 100 Grace - Restore HP
 101 Grace - Remove All Status
 102 Grace - Remove Hemorrhage
@@ -22,6 +31,37 @@
 118 Unknown - Remove Sleep
 125 Torrent
 126 Torrent
+131 [HKS] Torrent - Unk Ride Attack Move Cancel
+132 [HKS] Recovery Window - Heavy Attack
+133 [HKS] Switch Heavy to Heavy Sub
+134 [HKS] Switch Heavy Sub to Heavy
+135 [HKS] Light Sub Start Type 0
+136 [HKS] Light Sub Start Type 1
+137 [HKS] Light Sub Start Type 2
+138 [HKS] Light Sub Start Type 3
+140 [HKS] Is Jumping
+141 [HKS] Unk Jump Fall Default
+142 [HKS] Unk Jump
+143 [HKS] Unk Jump
+144 [HKS] Unk Jump
+145 [HKS] Is Falling
+146 [HKS] Swing Window
+147 [HKS] Falling Attack
+170 [HKS] Unk Unable To Cancel Guard
+171 [HKS] Unk Guard Toughness Increase
+172 [HKS] Guard Start Type
+173 [HKS] Guard Counter - End
+174 [HKS] Guard Counter - Window
+175 [HKS] Unk Guard Break & Block Animation Resist
+176 [HKS] Unk Guard Block Animation Resist
+183 Spiritspring - In Range
+184 Spirit Spring - Fall Immune (Torrent)
+185 Spiritspring - Fall Immune
+186 Spiritspring - Is Jumping
+210 PLAN_SP_EFFECT_BUDDY_ORDER_GO
+211 PLAN_SP_EFFECT_BUDDY_ORDER_COME
+212 PLAN_SP_EFFECT_BUDDY_ORDER_UNSUMMON
+220 PLAN_SP_EFFECT_BUDDY_ORDER_TRIGGER
 415 Torch Effect
 416 Sentry's Torch - Effect
 420 Oil Pot
@@ -41,8 +81,10 @@
 499 Rune Arc
 500 Hemorrhage [Cycle]
 501 Hemorrhage - Presence of Blood
+502 Madness: Behavior
 505 Poison/Scarlet Rot [Cycle]
 506 Poison/Scarlet Rot - Presence of Rot
+507 Sleep: Behavior
 530 Furlcalling Finger Remedy - Reveal Phantom Signs
 531 White Cipher Ring - Request Aid
 532 Blue Cipher Ring - Answer Aid Request
@@ -51,11 +93,66 @@
 535 Small Red Effigy - Send Invasion Sign to Summoning Pool
 536 Phantom Bloody/Recusant Finger - Attempt Invasion
 600 Godrick's Great Rune
+601 [Item] Godrick's Great Rune: Effect 1
+602 [Item] Godrick's Great Rune: Effect 2
+603 [Item] Godrick's Great Rune: Effect 3
+604 [Item] Godrick's Great Rune: Effect 4
+605 [Item] Godrick's Great Rune: Effect 5
+606 [Item] Godrick's Great Rune: Effect 6
+607 [Item] Godrick's Great Rune: Effect 7
+608 [Item] Godrick's Great Rune: Activation Sfx
+609 [Item] Godrick's Great Rune: Effect 9
 610 Radahn's Great Rune
+611 [Item] Radahn's Great Rune: Effect 1
+612 [Item] Radahn's Great Rune: Effect 2
+613 [Item] Radahn's Great Rune: Effect 3
+614 [Item] Radahn's Great Rune: Effect 4
+615 [Item] Radahn's Great Rune: Effect 5
+616 [Item] Radahn's Great Rune: Effect 6
+617 [Item] Radahn's Great Rune: Effect 7
+618 [Item] Radahn's Great Rune: Activation Sfx
+619 [Item] Radahn's Great Rune: Effect 9
 620 Morgott's Great Rune
+621 [Item] Morgott's Great Rune: Effect 1
+622 [Item] Morgott's Great Rune: Effect 2
+623 [Item] Morgott's Great Rune: Effect 3
+624 [Item] Morgott's Great Rune: Effect 4
+625 [Item] Morgott's Great Rune: Effect 5
+626 [Item] Morgott's Great Rune: Effect 6
+627 [Item] Morgott's Great Rune: Effect 7
+628 [Item] Morgott's Great Rune: Activation Sfx
+629 [Item] Morgott's Great Rune: Effect 9
 630 Rykard's Great Rune
+631 [Item] Rykard's Great Rune: Effect 1
+632 [Item] Rykard's Great Rune: Effect 2
+633 [Item] Rykard's Great Rune: Effect 3
+634 [Item] Rykard's Great Rune: Effect 4
+635 [Item] Rykard's Great Rune: Effect 5
+636 [Item] Rykard's Great Rune: Effect 6
+637 [Item] Rykard's Great Rune: Effect 7
+638 [Item] Rykard's Great Rune: Activation Sfx
+639 [Item] Rykard's Great Rune: Effect 9
 640 Mohg's Great Rune
+641 [Item] Mohg's Great Rune: Effect 1
+642 [Item] Mohg's Great Rune: Effect 2
+643 [Item] Mohg's Great Rune: Effect 3
+644 [Item] Mohg's Great Rune: Effect 4
+645 [Item] Mohg's Great Rune: Effect 5
+646 [Item] Mohg's Great Rune: Effect 6
+647 [Item] Mohg's Great Rune: Effect 7
+648 [Item] Mohg's Great Rune: Activation Sfx
+649 [Item] Mohg's Great Rune: Effect 9
 650 Malenia's Great Rune
+651 [Item] Malenia's Great Rune: Effect 1
+652 [Item] Malenia's Great Rune: Effect 2
+653 [Item] Malenia's Great Rune: Effect 3
+654 [Item] Malenia's Great Rune: Effect 4
+655 [Item] Malenia's Great Rune: Effect 5
+656 [Item] Malenia's Great Rune: Effect 6
+657 [Item] Malenia's Great Rune: Effect 7
+658 [Item] Malenia's Great Rune: Activation Sfx
+659 [Item] Malenia's Great Rune: Effect 9
+790 [Item] No Great Rune: Active Effect
 800 [Ash of War] Barricade Shield (Type 1) - Trigger
 801 [Ash of War] Barricade Shield (Type 1) - Effect
 802 [Ash of War] Barricade Shield (Type 2) - Trigger
@@ -71,40 +168,253 @@
 812 [Ash of War] Barricade Shield (Type 7) - Trigger
 813 [Ash of War] Barricade Shield (Type 7) - Trigger
 814 [Ash of War] Barricade Shield (Type 7) - Effect
+820 [Weapon] Sacred Blade
+821 [Weapon] Sacred Blade - Anti-Undead/Holy Buff
+822 [Weapon] Sacred Blade
+823 [Weapon] Sacred Blade - Anti-Undead/Holy Buff
+825 [Weapon] Chilling Mist
+826 [Weapon] Chilling Mist - Frost Buff
+827 [Weapon] Chilling Mist
+828 [Weapon] Chilling Mist - Frost Buff
 829 Unknown - Frostbite
+830 [Weapon] Poisonous Mist
+831 [Weapon] Poisonous Mist - Poison Buff
+832 [Weapon] Poisonous Mist
+833 [Weapon] Poisonous Mist - Poison Buff
+834 [Weapon] Poisonous Mist - Poison
+835 [Weapon] Black Flame Tornado - HP Burn
+840 [Weapon] Roar
+841 [Weapon] Roar - Damage Buff
+842 [Weapon] Roar
+843 [Weapon] Roar - Damage Buff
+845 [Weapon] Roar - No FP
+846 [Weapon] Roar - Damage Buff - No FP
+847 [Weapon] Roar - No FP
+848 [Weapon] Roar - Damage Buff - No FP
+855 [Weapon] Godslayer's Greatsword - HP Burn
 860 Gargoyle's Blackblade - Bullet
 870 Reduvia - Hemorrhage
 875 Unknown - Frostbite
+1100 QuickMatch - Kill
+1110 QuickMatch - Team A Summon/Respawn
+1111 QuickMatch - Team B Summon/Respawn
+1120 QuickMatch - Respawn End Explosion
+1130 QuickMatch - Death
+1140 QuickMatch - Crown for 1st Place
+1150 QuickMatch - Crown for Tied 1st Place
+1160 QuickMatch - Notification to remove 1st place special effects
+1200 QuickMatch - Heal when killing 1st place player
+1210 QuickMatch - Heal when in 1st place
+1300 QuickMatch - Heal when killing tied 1st place player
+1310 QuickMatch - Heal when in tied 1st place
+1510 [Weapon] Stormhawk Axe
+1511 [Weapon] Stormhawk Axe - Lightning Buff
+1512 [Weapon] Stormhawk Axe
+1513 [Weapon] Stormhawk Axe - Lightning Buff
+1515 [Weapon] Carian Retaliation
 1525 Erdtree Greatshield - Bullet
 1530 Unknown - Frostbite
+1540 [Weapon] Raptor of the Mists - Protection
 1545 Winged Greathorn - Bullet
+1555 [Weapon] Winged Scythe - No Flask
+1565 [Weapon] Blasphemous Blade - HP Absorb
 1575 Unknown - Frostbite
 1576 Royal Greatsword - Bullet - Frostbite
+1585 [Weapon] Jellyfish Shield
+1586 [Weapon] Jellyfish Shield - Damage Buff
+1587 [Weapon] Jellyfish Shield
+1588 [Weapon] Jellyfish Shield - Damage Buff
+1595 [Weapon] Tongues of Fire - FP Cost
+1605 [Weapon] Sea of Magma - FP Cost
+1606 [Weapon] Cursed-Blood Slice
+1607 [Weapon] Cursed-Blood Slice - VFX
+1608 [Weapon] Cursed-Blood Slice
+1609 [Weapon] Cursed-Blood Slice - VFX
+1611 [Weapon] Ash of War: Lifesteal Fist - Self Heal 1
+1612 [Weapon] Ash of War: Lifesteal Fist - Self Heal 2
 1615 Unknown - Hemorrhage
 1616 Unknown - Hemorrhage
+1617 [Weapon] Poison Moth Flight - VFX
+1618 [Weapon] Poison Moth Flight - VFX
+1619 [Weapon] Poison Moth Flight - VFX
+1620 [Weapon] Poison Moth Flight
+1621 [Weapon] Poison Moth Flight
+1622 [Weapon] Poison Moth Flight
+1623 [Weapon] Poison Moth Flight
+1624 [Weapon] Poison Moth Flight - VFX
 1625 Mohgwyn's Sacred Spear - Hemorrhage
+1626 [Weapon] Mohgwyn's Sacred Spear
+1627 [Weapon] Mohgwyn's Sacred Spear - Fire Buff
+1628 [Weapon] Mohgwyn's Sacred Spear
+1629 [Weapon] Mohgwyn's Sacred Spear - Fire Buff
+1630 [Weapon] Prayerful Strike
+1631 [Weapon] Prayerful Strike
+1632 [Weapon] Prayerful Strike
+1635 [Weapon] Prayerful Strike
+1636 [Weapon] Prayerful Strike
+1640 [Weapon] Holy Ground - Defence
+1641 [Weapon] Holy Ground - HP Regen
+1645 [Weapon] Loretta's Slash - VFX
+1646 [Weapon] Loretta's Slash - VFX
+1647 [Weapon] Loretta's Slash - VFX
+1648 [Weapon] Loretta's Slash - VFX
+1650 [Weapon] Endure - Poise Buff
+1651 [Weapon] Endure - Poise Buff - No FP
+1655 [Weapon] Endure - Poise Buff
+1656 [Weapon] Endure - Poise Buff - No FP
+1661 Determination Removal - Right (Cycle)
+1665 Determination Removal - Right
+1666 Determination Removal - Left (Cycle)
+1667 Determination Removal - Left
+1670 [Weapon] Thunderbolt - VFX
+1671 [Weapon] Thunderbolt - VFX
+1675 [Weapon] Lightning Slash
+1676 [Weapon] Lightning Slash - Lightning Buff
+1677 [Weapon] Lightning Slash
+1678 [Weapon] Lightning Slash - Lightning Buff
+1680 [Weapon] Barbaric/Milos Roar
+1681 [Weapon] Barbaric/Milos Roar - Damage Buff
+1682 [Weapon] Barbaric/Milos Roar
+1683 [Weapon] Barbaric/Milos Roar - Damage Buff
+1685 [Weapon] Barbaric/Milos Roar - No FP
+1686 [Weapon] Barbaric/Milos Roar - Damage Buff - No FP
+1687 [Weapon] Barbaric/Milos Roar - No FP
+1688 [Weapon] Barbaric/Milos Roar - Damage Buff - No FP
+1690 [Weapon] Determination
+1691 [Weapon] Determination - Damage Buff
+1692 [Weapon] Determination
+1693 [Weapon] Determination - Damage Buff
+1694 [Weapon] Determination - Critical Damage Debuff
+1695 [Weapon] Determination - No FP
+1696 [Weapon] Determination - Damage Buff - No FP
+1697 [Weapon] Determination - No FP
+1698 [Weapon] Determination - Damage Buff - No FP
+1699 [Weapon] Determination - No FP - Critical Damage Debuff
+1700 [Weapon] Royal Knight's Resolve
+1701 [Weapon] Royal Knight's Resolve - Damage Buff
+1702 [Weapon] Royal Knight's Resolve
+1703 [Weapon] Royal Knight's Resolve - Damage Buff
+1704 [Weapon] Royal Knight's Resolve - Critical Damage Debuff
+1705 [Weapon] Royal Knight's Resolve - No FP
+1706 [Weapon] Royal Knight's Resolve - Damage Buff - No FP
+1707 [Weapon] Royal Knight's Resolve - No FP
+1708 [Weapon] Royal Knight's Resolve - Damage Buff - No FP
+1709 [Weapon] Royal Knight's Resolve - No FP - Critical Damage Debuff
+1715 [Weapon] Golden Tempering
+1716 [Weapon] Golden Tempering - Anti-Undead/Holy Buff
+1717 [Weapon] Golden Tempering
+1718 [Weapon] Golden Tempering - Anti-Undead/Holy Buff
+1720 [Weapon] DMGS
+1721 [Weapon] DMGS - Frost/Magic Buff
+1722 [Weapon] DMGS
+1723 [Weapon] DMGS - Frost/Magic Buff
 1724 Unknown - Frostbite
+1725 [Weapon] Zamor Ice Storm - VFX
+1726 [Weapon] Zamor Ice Storm - VFX
+1727 [Weapon] Zamor Ice Storm - VFX
+1728 [Weapon] Zamor Ice Storm - VFX
+1730 [Weapon] Golden Vow - Damage/Defence Buff
+1731 [Weapon] Golden Vow - Icon
+1732 [Weapon] Golden Great Arrow - Damage/Defence Buff
+1733 [Weapon] Golden Great Arrow - Icon
 1734 [Ash of War] Golden Vow
 1753 [Ash of War] Seppeku
+1754 [Weapon] Seppuku
+1755 [Weapon] Seppuku - Damage/Bleed Buff
 1756 Unknown - Hemorrhage
+1757 [Weapon] Seppuku
+1758 [Weapon] Seppuku - Damage/Bleed Buff
 1759 Unknown - Hemorrhage
+1760 [Weapon] Blood Blade - Self Bleed
 1761 Unknown - Hemorrhage
+1763 [Weapon] Bloody Slash - Self Bleed
 1765 [Ash of War] Assassin's Gambit - Effect
 1766 [Ash of War] Assassin's Gambit - Effect
 1767 [Ash of War] Assassin's Gambit - Effect
 1768 Commander's Standard - Bullet
 1769 Commander's Standard [Cycle]
 1770 Commander's Standard [Cycle]
+1771 [Weapon] Blood Blade - VFX
+1772 [Weapon] Blood Blade - VFX
+1773 [Weapon] Blood Blade - VFX
+1774 [Weapon] Blood Blade - VFX
+1775 [Weapon] Flaming Strike
+1776 [Weapon] Flaming Strike - Fire Buff
+1777 [Weapon] Flaming Strike
+1778 [Weapon] Flaming Strike - Fire Buff
 1780 Unknown - Madness
 1781 Unknown - Madness
 1782 Unknown - Madness
+1785 [Weapon] Viper Bite - Poison
 1789 Eclipse Shotel - Bullet
+1790 [Weapon] Eclipse Shotel
+1791 [Weapon] Eclipse Shotel - Holy/Death Blight Buff
+1792 [Weapon] Eclipse Shotel
+1793 [Weapon] Eclipse Shotel - Holy/Death Blight Buff
+1794 [Weapon] Eclipse Shotel - Death Blight
 1800 Unknown - Frostbite
 1801 Unknown - Frostbite
+1805 [Weapon] Ruinous Ghostflame
+1806 [Weapon] Ruinous Ghostflame - Frost/Magic Buff
+1807 [Weapon] Ruinous Ghostflame
+1808 [Weapon] Ruinous Ghostflame - Frost/Magic Buff
 1809 Unknown - Frostbite
+1810 [Weapon] War Cry
+1811 [Weapon] War Cry - Damage Buff
+1812 [Weapon] War Cry
+1813 [Weapon] War Cry - Damage Buff
+1815 [Weapon] War Cry - No FP
+1816 [Weapon] War Cry - Damage Buff - No FP
+1817 [Weapon] War Cry - No FP
+1818 [Weapon] War Cry - Damage Buff - No FP
+1820 [Weapon] Cragblade
+1821 [Weapon] Cragblade - Damage/Stagger Buff
+1822 [Weapon] Cragblade
+1823 [Weapon] Cragblade - Damage/Stagger Buff
+1825 [Weapon] Cragblade - No FP
+1826 [Weapon] Cragblade - Damage/Stagger Buff - No FP
+1827 [Weapon] Cragblade - No FP
+1828 [Weapon] Cragblade - Damage/Stagger Buff - No FP
+1830 [Weapon] Blood Tax - HP Absorb
+1831 [Weapon] Blood Tax - HP Absorb
+1835 [Weapon] Last Rites - Anti-Undead/Damage Buff - Self
+1836 [Weapon] Last Rites - Anti-Undead/Damage Buff - Allies
+1840 [Weapon] Sacred Order
+1841 [Weapon] Sacred Order - Anti-Undead/Damage Buff
+1842 [Weapon] Sacred Order
+1843 [Weapon] Sacred Order - Anti-Undead/Damage Buff
+1845 [Weapon] Sacred Order - No FP
+1846 [Weapon] Sacred Order - Anti-Undead/Damage Buff - No FP
+1847 [Weapon] Sacred Order - No FP
+1848 [Weapon] Sacred Order - Anti-Undead/Damage Buff - No FP
+1850 [Weapon] Oath of Vengeance - Stat Buff
+1851 [Weapon] Oath of Vengeance - Poise
+1852 [Weapon] Oath of Vengeance - Poise - No FP
 1855 Sword of Milos - Bullet
 1856 Sword of Milos - Bullet
+1859 [Weapon] Starscourge Greatsword - Poise
+1860 [Weapon] Braggart's Roar
+1861 [Weapon] Braggart's Roar - Damage/Defence/Stamina Buff
+1862 [Weapon] Braggart's Roar
+1863 [Weapon] Braggart's Roar - Damage/Defence/Stamina Buff
+1864 [Weapon] Braggart's Roar - Icon
+1865 [Weapon] Braggart's Roar - No FP
+1866 [Weapon] Braggart's Roar - Damage/Defence/Stamina Buff - No FP
+1867 [Weapon] Braggart's Roar - No FP
+1868 [Weapon] Braggart's Roar - Damage/Defence/Stamina Buff - No FP
+1869 [Weapon] Braggart's Roar - Icon - No FP
+1870 [Weapon] Shared Order - Anti-Undead/Damage Buff - Self
+1871 [Weapon] Shared Order - Anti-Undead/Damage Buff
+1880 [Weapon] Sword of St. Trina
+1881 [Weapon] Sword of St. Trina - Sleep Buff
+1882 [Weapon] Sword of St. Trina
+1883 [Weapon] Sword of St. Trina - Sleep Buff
+1884 [Weapon] Sword of St. Trina - Sleep
 1885 Sword of St. Trina - Bullet
+1890 [Weapon] Ice Lightning Sword
+1891 [Weapon] Ice Lightning Sword - Frost/Lightning Buff
+1892 [Weapon] Ice Lightning Sword
+1893 [Weapon] Ice Lightning Sword - Frost/Lightning Buff
 1894 Unknown - Frostbite
 1896 Devourer's Scepter - Bullet
 1897 Scepter of the All-Knowing - Bullet
@@ -132,6 +442,12 @@
 1938 Serpent Bow
 1939 Serpent Bow [Attack]
 1940 Bow
+1950 Twinsage Crown Glow
+1952 Olivinius Crown Glow
+1954 Lazuli Crown Glow
+1956 Karolos Crown Glow
+1958 Witch's Crown Glow
+3000 [Item] Full Heal
 3050 Stanching Boluses
 3051 Stanching Boluses [Chain]
 3055 Stimulating Boluses
@@ -247,6 +563,7 @@
 3505 Crimson Crystal Tear
 3506 Cerulean Crystal Tear
 3507 Opaline Bubbletear
+3508 [Tear] Opaline Bubbletear
 3512 Crimson Bubbletear
 3513 Crimson Bubbletear [Chain]
 3515 Strength-knot Crystal Tear
@@ -262,6 +579,10 @@
 3555 Thorny Cracked Tear [Chain]
 3556 Thorny Cracked Tear [Chain]
 3557 Thorny Cracked Tear [Chain]
+3558 [Tear] Thorny Cracked Tear (Triggered on State Info)
+3559 [Tear] Thorny Cracked Tear (Triggered on State Info)
+3560 [Tear] Thorny Cracked Tear (Triggered on State Info)
+3561 [Tear] Thorny Cracked Tear (Triggered on State Info)
 3580 Crimsonwhorl Bubbletear
 3581 Crimsonwhorl Bubbletear [Chain]
 3582 Crimsonwhorl Bubbletear [Chain]
@@ -312,7 +633,61 @@
 3963 Dappled Cured Meat
 3970 Silver-Pickled Fowl Foot
 3971 Gold-Pickled Fowl Foot
+4001 Poison Swamp
+4002 Poison Swamp
+4003 Poison Swamp
+4004 Poison Swamp
+4010 Wetting Debuff
+4040 Lava
+4050 Scarlet Rot Swamp
+4051 Scarlet Rot Swamp
+4052 Scarlet Rot Swamp
+4053 Scarlet Rot Swamp
+4054 Lake of Rot
+4055 Lake of Rot
+4100 Forced Slow Walk/Jump (Excl. Dodge)
 4101 Sanguine Noble
+4201 Golden Leaves Weather (Bonus Runes)
+4270 Disable Grace Warp
+4271 Disable Grace Warp
+4272 Disable Grace Warp
+4282 Disable Grace Warp
+4286 Disable Grace Warp (Trap)
+4288 Disable Grace Warp
+4300 Enemy: Fade After Death
+4301 Enemy: Fade After Death (Boss)
+4302 Enemy: Fade After Death (Blue)
+4460 PLAN_SP_EFFECT_SPIRIT_CANDLE
+4600 Wet (Rain)
+5010 PLAN_SP_EFFECT_HORSE_RIDE
+5012 PLAN_SP_EFFECT_FACILITY_RIDE
+5020 PLAN_SP_EFFECT_PATROL_ANIME
+5070 PLAN_SP_EFFECT_NATURAL_SLEEP
+5071 PLAN_SP_EFFECT_NATURAL_SLEEP_MORNING
+5072 PLAN_SP_EFFECT_NATURAL_SLEEP_DAYTIME
+5079 PLAN_SP_EFFECT_NATURAL_SLEEP_GUARD
+5081 PLAN_SP_EFFECT_INITIAL_STANDBY
+5085 PLAN_SP_EFFECT_RETURN_INITIAL_STANDBY
+5090 PLAN_SP_EFFECT_RETURN_INITIAL_STANDBY_WITHANIM
+5110 PLAN_SP_EFFECT_ANIME_SLEEPING
+5111 PLAN_SP_EFFECT_ANIME_COLLECTSLEEPING
+5130 PLAN_SP_EFFECT_BEAST_REPELLENT_UNDAMAGED
+5190 PLAN_SP_EFFECT_DETECT_ANIM_COOLTIME
+5195 PLAN_SP_EFFECT_FINDSHOOT_STEP_ON_FAILED_PATHGOAL
+5230 PLAN_SP_EFFECT_BARISTA_RIDE
+5231 PLAN_SP_EFFECT_L_BARISTA_RIDE
+5232 PLAN_SP_EFFECT_FLAMETHROWER_RIDE
+5250 Enemy: Golden Eyes (Bonus Runes)
+5255 Enemy: Golden Eyes Failed (No Reroll)
+5261 Enemy: Golden Eyes Chance (0.5%)
+5262 Enemy: Golden Eyes Chance (1%)
+5263 Enemy: Golden Eyes Chance (2%)
+5264 Enemy: Golden Eyes Chance (3%)
+5265 Enemy: Golden Eyes Chance (5%)
+5266 Enemy: Golden Eyes Chance (10%)
+5267 Enemy: Golden Eyes Chance (30%)
+5268 Enemy: Golden Eyes Chance (50%)
+5269 Enemy: Golden Eyes Chance (Guaranteed)
 5300 NPC: Damage Level Override
 5301 NPC: Damage Level Override
 5302 NPC: Damage Level Override
@@ -367,10 +742,20 @@
 5403 NPC: Animation Offset: 3
 5404 NPC: Animation Offset: 4
 5405 NPC: Animation Offset: 5
+5410 Animation Offset +3m - Unknown
+5420 Animation Offset +3m - Unknown
 5600 NPC: Infinite FP
 5601 NPC: Faster Stamina Recovery
+5635 Sword Arts Dodge Unk
+5740 Damaged by Healing Incantations
 5836 Undead Enemy
 5837 Undead Enemy
+6000 Enemy - Pushed by Rolls
+6020 Enemy - Ignores Roll Push
+6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+6031 Enemy - Parry Resistance +2 (3 parries before riposte)
+6032 Enemy - Parry Resistance +3 (4 parries before riposte)
+6340 Toughness Unk - Damage Level Small
 6350 Toughness 1
 6351 Toughness 2
 6352 Toughness 3
@@ -435,7 +820,27 @@
 6805 Blight - Type 1 - Special 6
 6845 Black Knife - Bullet
 6850 [Incantation] Black Blade
+6860 Destined Death - (Max HP Debuff)
+6865 Destined Death - (Max HP Debuff)
+6900 Accumulator Increase +2
+6901 Accumulator Increase +4
+6902 Accumulator Increase +6
+6903 Accumulator Increase +8
+6904 Accumulator Increase +10
+6905 Accumulator Increase +12
+6906 Accumulator Increase +14
+6907 Accumulator Increase +16
+6908 Accumulator Increase +18
+6909 Accumulator Increase +20
+6910 Enemy - Crystal Dart Confusion
+6915 Enemy - Crystal Dart Confusion - Visual
+6920 Enemy - Crystal Dart Confusion - Border A
+6921 Enemy - Crystal Dart Confusion - Border B
+6922 Enemy - Crystal Dart Confusion - Border C
 6930 Crystal Dart
+6931 Enemy - Crystal Dart Confusion - Point B
+6932 Enemy - Crystal Dart Confusion - Point C
+6992 PLAN_SP_EFFECT_TRUNK_COLLAPSE
 7000 Area Scaling - Tier 1 - Stranded Graveyard
 7010 Area Scaling - Tier 2 - Limgrave Middle
 7020 Area Scaling - Tier 3 - Limgrave South
@@ -494,7 +899,62 @@
 7660 NG+ Scaling - Unused
 7670 NG+ Scaling - Unused
 7680 NG+ Scaling - Unused
+8001 [HKS] Is Stealth
 8570 Unknown - Hemorrhage
+8970 PLAN_SP_EFFECT_STRAGGLER_DEACT
+8971 PLAN_SP_EFFECT_STRAGGLER_ACT
+8972 PLAN_SP_EFFECT_STRAGGLER_ACT_HOSTILE
+9540 Spirit Summon Active
+9560 Spirit Summon Disappeared
+9621 Disallow Hostile Actions
+9630 Lipsync
+9631 Lipsync (Subtle)
+9820 Animation Offset - Unk
+9821 Animation Offset - Unk
+9822 Animation Offset - Unk
+9823 Animation Offset - Unk
+9824 Animation Offset - Unk
+9825 Animation Offset - Unk
+9826 Animation Offset - Unk
+9827 Animation Offset - Unk
+9828 Animation Offset - Unk
+9829 Animation Offset - Unk
+9830 Animation Offset - Unk
+9831 Animation Offset - Unk
+9832 Animation Offset - Unk
+9833 Animation Offset - Unk
+9834 Animation Offset - Unk
+9835 Animation Offset - Unk
+9837 Animation Offset - Unk
+9838 Animation Offset - Unk
+9839 Animation Offset - Unk
+9840 Animation Offset - Unk
+9841 Animation Offset - Unk
+9842 Animation Offset - Unk
+9843 Animation Offset - Unk
+9844 Animation Offset - Unk
+9845 Animation Offset - Unk
+9846 Animation Offset - Unk
+9847 Animation Offset - Unk
+9848 Animation Offset - Unk
+9849 Animation Offset - Unk
+9850 Animation Offset - Unk
+9851 Animation Offset - Unk
+9852 Animation Offset - Unk
+9853 Animation Offset - Unk
+9854 Animation Offset - Unk
+9855 Animation Offset - Unk
+9856 Animation Offset - Unk
+9857 Animation Offset - Unk
+9858 Animation Offset - Unk
+9859 Animation Offset - Unk
+9860 Animation Offset - Unk
+9861 Animation Offset - Unk
+9862 Animation Offset - Unk
+9863 Animation Offset - Unk
+9864 Animation Offset - Unk
+9865 Animation Offset - Unk
+9866 Animation Offset - Unk
 10000 Castle Exile - Bullet
 10001 Dog - Bullet
 10002 Demi-human - Bullet
@@ -506,19 +966,29 @@
 10165 Dragon-faced Flamethrower - Bullet
 10317 Fallen Hawk Soldier - Bullet
 10318 Fallen Hawk Soldier - Bullet [Chain]
+10535 PLAN_SP_EFFECT_BUDDY_AGGRESSIVE_DEMIHUMAN
+10631 Mohg Phase 2 - Animation Offset +1m
+10665 [HKS] Unk Event 6001 Event Action Not Possible
 10690 Mohg - Bullet
 10691 Mohg - Bullet - Hemorrhage [Cycle]
+10700 Animation Offset +1m - Unknown
 10945 Warhawk - Bullet
 11010 Tarnished's Furled Finger
 11030 Duelist's Furled Finger
+11100 Commander Phase 2 - Animation Offset +1m
 11140 Commander - Bullet
 11141 Commander - Bullet
+11199 Animation Offset +1m - Unknown
 11657 Nox Swordstress
 11691 Nox Swordstress/Silver Tear - Bullet
+11701 Animation Offset +1m - Unknown
+11901 Rykard Phase 2/3 - Animation Offset +1m
+11902 Rykard Phase 2/3 - Animation Offset +1m
 11954 Writhing Mass - Bullet
 11971 Vulgar Militia - Bullet
 12000 Large Fingercreeper - Bullet
 12018 Giant Fingercreeper
+12290 Godfrey/Hoarah Loux Phase 2 - VFX
 13020 Wolf - Bullet
 13025 Wolf
 13067 Castle Soldier
@@ -534,6 +1004,7 @@
 13296 Castle Soldier
 13462 Putrid Corpse - Explosion
 13617 Ancestor Spirit - Bullet
+13631 Ancestor Spirit Phase 2 - Animation Offset +1m
 13780 Tree Sentinel - Bullet
 13782 Tree Sentinel - Bullet
 13855 Cleanrot Knight - Bullet
@@ -569,14 +1040,54 @@
 15452 Godskin Apostle - Bullet
 15467 Godskin Apostle
 15511 Godskin Noble
+16230 Morgott Phase 2 - Animation Offset +1m
 16316 Spirit Summon - Fade In
 16414 Elemer of the Briar
 16482 Fallingstar Beast - Bullet
 16488 Fallingstar Beast
+16513 Omen Phase 2 - Animation Offset +1m
+16514 Omen Phase 2 - Animation Offset +1m
+16871 [Dragonlord Placidusax] Disable RTAO on fade out
+16876 [Dragonlord Placidusax] Enable RTAO on fade in
 17051 Unknown - Hemorrhage
 17061 Unknown - Hemorrhage
 17063 Unknown - Hemorrhage
 17171 Imp
+17600 (Gargoyles) ???
+17601 (Gargoyles) Cancel Opportunity to 3001/ 3011
+17602 (Gargoyles) Cancel Opportunity to 3009
+17603 (Gargoyles) Evading Backwards - Don't Take Certain Actions
+17604 (Gargoyles) Cancel Opportunity to 3010
+17605 (Gargoyles) Cancel Opportunity to 3003/ 3013
+17608 (Gargoyles) Cancel Opportunity to 3019/ 3027
+17609 (Gargoyles) Cancel Opportunity to 3019/ 3021/ 3022/ 3026/ 3027/ 3033
+17610 (Gargoyles) Cancel Opportunity to 3017/ 3024/ 3028
+17611 (Gargoyles) Cancel Opportunity to 3021/ 3022/ 3027/ 3031/ 3033
+17613 (Gargoyles) Cancel Opportunity to 3024/ 3028
+17615 (Gargoyles) ???
+17616 (Gargoyles) Cancel Opportunity to 3029/ 3034
+17617 (Gargoyles) Cancel Opportunity to 3025/ 3029
+17618 (Gargoyles) Cancel Opportunity to 3016/ 3024
+17619 (Gargoyles) Cancel Opportunity to 3030
+17620 (Gargoyles) Cancel Opportunity to 3018/ 3019/ 3027
+17626 (Gargoyles) Currently Walking
+17628 (Gargoyles) ???
+17630 (Gargoyles) Accumulator 1 - Base
+17631 (Gargoyles) Accumulator 1 - [Trigger] Enemy LUA AI Probabilities Change
+17632 (Gargoyles) Accumulator 1 - Reset
+17633 (Gargoyles) Accumulator 1 - On Attack +10
+17634 (Gargoyles) Accumulator 1 - Battle Movement +10
+17635 (Gargoyles) Evading Sideways - Don't Take Certain Actions
+17636 (Gargoyles) ???
+17638 (Gargoyles) Greatsword Attack Set
+17639 (Gargoyles) Halberd Attack Set
+17640 (Gargoyles) Greataxe Attack Set
+17641 (Gargoyles) Twinblade Attack Set
+17642 (Gargoyles) Ruined Attack Set
+17643 (Gargoyles) Can Use Poison Breath
+17644 (Gargoyles) Black Blade Kindred
+17645 (Gargoyles) Less Aggressive Battle State
+17646 (Gargoyles) Less Aggressive Battle State
 17654 Death Rite Bird - Bullet
 18400 NPC: HP Recovery on Hit
 18401 NPC: HP Recovery on Hit
@@ -599,8 +1110,63 @@
 18432 Malenia - Scarlet Rot
 18433 Malenia - Scarlet Rot
 18454 Malenia - Bullet
+18671 [Weapon] Grafted Dragon
 18699 Spirit Summon - Phantom Color
 18731 Melina - HP Recovery
+19351 Human-NPC Area Scaling:
+19352 Human-NPC Area Scaling:
+19353 Human-NPC Area Scaling:
+19354 Human-NPC Area Scaling:
+19355 Human-NPC Area Scaling:
+19356 Human-NPC Area Scaling:
+19357 Human-NPC Area Scaling:
+19358 Human-NPC Area Scaling:
+19359 Human-NPC Area Scaling:
+19360 Human-NPC Area Scaling:
+19361 Human-NPC Area Scaling:
+19362 Human-NPC Area Scaling:
+19363 Human-NPC Area Scaling:
+19364 Human-NPC Area Scaling:
+19365 Human-NPC Area Scaling:
+19366 Human-NPC Area Scaling:
+19367 Human-NPC Area Scaling:
+19368 Human-NPC Area Scaling:
+19369 Human-NPC Area Scaling:
+19370 Human-NPC Area Scaling:
+19500 Human-NPC NG+ Scaling:
+19501 Human-NPC NG+ Scaling:
+19502 Human-NPC NG+ Scaling:
+19503 Human-NPC NG+ Scaling:
+19504 Human-NPC NG+ Scaling:
+19505 Human-NPC NG+ Scaling:
+19506 Human-NPC NG+ Scaling:
+19507 Human-NPC NG+ Scaling:
+19508 Human-NPC NG+ Scaling:
+19509 Human-NPC NG+ Scaling:
+19510 Human-NPC NG+ Scaling:
+19511 Human-NPC NG+ Scaling:
+19512 Human-NPC NG+ Scaling:
+19513 Human-NPC NG+ Scaling:
+19514 Human-NPC NG+ Scaling:
+19515 Human-NPC NG+ Scaling:
+19516 Human-NPC NG+ Scaling:
+19517 Human-NPC NG+ Scaling:
+19683 Miquella's Great Rune
+19870 [Weapon] Euporia
+19871 [Weapon] Euporia
+19874 [Weapon] Euporia (Triggered by Accumulator)
+19875 [Weapon] Euporia (Triggered by Accumulator)
+19975 [Sorcery] Miriam's Vanishing
+19980 [Item] Rock Heart
+19981 [Item] Priestess Heart
+19982 [Item] Lamenter's Mask
+19985 [Talisman] Verdigris Discus
+19986 [Talisman] Verdigris Discus (Heavy Weight)
+19987 [Talisman] Verdigris Discus (Overweight)
+19990 [Talisman] Sharpshot Talisman
+19991 [Talisman] Sharpshot Talisman (Damage Boost)
+19995 Forced Torrent Dismount (Abyssal Woods)
+19996 Remove Forced Torrent Dismount (Abyssal Woods)
 20000 NPC: Poison
 20001 NPC: Poison
 20002 NPC: Poison
@@ -863,8 +1429,101 @@
 90200 NPC: Enable Charm
 90300 NPC: Disable Sleep
 90301 NPC: Disable Sleep
+99002 Animation Offset +1m - Unknown
+99402 Animation Offset +1m - Unknown
+100000 [HKS] Slow Walk
+100001 [HKS] Walking
+100002 [HKS] Dashing
+100020 [HKS] Out of Stamina
+100050 [HKS] Sword Arts - One Shot Combo End
+100051 [HKS] Sword Arts - One Shot Combo End
+100052 [HKS] Sword Arts - Combo Window 1
+100053 [HKS] Sword Arts - Combo Window 2
+100054 [HKS] Sword Arts - One Shot Combo End
+100055 [HKS] Sword Arts - One Shot Combo End 2
+100130 [HKS] Stance - SetMoveType 1
+100140 [HKS] Stance - SetMoveType 2
+100150 [HKS] Stance - SetMoveType 0
+100160 [HKS] Stance - SetMoveType 3
+100170 [HKS] Unk Lock On Angle
+100200 [HKS] Gesture Animation
+100220 [HKS] Unk Dash
+100250 [HKS] Draw Stance Heavy Combo
+100280 [HKS] Is Charging Heavy Attack
+100285 [HKS] Sword Arts - Unk Shield Charge
+100286 [HKS] Sword Arts - Unk Shield Charge Cancel
+100290 [HKS] Unk Attack Right Special
+100301 [HKS] Unk Dash
+100390 [HKS] Unk Rolling
+100410 [HKS] Guard On
+100500 [HKS] Sword Arts - Raptor Dodge
+100530 [HKS] Sword Arts - Unk Charge or Right 90 Attack
+100540 [HKS] Sword Arts - 180 Attack
+100600 [HKS] Magic - Right Combo Window 1
+100601 [HKS] Magic - Right Combo Window 2
+100605 [HKS] Magic - Left Combo Window 1
+100606 [HKS] Magic - Left Combo Window 2
+100610 [HKS] Magic - Is Firing
 100620 Hand Style - Right Hand
 100621 Hand Style - Left Hand
+100630 [HKS] Throw Unk
+100640 [HKS] Unk Toughness Increase
+100660 [HKS] Sword Arts - Loop
+100670 [HKS] Sword Arts - Loop
+100690 Resting at Grace
+100700 [HKS] Sword Arts - Half Loop
+100710 [HKS] Sword Arts Rolling Self Trans
+100720 [HKS] Rolling Damage Count Unk
+100730 [HKS] Cannot Weapon Change
+100800 [HKS] Item Combo Window
+100901 [HKS] Torrent - Unk Can Dash
+100902 [HKS] Torrent - Is Jumping
+100903 [HKS] Torrent - Is Galloping
+102000 [Tear] Deflecting Hardtear - Main Duration
+102001 [Tear] Deflecting Hardtear - 6 Perfect Block Frames
+102002 [Tear] Deflecting Hardtear - Alt Guard 3 Perfect Block Frames (JustGuard2)
+102003 [Tear] Deflecting Hardtear - Alt Guard 2 Perfect Block Frames (JustGuard3)
+102004 [Tear] Deflecting Hardtear - Alt Guard 0 Perfect Block Frames (JustGuard4)
+102005 [Tear] Deflecting Hardtear - Reset Alt Guard
+102006 [Tear] Deflecting Hardtear - Unused
+102007 [Tear] Deflecting Hardtear - Guard Counter DMG (Deflect 1)
+102008 [Tear] Deflecting Hardtear - Guard Counter DMG (Deflect 2)
+102009 [Tear] Deflecting Hardtear - Guard Counter DMG (Deflect 3)
+102010 [Tear] Deflecting Hardtear - Guard Counter DMG (Deflect 4)
+102011 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 2 (Absorption)
+102012 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 2 (Cooldown)
+102013 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 3 (Absorption)
+102014 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 3 (Cooldown)
+102015 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 4 (Absorption)
+102016 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 4 (Cooldown)
+102017 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 5+ (No Bonus)
+102018 [Tear] Deflecting Hardtear - Failsafe Failed Deflect 5+ (Cooldown)
+102019 [Tear] Deflecting Hardtear - Reset Failsafes
+102020 [Tear] Deflecting Hardtear - Allow Guard Counters
+102021 [Tear] Deflecting Hardtear - Prevent Guard Counter next Guard
+102022 [Tear] Deflecting Hardtear - Prevent Extra Damage Anims
+102310 [Item] Eternal Sleep Grease - Right
+102311 [Item] Eternal Sleep Grease - Right (On Attack)
+102312 [Item] Drawstring Eternal Sleep Grease - Right
+102313 [Item] Drawstring Eternal Sleep Grease - Right (On Attack)
+102314 [Item] Eternal Sleep Grease - Left
+102315 [Item] Eternal Sleep Grease - Left (On Attack)
+102316 [Item] Drawstring Eternal Sleep Grease - Left
+102317 [Item] Drawstring Eternal Sleep Grease - Left (On Attack)
+102350 [Item] Thiollier's Concoction
+102351 [Item] Thiollier's Concoction (Chained)
+102360 [Tear] Viridian Hidden Tear
+102361 [Tear] Viridian Hidden Tear
+102362 [Tear] Viridian Hidden Tear
+102363 [Tear] Viridian Hidden Tear
+102364 [Tear] Viridian Hidden Tear
+102365 [Tear] Viridian Hidden Tear
+102366 [Tear] Viridian Hidden Tear
+102367 [Tear] Viridian Hidden Tear
+102368 [Tear] Viridian Hidden Tear
+102369 [Tear] Viridian Hidden Tear
+102370 Apply Madness
+102371 Apply Sleep
 105000 Hemorrhage - Low - Addition +0
 105001 Hemorrhage - Low - Addition +1
 105002 Hemorrhage - Low - Addition +2
@@ -1021,6 +1680,32 @@
 105273 Hemorrhage - High - Innate +23
 105274 Hemorrhage - High - Innate +24
 105275 Hemorrhage - High - Innate +25
+105300 Blood Loss - Special - Addition +0
+105301 Blood Loss - Special - Addition +1
+105302 Blood Loss - Special - Addition +2
+105303 Blood Loss - Special - Addition +3
+105304 Blood Loss - Special - Addition +4
+105305 Blood Loss - Special - Addition +5
+105306 Blood Loss - Special - Addition +6
+105307 Blood Loss - Special - Addition +7
+105308 Blood Loss - Special - Addition +8
+105309 Blood Loss - Special - Addition +9
+105310 Blood Loss - Special - Addition +10
+105311 Blood Loss - Special - Addition +11
+105312 Blood Loss - Special - Addition +12
+105313 Blood Loss - Special - Addition +13
+105314 Blood Loss - Special - Addition +14
+105315 Blood Loss - Special - Addition +15
+105316 Blood Loss - Special - Addition +16
+105317 Blood Loss - Special - Addition +17
+105318 Blood Loss - Special - Addition +18
+105319 Blood Loss - Special - Addition +19
+105320 Blood Loss - Special - Addition +20
+105321 Blood Loss - Special - Addition +21
+105322 Blood Loss - Special - Addition +22
+105323 Blood Loss - Special - Addition +23
+105324 Blood Loss - Special - Addition +24
+105325 Blood Loss - Special - Addition +25
 105500 Sleep - Low - Addition +0
 105501 Sleep - Low - Addition +1
 105502 Sleep - Low - Addition +2
@@ -1333,6 +2018,32 @@
 106273 Poison - High - Innate +23
 106274 Poison - High - Innate +24
 106275 Poison - High - Innate +25
+106300 Poison - Special - Addition +0
+106301 Poison - Special - Addition +1
+106302 Poison - Special - Addition +2
+106303 Poison - Special - Addition +3
+106304 Poison - Special - Addition +4
+106305 Poison - Special - Addition +5
+106306 Poison - Special - Addition +6
+106307 Poison - Special - Addition +7
+106308 Poison - Special - Addition +8
+106309 Poison - Special - Addition +9
+106310 Poison - Special - Addition +10
+106311 Poison - Special - Addition +11
+106312 Poison - Special - Addition +12
+106313 Poison - Special - Addition +13
+106314 Poison - Special - Addition +14
+106315 Poison - Special - Addition +15
+106316 Poison - Special - Addition +16
+106317 Poison - Special - Addition +17
+106318 Poison - Special - Addition +18
+106319 Poison - Special - Addition +19
+106320 Poison - Special - Addition +20
+106321 Poison - Special - Addition +21
+106322 Poison - Special - Addition +22
+106323 Poison - Special - Addition +23
+106324 Poison - Special - Addition +24
+106325 Poison - Special - Addition +25
 107000 Scarlet Rot - Low - Addition +0
 107001 Scarlet Rot - Low - Addition +1
 107002 Scarlet Rot - Low - Addition +2
@@ -1645,6 +2356,32 @@
 107773 Frostbite - High - Innate +23
 107774 Frostbite - High - Innate +24
 107775 Frostbite - High - Innate +25
+107800 Frostbite - Special - Addition +0
+107801 Frostbite - Special - Addition +1
+107802 Frostbite - Special - Addition +2
+107803 Frostbite - Special - Addition +3
+107804 Frostbite - Special - Addition +4
+107805 Frostbite - Special - Addition +5
+107806 Frostbite - Special - Addition +6
+107807 Frostbite - Special - Addition +7
+107808 Frostbite - Special - Addition +8
+107809 Frostbite - Special - Addition +9
+107810 Frostbite - Special - Addition +10
+107811 Frostbite - Special - Addition +11
+107812 Frostbite - Special - Addition +12
+107813 Frostbite - Special - Addition +13
+107814 Frostbite - Special - Addition +14
+107815 Frostbite - Special - Addition +15
+107816 Frostbite - Special - Addition +17
+107817 Frostbite - Special - Addition +17
+107818 Frostbite - Special - Addition +18
+107819 Frostbite - Special - Addition +19
+107820 Frostbite - Special - Addition +20
+107821 Frostbite - Special - Addition +21
+107822 Frostbite - Special - Addition +22
+107823 Frostbite - Special - Addition +23
+107824 Frostbite - Special - Addition +24
+107825 Frostbite - Special - Addition +25
 108000 Blight - Low - Addition +0
 108001 Blight - Low - Addition +1
 108002 Blight - Low - Addition +2
@@ -2560,6 +3297,8 @@
 290208 Spirit Summon Adjustment - Mimic Tear +8
 290209 Spirit Summon Adjustment - Mimic Tear +9
 290210 Spirit Summon Adjustment - Mimic Tear +10
+295000 [Spirit Summon] Color
+295200 [Spirit Summon] Color (Puppet)
 295900 Spirit Summon -
 295901 Spirit Summon -
 295902 Spirit Summon - Fade In
@@ -2674,6 +3413,7 @@
 321701 Kindred of Rot's Exultation [Cycle]
 321800 Claw Talisman
 321900 Roar Medallion
+321901 [Talisman] Roar Medallion
 322000 Curved Sword Talisman
 322100 Companion Jar
 322200 Perfumer's Talisman
@@ -2836,6 +3576,7 @@
 502161 Pureblood Knight's Medal
 502190 Miquella's Needle
 503040 Mimic's Veil
+503041 [Item] Mimic's Veil
 503311 Frenzyflame Stone
 503312 Frenzyflame Stone
 503313 Frenzyflame Stone
@@ -2848,6 +3589,8 @@
 503350 Bewitching Branch
 503355 Baldachin's Blessing
 503356 Baldachin's Blessing [Cycle]
+503359 [Item] Baldachin's Blessing - Remove Held Debuff
+503360 [Item] Baldachin's Blessing - Held Debuff
 503361 Radiant Baldachin's Blessing
 503362 Radiant Baldachin's Blessing [Cycle]
 503500 Uplifting Aromatic
@@ -2888,6 +3631,8 @@
 511079 Ruptured Crystal Tear [Chain]
 511080 Ruptured Crystal Tear [Chain]
 511081 Ruptured Crystal Tear [Chain]
+530007 [HKS] Goods Stamina Cost (Throwing Knife, Wraith Calling Bell)
+530012 [HKS] Goods Stamina Cost (Throw, Aromatics, others)
 1413000 [Sorcery] Terra Magicus
 1414000 [Sorcery] Starlight
 1436000 [Sorcery] Rennala's Full Moon
@@ -3084,12 +3829,14 @@
 5010600 Celebrant's Sickle - Rune Gain on Hit
 5010601 Celebrant's Sickle - Icon
 5011000 Cinquedea - Boost Incantation Power
+5025300 [Weapon] Carian Sorcery Sword
 5031400 Blasphemous Blade - Restore HP on Kill
 5031401 Blasphemous Blade [Kill]
 5031600 Sword of Milos - Restore FP on Kill
 5031601 Sword of Milos [Kill]
 5071100 Serpent-God's Curved Sword - Restore HP on Kill
 5071101 Serpent-God's Curved Sword [Kill]
+5085100 [Weapon] Freyja's Greatsword
 5120100 Greathorn Hammer - Restore HP on Kill
 5120101 Greathorn Hammer [Kill]
 5121300 Celebrant's Skull - Rune Gain on Hit
@@ -3105,6 +3852,11 @@
 5160600 Celebrant's Rib-Rake - Rune Gain on Hit
 5180100 Pest's Glaive - Boost Absorption
 5190100 Grave Scythe - Raise Vitality
+5215200 [Weapon] Poisoned Hand
+5215201 [Weapon] Poisoned Hand (Cycled)
+5215300 [Weapon] Madding Hand
+5215301 [Weapon] Madding Hand (Cycled)
+5215500 [Weapon] Shield of Night
 5300100 Perfumer's Shield - Raise Immunity
 5300400 Pillory Shield - Raise Vitality
 5301100 Rift Shield - Raise Focus
@@ -3119,3 +3871,911 @@
 5321400 Icon Shield - Grant HP Restoration
 5322200 Ant's Skull Plate - Raise Immunity
 5322400 Eclipse Crest Greatshield - Raise Immunity, Robustness and Focus
+5335200 [Weapon] Maternal Staff - Boosts Ymir Sorcery
+5345000 [Weapon] Dryleaf Seal - Boosts Miquella Incantations
+5345100 [Weapon] Fire Knight's Seal - Boosts Messmer Incantations
+5345200 [Weapon] Spiraltree Seal - Boost Spiral Incantations
+5425000 [Weapon] Igon's Greatbow - Boost Igon's Harpoon
+5665201 [Weapon] Rakshasa's Great Katana
+6012000 [Armor] Alberich's Pointed Hat
+6012010 [Armor] Alberich's Robe
+6012020 [Armor] Alberich's Bracers
+6013000 [Armor] Spellblade's Pointed Hat
+6013010 [Armor] Spellblade's Traveling Attire
+6013020 [Armor] Spellblade's Gloves
+6013030 [Armor] Spellblade's Trousers
+6013110 [Armor] Spellblade's Traveling Attire (Altered)
+6018010 [Armor] Black Knife Armor
+6021000 [Armor] Briar Helm
+6021010 [Armor] Briar Armor
+6021020 [Armor] Briar Gauntlets
+6021030 [Armor] Briar Greaves
+6021110 [Armor] Briar Armor (Altered)
+6030100 [Armor] Shining Horned Headband
+6031000 [Armor] Duelist Helm
+6031030 [Armor] Duelist Greaves
+6031110 [Armor] Gravekeeper Cloak (Altered)
+6033010 [Armor] Guardian Garb (Full Bloom)
+6044000 [Armor] Pumpkin Helm
+6051000 [Armor] Queen's Crescent Crown
+6053010 [Armor] Godskin Noble Robe
+6057000 [Armor] Crucible Axe Helm
+6057010 [Armor] Crucible Axe Armor
+6057020 [Armor] Crucible Gauntlets
+6057030 [Armor] Crucible Greaves
+6057100 [Armor] Crucible Tree Helm
+6057110 [Armor] Crucible Tree Armor
+6057210 [Armor] Crucible Axe Armor (Altered)
+6057310 [Armor] Crucible Tree Armor (Altered)
+6058000 [Armor] Lusat's Glintstone Crown
+6058001 [Armor] Lusat's Glintstone Crown
+6058100 [Armor] Azur's Glintstone Crown
+6058101 [Armor] Azur's Glintstone Crown
+6068000 [Armor] White Mask
+6068001 [Armor] White Mask - Effect
+6069000 [Armor] Royal Remains Helm
+6069010 [Armor] Royal Remains Armor
+6069020 [Armor] Royal Remains Gauntlets
+6069030 [Armor] Royal Remains Greaves
+6074000 [Armor] Crimson Hood
+6074100 [Armor] Navy Hood
+6081010 [Armor] Commoner's Garb
+6082000 [Armor] Envoy Crown
+6083000 [Armor] Twinsage Glintstone Crown
+6083001 [Armor] Twinsage Glintstone Crown
+6083100 [Armor] Olivinus Glintstone Crown
+6083101 [Armor] Olivinus Glintstone Crown
+6083200 [Armor] Lazuli Glintstone Crown
+6083201 [Armor] Lazuli Glintstone Crown
+6083202 [Armor] Lazuli Glintstone Crown
+6083300 [Armor] Karolos Glintstone Crown
+6083301 [Armor] Karolos Glintstone Crown
+6083400 [Armor] Witch's Glintstone Crown
+6083401 [Armor] Witch's Glintstone Crown
+6087200 [Armor] Okina Mask
+6087201 [Armor] Okina Mask
+6091000 [Armor] Preceptor's Big Hat
+6091001 [Armor] Preceptor's Big Hat
+6091100 [Armor] Mask of Confidence
+6093010 [Armor] Raptor's Black Feathers
+6096000 [Armor] Consort's Mask
+6096100 [Armor] Ruler's Mask
+6096300 [Armor] Marais Mask
+6097000 [Armor] Omen Helm
+6097001 [Armor] Omen Helm
+6097010 [Armor] Omen Armor
+6097011 [Armor] Omen Armor
+6097020 [Armor] Omen Gauntlets
+6097021 [Armor] Omen Gauntlets
+6097030 [Armor] Omen Greaves
+6097031 [Armor] Omen Greaves
+6099000 [Armor] Hierodas Glintstone Crown
+6099001 [Armor] Hierodas Glintstone Crown
+6100000 [Armor] Haima Glintstone Crown
+6100001 [Armor] Haima Glintstone Crown
+6101000 [Armor] Snow Witch Hat
+6104000 [Armor] Radiant Gold Mask
+6106000 [Armor] Albinauric Mask
+6106001 [Armor] Albinauric Mask
+6108000 [Armor] Imp Head (Cat)
+6108100 [Armor] Imp Head (Fanged)
+6108200 [Armor] Imp Head (Long-Tongued)
+6108300 [Armor] Imp Head (Corpse)
+6108400 [Armor] Imp Head (Wolf)
+6108500 [Armor] Imp Head (Elder)
+6109000 [Armor] Silver Tear Mask
+6109001 [Armor] Silver Tear Mask
+6112000 [Armor] Jar
+6160000 [Armor] Greathood
+6160001 [Armor] Greathood
+6175000 [Armor] Haligtree Helm
+6182000 [Armor] Haligtree Knight Helm
+6188000 [Armor] Sacred Crown Helm
+6189000 [Armor] Omensmirk Mask
+6190000 [Armor] Ash-of-War Scarab
+6190001 [Armor] Ash-of-War Scarab
+6190100 [Armor] Incantation Scarab
+6190101 [Armor] Incantation Scarab
+6190200 [Armor] Glintstone Scarab
+6190201 [Armor] Glintstone Scarab
+6191000 [Armor] Crimson Tear Scarab
+6191001 [Armor] Crimson Tear Scarab
+6192000 [Armor] Cerulean Tear Scarab
+6192001 [Armor] Cerulean Tear Scarab
+6193010 [Armor] Deathbed Dress
+6193011 [Armor] Deathbed Dress
+6193012 [Armor] Deathbed Dress - Heal
+6200000 [Armor] Rotten Duelist Helm
+6200030 [Armor] Rotten Duelist Greaves
+6200110 [Armor] Rotten Gravekeeper Cloak (Altered)
+6201000 [Armor] Mushroom Crown
+6201001 [Armor] Mushroom Crown
+6202000 [Armor] Black Dumpling
+6202001 [Armor] Black Dumpling
+6500010 [Armor] Leda's Armor
+6500011 [Armor] Leda's Armor (Cycled)
+6502000 [Armor] Pelt of Ralva
+6503000 [Armor] Thiollier's Mask
+6503001 [Armor] Thiollier's Garb
+6506000 [Armor] High Priest Hat
+6506001 [Armor] High Priest Hat (Cycled)
+6506210 [Armor] Finger Robe
+6507000 [Armor] Braided Cord Robe
+6508000 [Armor] Dancer's Armor Piece
+6511000 [Armor] Wise Man's Mask
+6511010 [Armor] Ansbach's Attire/Manchettes/Boots
+6516000 [Armor] Rakshasa Armor Piece
+6516001 [Armor] Rakshasa Armor Piece (Cycled)
+6518000 [Armor] Fire Knight Helm
+6518001 [Armor] Fire Knight Helm (Cycled)
+6518002 [Armor] Fire Knight Armor
+6518010 [Armor] Fire Knight Armor (Cycled)
+6518200 [Armor] Death Mask Helm
+6518201 [Armor] Death Mask Helm
+6518300 [Armor] Winged Serpent Helm
+6518400 [Armor] Salza's Hood
+6520000 [Armor] Death Knight Armor Piece
+6520001 [Armor] Death Knight Armor Piece (Cycled)
+6521000 [Armor] Curseblade Mask
+6521001 [Armor] Curseblade Mask (Cycled)
+6522000 [Armor] Messmer's Helm
+6522001 [Armor] Messmer's Helm
+6523000 [Armor] Gravebird Helm
+6523010 [Armor] Gravebird's Blackquill Armor
+6525000 [Armor] Horned Warrior Helm
+6525200 [Armor] Divine Beast Helm
+6525201 [Armor] Divine Beast Helm (Cycled)
+6525300 [Armor] Divine Bird Helm
+6525301 [Armor] Divine Bird Helm (Cycled)
+6525330 [Armor] Divine Bird Warrior Greaves
+6527200 [Armor] Circlet of Light
+6529000 [Armor] Divine Beast Head
+6530000 [Armor] St. Trina's Blossom
+6531000 [Armor] Crucible Hammer-Helm
+6532000 [Armor] Greatjar
+6533000 [Armor] Imp Head (Lion)
+20000100 Scadutree Fragment: 0
+20000101 Scadutree Fragment: 1
+20000102 Scadutree Fragment: 2
+20000103 Scadutree Fragment: 3
+20000104 Scadutree Fragment: 4
+20000105 Scadutree Fragment: 5
+20000106 Scadutree Fragment: 6
+20000107 Scadutree Fragment: 7
+20000108 Scadutree Fragment: 8
+20000109 Scadutree Fragment: 9
+20000110 Scadutree Fragment: 10
+20000111 Scadutree Fragment: 11
+20000112 Scadutree Fragment: 12
+20000113 Scadutree Fragment: 13
+20000114 Scadutree Fragment: 14
+20000115 Scadutree Fragment: 15
+20000116 Scadutree Fragment: 16
+20000117 Scadutree Fragment: 17
+20000118 Scadutree Fragment: 18
+20000119 Scadutree Fragment: 19
+20000120 Scadutree Fragment: 20
+20000200 Revered Spirit Ash: 0
+20000201 Revered Spirit Ash: 1
+20000202 Revered Spirit Ash: 2
+20000203 Revered Spirit Ash: 3
+20000204 Revered Spirit Ash: 4
+20000205 Revered Spirit Ash: 5
+20000206 Revered Spirit Ash: 6
+20000207 Revered Spirit Ash: 7
+20000208 Revered Spirit Ash: 8
+20000209 Revered Spirit Ash: 9
+20000210 Revered Spirit Ash: 10
+20001039 [Weapon] Thiollier's Hidden Needle
+20001900 [Weapon] Fist Weapon - VFX
+20007000 SOTE - Area Scaling: Gravesite Plain
+20007010 SOTE - Area Scaling: Belurat, Tower Settlement
+20007020 SOTE - Area Scaling: Ellac River
+20007030 SOTE - Area Scaling: Castle Ensis / Cerulean Coast
+20007040 SOTE - Area Scaling: Scadu Altus
+20007050 SOTE - Area Scaling: Rauh Base / Charo's Hidden Grave
+20007060 SOTE - Area Scaling: Shadow Keep / Stone Coffin Fissure
+20007070 SOTE - Area Scaling: Scadutree Base
+20007080 SOTE - Area Scaling: Specimen Storehouse / Recluses' River
+20007090 SOTE - Area Scaling: Scaduview / Ancient Ruins of Rauh
+20007100 SOTE - Area Scaling: Abyssal Woods / Hinterland
+20007110 SOTE - Area Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20007120 SOTE - Area Scaling:
+20007130 SOTE - Area Scaling:
+20007140 SOTE - Area Scaling:
+20007150 SOTE - Area Scaling:
+20007200 SOTE - Human-NPC Area Scaling: Gravesite Plain
+20007210 SOTE - Human-NPC Area Scaling: Belurat, Tower Settlement
+20007220 SOTE - Human-NPC Area Scaling: Ellac River
+20007230 SOTE - Human-NPC Area Scaling: Castle Ensis / Cerulean Coast
+20007240 SOTE - Human-NPC Area Scaling: Scadu Altus
+20007250 SOTE - Human-NPC Area Scaling: Rauh Base / Charo's Hidden Grave
+20007260 SOTE - Human-NPC Area Scaling: Shadow Keep / Stone Coffin Fissure
+20007270 SOTE - Human-NPC Area Scaling: Scadutree Base
+20007280 SOTE - Human-NPC Area Scaling: Specimen Storehouse / Recluses' River
+20007290 SOTE - Human-NPC Area Scaling: Scaduview / Ancient Ruins of Rauh
+20007300 SOTE - Human-NPC Area Scaling: Abyssal Woods / Hinterland
+20007310 SOTE - Human-NPC Area Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20007320 SOTE - Human-NPC Area Scaling:
+20007330 SOTE - Human-NPC Area Scaling:
+20007340 SOTE - Human-NPC Area Scaling:
+20007350 SOTE - Human-NPC Area Scaling:
+20007400 SOTE - NG+ Scaling: Gravesite Plain
+20007410 SOTE - NG+ Scaling: Belurat, Tower Settlement
+20007420 SOTE - NG+ Scaling: Ellac River
+20007430 SOTE - NG+ Scaling: Castle Ensis / Cerulean Coast
+20007440 SOTE - NG+ Scaling: Scadu Altus
+20007450 SOTE - NG+ Scaling: Rauh Base / Charo's Hidden Grave
+20007460 SOTE - NG+ Scaling: Shadow Keep / Stone Coffin Fissure
+20007470 SOTE - NG+ Scaling: Scadutree Base
+20007480 SOTE - NG+ Scaling: Specimen Storehouse / Recluses' River
+20007490 SOTE - NG+ Scaling: Scaduview / Ancient Ruins of Rauh
+20007500 SOTE - NG+ Scaling: Abyssal Woods / Hinterland
+20007510 SOTE - NG+ Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20007520 SOTE - NG+ Scaling:
+20007530 SOTE - NG+ Scaling:
+20007540 SOTE - NG+ Scaling:
+20007550 SOTE - NG+ Scaling:
+20007600 SOTE - Human-NPC NG+ Scaling: Gravesite Plain
+20007610 SOTE - Human-NPC NG+ Scaling: Belurat, Tower Settlement
+20007620 SOTE - Human-NPC NG+ Scaling: Ellac River
+20007630 SOTE - Human-NPC NG+ Scaling: Castle Ensis / Cerulean Coast
+20007640 SOTE - Human-NPC NG+ Scaling: Scadu Altus
+20007650 SOTE - Human-NPC NG+ Scaling: Rauh Base / Charo's Hidden Grave
+20007660 SOTE - Human-NPC NG+ Scaling: Shadow Keep / Stone Coffin Fissure
+20007670 SOTE - Human-NPC NG+ Scaling: Scadutree Base
+20007680 SOTE - Human-NPC NG+ Scaling: Specimen Storehouse / Recluses' River
+20007690 SOTE - Human-NPC NG+ Scaling: Scaduview / Ancient Ruins of Rauh
+20007700 SOTE - Human-NPC NG+ Scaling: Abyssal Woods / Hinterland
+20007710 SOTE - Human-NPC NG+ Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20007720 SOTE - Human-NPC NG+ Scaling:
+20007730 SOTE - Human-NPC NG+ Scaling:
+20007740 SOTE - Human-NPC NG+ Scaling:
+20007750 SOTE - Human-NPC NG+ Scaling:
+20008400 SOTE - DLC Completion NG+ Scaling: Gravesite Plain
+20008410 SOTE - DLC Completion NG+ Scaling: Belurat, Tower Settlement
+20008420 SOTE - DLC Completion NG+ Scaling: Ellac River
+20008430 SOTE - DLC Completion NG+ Scaling: Castle Ensis / Cerulean Coast
+20008440 SOTE - DLC Completion NG+ Scaling: Scadu Altus
+20008450 SOTE - DLC Completion NG+ Scaling: Rauh Base / Charo's Hidden Grave
+20008460 SOTE - DLC Completion NG+ Scaling: Shadow Keep / Stone Coffin Fissure
+20008470 SOTE - DLC Completion NG+ Scaling: Scadutree Base
+20008480 SOTE - DLC Completion NG+ Scaling: Specimen Storehouse / Recluses' River
+20008490 SOTE - DLC Completion NG+ Scaling: Scaduview / Ancient Ruins of Rauh
+20008500 SOTE - DLC Completion NG+ Scaling: Abyssal Woods / Hinterland
+20008510 SOTE - DLC Completion NG+ Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20008520 SOTE - DLC Completion NG+ Scaling:
+20008530 SOTE - DLC Completion NG+ Scaling:
+20008540 SOTE - DLC Completion NG+ Scaling:
+20008550 SOTE - DLC Completion NG+ Scaling:
+20008600 SOTE - Human-NPC DLC Completion NG+ Scaling: Gravesite Plain
+20008610 SOTE - Human-NPC DLC Completion NG+ Scaling: Belurat, Tower Settlement
+20008620 SOTE - Human-NPC DLC Completion NG+ Scaling: Ellac River
+20008630 SOTE - Human-NPC DLC Completion NG+ Scaling: Castle Ensis / Cerulean Coast
+20008640 SOTE - Human-NPC DLC Completion NG+ Scaling: Scadu Altus
+20008650 SOTE - Human-NPC DLC Completion NG+ Scaling: Rauh Base / Charo's Hidden Grave
+20008660 SOTE - Human-NPC DLC Completion NG+ Scaling: Shadow Keep / Stone Coffin Fissure
+20008670 SOTE - Human-NPC DLC Completion NG+ Scaling: Scadutree Base
+20008680 SOTE - Human-NPC DLC Completion NG+ Scaling: Specimen Storehouse / Recluses' River
+20008690 SOTE - Human-NPC DLC Completion NG+ Scaling: Scaduview / Ancient Ruins of Rauh
+20008700 SOTE - Human-NPC DLC Completion NG+ Scaling: Abyssal Woods / Hinterland
+20008710 SOTE - Human-NPC DLC Completion NG+ Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20008720 SOTE - Human-NPC DLC Completion NG+ Scaling:
+20008730 SOTE - Human-NPC DLC Completion NG+ Scaling:
+20008740 SOTE - Human-NPC DLC Completion NG+ Scaling:
+20008750 SOTE - Human-NPC DLC Completion NG+ Scaling:
+20011114 [DLC] Furnace Golem (Head Critical Damage)
+20018694 [Weapon] Carian Sorcery Sword
+20200000 [Spirit Summon] Curseblade Meera
+20200001 [Spirit Summon] Curseblade Meera +1
+20200002 [Spirit Summon] Curseblade Meera +2
+20200003 [Spirit Summon] Curseblade Meera +3
+20200004 [Spirit Summon] Curseblade Meera +4
+20200005 [Spirit Summon] Curseblade Meera +5
+20200006 [Spirit Summon] Curseblade Meera +6
+20200007 [Spirit Summon] Curseblade Meera +7
+20200008 [Spirit Summon] Curseblade Meera +8
+20200009 [Spirit Summon] Curseblade Meera +9
+20200010 [Spirit Summon] Curseblade Meera +10
+20201000 [Spirit Summon] Bloodfiend Hexer's Ashes
+20201001 [Spirit Summon] Bloodfiend Hexer's Ashes +1
+20201002 [Spirit Summon] Bloodfiend Hexer's Ashes +2
+20201003 [Spirit Summon] Bloodfiend Hexer's Ashes +3
+20201004 [Spirit Summon] Bloodfiend Hexer's Ashes +4
+20201005 [Spirit Summon] Bloodfiend Hexer's Ashes +5
+20201006 [Spirit Summon] Bloodfiend Hexer's Ashes +6
+20201007 [Spirit Summon] Bloodfiend Hexer's Ashes +7
+20201008 [Spirit Summon] Bloodfiend Hexer's Ashes +8
+20201009 [Spirit Summon] Bloodfiend Hexer's Ashes +9
+20201010 [Spirit Summon] Bloodfiend Hexer's Ashes +10
+20202000 [Spirit Summon] Gravebird Ashes
+20202001 [Spirit Summon] Gravebird Ashes +1
+20202002 [Spirit Summon] Gravebird Ashes +2
+20202003 [Spirit Summon] Gravebird Ashes +3
+20202004 [Spirit Summon] Gravebird Ashes +4
+20202005 [Spirit Summon] Gravebird Ashes +5
+20202006 [Spirit Summon] Gravebird Ashes +6
+20202007 [Spirit Summon] Gravebird Ashes +7
+20202008 [Spirit Summon] Gravebird Ashes +8
+20202009 [Spirit Summon] Gravebird Ashes +9
+20202010 [Spirit Summon] Gravebird Ashes +10
+20203000 [Spirit Summon] Fire Knight Hilde
+20203001 [Spirit Summon] Fire Knight Hilde +1
+20203002 [Spirit Summon] Fire Knight Hilde +2
+20203003 [Spirit Summon] Fire Knight Hilde +3
+20203004 [Spirit Summon] Fire Knight Hilde +4
+20203005 [Spirit Summon] Fire Knight Hilde +5
+20203006 [Spirit Summon] Fire Knight Hilde +6
+20203007 [Spirit Summon] Fire Knight Hilde +7
+20203008 [Spirit Summon] Fire Knight Hilde +8
+20203009 [Spirit Summon] Fire Knight Hilde +9
+20203010 [Spirit Summon] Fire Knight Hilde +10
+20204000 [Spirit Summon] Spider Scorpion Ashes
+20204001 [Spirit Summon] Spider Scorpion Ashes +1
+20204002 [Spirit Summon] Spider Scorpion Ashes +2
+20204003 [Spirit Summon] Spider Scorpion Ashes +3
+20204004 [Spirit Summon] Spider Scorpion Ashes +4
+20204005 [Spirit Summon] Spider Scorpion Ashes +5
+20204006 [Spirit Summon] Spider Scorpion Ashes +6
+20204007 [Spirit Summon] Spider Scorpion Ashes +7
+20204008 [Spirit Summon] Spider Scorpion Ashes +8
+20204009 [Spirit Summon] Spider Scorpion Ashes +9
+20204010 [Spirit Summon] Spider Scorpion Ashes +10
+20205000 [Spirit Summon] Inquisitor Ashes
+20205001 [Spirit Summon] Inquisitor Ashes +1
+20205002 [Spirit Summon] Inquisitor Ashes +2
+20205003 [Spirit Summon] Inquisitor Ashes +3
+20205004 [Spirit Summon] Inquisitor Ashes +4
+20205005 [Spirit Summon] Inquisitor Ashes +5
+20205006 [Spirit Summon] Inquisitor Ashes +6
+20205007 [Spirit Summon] Inquisitor Ashes +7
+20205008 [Spirit Summon] Inquisitor Ashes +8
+20205009 [Spirit Summon] Inquisitor Ashes +9
+20205010 [Spirit Summon] Inquisitor Ashes +10
+20206000 [Spirit Summon] Demi-Human Swordsman Yosh
+20206001 [Spirit Summon] Demi-Human Swordsman Yosh +1
+20206002 [Spirit Summon] Demi-Human Swordsman Yosh +2
+20206003 [Spirit Summon] Demi-Human Swordsman Yosh +3
+20206004 [Spirit Summon] Demi-Human Swordsman Yosh +4
+20206005 [Spirit Summon] Demi-Human Swordsman Yosh +5
+20206006 [Spirit Summon] Demi-Human Swordsman Yosh +6
+20206007 [Spirit Summon] Demi-Human Swordsman Yosh +7
+20206008 [Spirit Summon] Demi-Human Swordsman Yosh +8
+20206009 [Spirit Summon] Demi-Human Swordsman Yosh +9
+20206010 [Spirit Summon] Demi-Human Swordsman Yosh +10
+20207000 [Spirit Summon] Messmer Soldier Ashes
+20207001 [Spirit Summon] Messmer Soldier Ashes +1
+20207002 [Spirit Summon] Messmer Soldier Ashes +2
+20207003 [Spirit Summon] Messmer Soldier Ashes +3
+20207004 [Spirit Summon] Messmer Soldier Ashes +4
+20207005 [Spirit Summon] Messmer Soldier Ashes +5
+20207006 [Spirit Summon] Messmer Soldier Ashes +6
+20207007 [Spirit Summon] Messmer Soldier Ashes +7
+20207008 [Spirit Summon] Messmer Soldier Ashes +8
+20207009 [Spirit Summon] Messmer Soldier Ashes +9
+20207010 [Spirit Summon] Messmer Soldier Ashes +10
+20208000 [Spirit Summon] Black Knight Commander Andreas
+20208001 [Spirit Summon] Black Knight Commander Andreas +1
+20208002 [Spirit Summon] Black Knight Commander Andreas +2
+20208003 [Spirit Summon] Black Knight Commander Andreas +3
+20208004 [Spirit Summon] Black Knight Commander Andreas +4
+20208005 [Spirit Summon] Black Knight Commander Andreas +5
+20208006 [Spirit Summon] Black Knight Commander Andreas +6
+20208007 [Spirit Summon] Black Knight Commander Andreas +7
+20208008 [Spirit Summon] Black Knight Commander Andreas +8
+20208009 [Spirit Summon] Black Knight Commander Andreas +9
+20208010 [Spirit Summon] Black Knight Commander Andreas +10
+20209000 [Spirit Summon] Black Knight Captain Huw
+20209001 [Spirit Summon] Black Knight Captain Huw +1
+20209002 [Spirit Summon] Black Knight Captain Huw +2
+20209003 [Spirit Summon] Black Knight Captain Huw +3
+20209004 [Spirit Summon] Black Knight Captain Huw +4
+20209005 [Spirit Summon] Black Knight Captain Huw +5
+20209006 [Spirit Summon] Black Knight Captain Huw +6
+20209007 [Spirit Summon] Black Knight Captain Huw +7
+20209008 [Spirit Summon] Black Knight Captain Huw +8
+20209009 [Spirit Summon] Black Knight Captain Huw +9
+20209010 [Spirit Summon] Black Knight Captain Huw +10
+20210000 [Spirit Summon] Bigmouth Imp Ashes
+20210001 [Spirit Summon] Bigmouth Imp Ashes +1
+20210002 [Spirit Summon] Bigmouth Imp Ashes +2
+20210003 [Spirit Summon] Bigmouth Imp Ashes +3
+20210004 [Spirit Summon] Bigmouth Imp Ashes +4
+20210005 [Spirit Summon] Bigmouth Imp Ashes +5
+20210006 [Spirit Summon] Bigmouth Imp Ashes +6
+20210007 [Spirit Summon] Bigmouth Imp Ashes +7
+20210008 [Spirit Summon] Bigmouth Imp Ashes +8
+20210009 [Spirit Summon] Bigmouth Imp Ashes +9
+20210010 [Spirit Summon] Bigmouth Imp Ashes +10
+20211000 [Spirit Summon] Man-Fly Ashes
+20211001 [Spirit Summon] Man-Fly Ashes +1
+20211002 [Spirit Summon] Man-Fly Ashes +2
+20211003 [Spirit Summon] Man-Fly Ashes +3
+20211004 [Spirit Summon] Man-Fly Ashes +4
+20211005 [Spirit Summon] Man-Fly Ashes +5
+20211006 [Spirit Summon] Man-Fly Ashes +6
+20211007 [Spirit Summon] Man-Fly Ashes +7
+20211008 [Spirit Summon] Man-Fly Ashes +8
+20211009 [Spirit Summon] Man-Fly Ashes +9
+20211010 [Spirit Summon] Man-Fly Ashes +10
+20212000 [Spirit Summon] Taylew the Golem Smith
+20212001 [Spirit Summon] Taylew the Golem Smith +1
+20212002 [Spirit Summon] Taylew the Golem Smith +2
+20212003 [Spirit Summon] Taylew the Golem Smith +3
+20212004 [Spirit Summon] Taylew the Golem Smith +4
+20212005 [Spirit Summon] Taylew the Golem Smith +5
+20212006 [Spirit Summon] Taylew the Golem Smith +6
+20212007 [Spirit Summon] Taylew the Golem Smith +7
+20212008 [Spirit Summon] Taylew the Golem Smith +8
+20212009 [Spirit Summon] Taylew the Golem Smith +9
+20212010 [Spirit Summon] Taylew the Golem Smith +10
+20213000 [Spirit Summon] Divine Bird Warrior Ornis
+20213001 [Spirit Summon] Divine Bird Warrior Ornis +1
+20213002 [Spirit Summon] Divine Bird Warrior Ornis +2
+20213003 [Spirit Summon] Divine Bird Warrior Ornis +3
+20213004 [Spirit Summon] Divine Bird Warrior Ornis +4
+20213005 [Spirit Summon] Divine Bird Warrior Ornis +5
+20213006 [Spirit Summon] Divine Bird Warrior Ornis +6
+20213007 [Spirit Summon] Divine Bird Warrior Ornis +7
+20213008 [Spirit Summon] Divine Bird Warrior Ornis +8
+20213009 [Spirit Summon] Divine Bird Warrior Ornis +9
+20213010 [Spirit Summon] Divine Bird Warrior Ornis +10
+20214000 [Spirit Summon] Horned Warrior Ashes
+20214001 [Spirit Summon] Horned Warrior Ashes +1
+20214002 [Spirit Summon] Horned Warrior Ashes +2
+20214003 [Spirit Summon] Horned Warrior Ashes +3
+20214004 [Spirit Summon] Horned Warrior Ashes +4
+20214005 [Spirit Summon] Horned Warrior Ashes +5
+20214006 [Spirit Summon] Horned Warrior Ashes +6
+20214007 [Spirit Summon] Horned Warrior Ashes +7
+20214008 [Spirit Summon] Horned Warrior Ashes +8
+20214009 [Spirit Summon] Horned Warrior Ashes +9
+20214010 [Spirit Summon] Horned Warrior Ashes +10
+20215000 [Spirit Summon] Ancient Dragon Florissax
+20215001 [Spirit Summon] Ancient Dragon Florissax +1
+20215002 [Spirit Summon] Ancient Dragon Florissax +2
+20215003 [Spirit Summon] Ancient Dragon Florissax +3
+20215004 [Spirit Summon] Ancient Dragon Florissax +4
+20215005 [Spirit Summon] Ancient Dragon Florissax +5
+20215006 [Spirit Summon] Ancient Dragon Florissax +6
+20215007 [Spirit Summon] Ancient Dragon Florissax +7
+20215008 [Spirit Summon] Ancient Dragon Florissax +8
+20215009 [Spirit Summon] Ancient Dragon Florissax +9
+20215010 [Spirit Summon] Ancient Dragon Florissax +10
+20217000 [Spirit Summon] Fingercreeper Ashes
+20217001 [Spirit Summon] Fingercreeper Ashes +1
+20217002 [Spirit Summon] Fingercreeper Ashes +2
+20217003 [Spirit Summon] Fingercreeper Ashes +3
+20217004 [Spirit Summon] Fingercreeper Ashes +4
+20217005 [Spirit Summon] Fingercreeper Ashes +5
+20217006 [Spirit Summon] Fingercreeper Ashes +6
+20217007 [Spirit Summon] Fingercreeper Ashes +7
+20217008 [Spirit Summon] Fingercreeper Ashes +8
+20217009 [Spirit Summon] Fingercreeper Ashes +9
+20217010 [Spirit Summon] Fingercreeper Ashes +10
+20218000 [Spirit Summon] Fire Knight Queelign
+20218001 [Spirit Summon] Fire Knight Queelign +1
+20218002 [Spirit Summon] Fire Knight Queelign +2
+20218003 [Spirit Summon] Fire Knight Queelign +3
+20218004 [Spirit Summon] Fire Knight Queelign +4
+20218005 [Spirit Summon] Fire Knight Queelign +5
+20218006 [Spirit Summon] Fire Knight Queelign +6
+20218007 [Spirit Summon] Fire Knight Queelign +7
+20218008 [Spirit Summon] Fire Knight Queelign +8
+20218009 [Spirit Summon] Fire Knight Queelign +9
+20218010 [Spirit Summon] Fire Knight Queelign +10
+20219000 [Spirit Summon] Swordhand of Night Jolan
+20219001 [Spirit Summon] Swordhand of Night Jolan +1
+20219002 [Spirit Summon] Swordhand of Night Jolan +2
+20219003 [Spirit Summon] Swordhand of Night Jolan +3
+20219004 [Spirit Summon] Swordhand of Night Jolan +4
+20219005 [Spirit Summon] Swordhand of Night Jolan +5
+20219006 [Spirit Summon] Swordhand of Night Jolan +6
+20219007 [Spirit Summon] Swordhand of Night Jolan +7
+20219008 [Spirit Summon] Swordhand of Night Jolan +8
+20219009 [Spirit Summon] Swordhand of Night Jolan +9
+20219010 [Spirit Summon] Swordhand of Night Jolan +10
+20220000 [Spirit Summon] Jolan and Anna
+20220001 [Spirit Summon] Jolan and Anna +1
+20220002 [Spirit Summon] Jolan and Anna +2
+20220003 [Spirit Summon] Jolan and Anna +3
+20220004 [Spirit Summon] Jolan and Anna +4
+20220005 [Spirit Summon] Jolan and Anna +5
+20220006 [Spirit Summon] Jolan and Anna +6
+20220007 [Spirit Summon] Jolan and Anna +7
+20220008 [Spirit Summon] Jolan and Anna +8
+20220009 [Spirit Summon] Jolan and Anna +9
+20220010 [Spirit Summon] Jolan and Anna +10
+20297030 [Spirit Summon] Nomad: Modifiers
+20297040 [Spirit Summon] Putrid Corpse: Modifiers
+20297050 [Spirit Summon] Skeletal Militiaman: Modifiers
+20297060 [Spirit Summon] Skeletal Bandit: Modifiers
+20297070 [Spirit Summon] Albinauric Ashes: Modifiers
+20297080 [Spirit Summon] Winged Misbegotten: Modifiers
+20297090 [Spirit Summon] Demi-Human (5): Modifiers
+20297100 [Spirit Summon] Clayman: Modifiers
+20297110 [Spirit Summon] Oracle Envoy: Modifiers
+20297120 [Spirit Summon] Man-Fly (3): Modifiers
+20297130 [Spirit Summon] Lone Wolf: Modifiers
+20297140 [Spirit Summon] Rotten Dog: Modifiers
+20297150 [Spirit Summon] Giant Rat: Modifiers
+20297160 [Spirit Summon] Warhawk: Modifiers
+20297170 [Spirit Summon] Land Squirt: Modifiers
+20297171 [Spirit Summon] Land Squirt
+20297172 [Spirit Summon] Land Squirt
+20297180 [Spirit Summon] Spirit Jellyfish: Modifiers
+20297190 [Spirit Summon] Miranda Sprout: Modifiers
+20297200 [Spirit Summon] Spider Scorpion: Modifiers
+20297209 [Spirit Summon] Spider Scorpion
+20297210 [Spirit Summon] Fingercreeper: Modifiers
+20297220 [Spirit Summon] Fanged Imps: Modifiers
+20297230 [Spirit Summon] Bigmouth Imp: Modifiers
+20297240 [Spirit Summon] Gravebird: Modifiers
+20297250 [Spirit Summon] Soldjars of Fortune: Modifiers
+20297260 [Spirit Summon] Fallen Hawks Greatshield Soldier: Modifiers
+20297270 [Spirit Summon] Fallen Hawks Archer: Modifiers
+20297280 [Spirit Summon] Page: Modifiers
+20297290 [Spirit Summon] Vulgar Militia: Modifiers
+20297300 [Spirit Summon] Marionette Soldier: Modifiers
+20297310 [Spirit Summon] Avionette Soldier: Modifiers
+20297320 [Spirit Summon] Kaiden Sellsword: Modifiers
+20297330 [Spirit Summon] Mad Pumpkin Head: Modifiers
+20297340 [Spirit Summon] Fire Monk: Modifiers
+20297350 [Spirit Summon] Ancestral Follower: Modifiers
+20297360 [Spirit Summon] Horned Warrior: Modifiers
+20297370 [Spirit Summon] Azula Beastman: Modifiers
+20297380 [Spirit Summon] Man-Serpent: Modifiers
+20297390 [Spirit Summon] Crystalian: Modifiers
+20297400 [Spirit Summon] Kindred of Rot: Modifiers
+20297410 [Spirit Summon] Bloodfiend Hexer: Modifiers
+20297419 [Spirit Summon] Bloodfiend Hexer: Modifiers
+20297420 [Spirit Summon] Glintstone Sorcerer Scholar: Modifiers
+20297430 [Spirit Summon] Twinsage Sorcerer: Modifiers
+20297440 [Spirit Summon] Inquisitor: Modifiers
+20297450 [Spirit Summon] Godrick Soldier: Modifiers
+20297460 [Spirit Summon] Raya Lucaria Soldier (3): Modifiers
+20297470 [Spirit Summon] Leyndell Soldier: Modifiers
+20297480 [Spirit Summon] Radahn Soldier (2): Modifiers
+20297490 [Spirit Summon] Haligtree Foot Soldier (2): Modifiers
+20297500 [Spirit Summon] Mausoleum Soldier (3): Modifiers
+20297510 [Spirit Summon] Messmer Soldier (2): Modifiers
+20297520 [Spirit Summon] Stormhawk: Modifiers
+20297530 [Spirit Summon] Banished Knight Oleg: Modifiers
+20297540 [Spirit Summon] Banished Knight Engvall: Modifiers
+20297550 [Spirit Summon] Bloodhound Knight Floh: Modifiers
+20297560 [Spirit Summon] Black Knight Captain Huw: Modifiers
+20297570 [Spirit Summon] Black Knight Commander: Modifiers
+20297580 [Spirit Summon] Fire Knight Hilde: Modifiers
+20297590 [Spirit Summon] Fire Knight Queelign: Modifiers
+20297600 [Spirit Summon] Swordhand of Night Jolan: Modifiers
+20297610 [Spirit Summon] Jolan and Anna: Modifiers
+20297620 [Spirit Summon] Battlemage Hugues: Modifiers
+20297630 [Spirit Summon] Latenna the Albinauric: Modifiers
+20297640 [Spirit Summon] Perfumer Tricia: Modifiers
+20297650 [Spirit Summon] Depraved Perfumer: Modifiers
+20297660 [Spirit Summon] Omenkiller: Modifiers
+20297670 [Spirit Summon] Blackflame Monk: Modifiers
+20297680 [Spirit Summon] Curseblade Meera: Modifiers
+20297690 [Spirit Summon] Demi-Human Swordsman Yosh: Modifiers
+20297700 [Spirit Summon] Ancient Dragon Knight Kristoff: Modifiers
+20297710 [Spirit Summon] Redmane Knight Ogha: Modifiers
+20297720 [Spirit Summon] Lhutel the Headless: Modifiers
+20297730 [Spirit Summon] Cleanrot Knight Finlay: Modifiers
+20297740 [Spirit Summon] Black Knife Tiche: Modifiers
+20297750 [Spirit Summon] Divine Bird Warrior Ornis: Modifiers
+20297760 [Spirit Summon] Golem Smith: Modifiers
+20297770 [Spirit Summon] Ancient Dragon Florissax: Modifiers
+20297780 [Spirit Summon] Mimic Tear: Modifiers
+20297790 [Spirit Summon] Finger Maiden Therolina Puppet: Modifiers
+20297800 [Spirit Summon] Dolores the Sleeping Arrow: Modifiers
+20297810 [Spirit Summon] Jarwight Puppet: Modifiers
+20297820 [Spirit Summon] Nepheli Loux Puppet: Modifiers
+20297830 [Spirit Summon] Dung Eater Puppet: Modifiers
+20297840 [Spirit Summon] Nightmaiden & Swordstress: Modifiers
+20370000 [Talisman] Crimson Amber Medallion +3
+20370100 [Talisman] Cerulean Amber Medallion +3
+20370200 [Talisman] Viridian Amber Medallion +3
+20370300 [Talisman] Two-Headed Turtle Talisman
+20370400 [Talisman] Stalwart Horn Charm +2
+20370500 [Talisman] Immunizing Horn Charm +2
+20370600 [Talisman] Clarifying Horn Charm +2
+20370800 [Talisman] Mottled Necklace +2
+20370900 [Talisman] Spelldrake Talisman +3
+20371000 [Talisman] Flamedrake Talisman +3
+20371100 [Talisman] Boltdrake Talisman +3
+20371200 [Talisman] Golden Braid
+20371300 [Talisman] Pearldrake Talisman +3
+20371400 [Talisman] Crimson Seed Talisman +1
+20371500 [Talisman] Cerulean Seed Talisman +1
+20380000 [Talisman] Blessed Blue Dew Talisman
+20380100 [Talisman] Fine Crucible Feather Talisman
+20380200 [Talisman] Outer God Heirloom
+20380300 [Talisman] Shattered Stone Talisman
+20380400 [Talisman] Two-Handed Sword Talisman
+20380500 [Talisman] Crusade Insignia
+20380501 [Talisman] Crusade Insignia (On Enemy Kill)
+20380600 [Talisman] Aged One's Exultation
+20380601 [Talisman] Aged One's Exultation (On Enemy Kill)
+20380700 [Talisman] Arrow's Soaring Sting Talisman
+20380701 [Talisman] Arrow's Soaring Sting Talisman (On Enemy Kill)
+20380900 [Talisman] Pearl Shield Talisman
+20380901 [Talisman] Pearl Shield Talisman (Cycled)
+20380902 [Talisman] Pearl Shield Talisman (Cycled)
+20381000 [Talisman] Dried Bouquet
+20381001 [Talisman] Dried Bouquet
+20381100 [Talisman] Smithing Talisman
+20381200 [Talisman] Ailment Talisman: Setup Effects
+20381201 [Talisman] Ailment Talisman: Setup Poison Resistance Boost
+20381202 [Talisman] Ailment Talisman: Setup Scarlet Rot Resistance Boost
+20381203 [Talisman] Ailment Talisman: Setup Blood Loss Resistance Boost
+20381204 [Talisman] Ailment Talisman: Setup Frostbite Resistance Boost
+20381205 [Talisman] Ailment Talisman: Setup Sleep Resistance Boost
+20381206 [Talisman] Ailment Talisman: Setup Madness Resistance Boost
+20381207 [Talisman] Ailment Talisman
+20381211 [Talisman] Ailment Talisman: Monitor Poison Application
+20381212 [Talisman] Ailment Talisman: Monitor Scarlet Rot Application
+20381213 [Talisman] Ailment Talisman: Monitor Blood Loss Application
+20381214 [Talisman] Ailment Talisman: Monitor Frostbite Application
+20381215 [Talisman] Ailment Talisman: Monitor Sleep Application
+20381216 [Talisman] Ailment Talisman: Monitor Madness Application
+20381221 [Talisman] Ailment Talisman: Apply on Poison
+20381222 [Talisman] Ailment Talisman: Apply on Scarlet Rot
+20381223 [Talisman] Ailment Talisman: Apply on Blood Loss
+20381224 [Talisman] Ailment Talisman: Apply on Frostbite
+20381225 [Talisman] Ailment Talisman: Apply on Sleep
+20381226 [Talisman] Ailment Talisman: Apply on Madness
+20381231 [Talisman] Ailment Talisman: Poison Resistance Boost
+20381232 [Talisman] Ailment Talisman: Scarlet Rot Resistance Boost
+20381233 [Talisman] Ailment Talisman: Blood Loss Resistance Boost
+20381234 [Talisman] Ailment Talisman: Frostbite Resistance Boost
+20381235 [Talisman] Ailment Talisman: Sleep Resistance Boost
+20381236 [Talisman] Ailment Talisman: Madness Resistance Boost
+20381241 [Talisman] Ailment Talisman: Poison Tracker
+20381242 [Talisman] Ailment Talisman: Scarlet Rot Tracker
+20381243 [Talisman] Ailment Talisman: Blood Loss Tracker
+20381244 [Talisman] Ailment Talisman: Frostbite Tracker
+20381245 [Talisman] Ailment Talisman: Sleep Tracker
+20381246 [Talisman] Ailment Talisman: Madness Tracker
+20381251 [Talisman] Ailment Talisman
+20381252 [Talisman] Ailment Talisman
+20381253 [Talisman] Ailment Talisman
+20381254 [Talisman] Ailment Talisman
+20381255 [Talisman] Ailment Talisman
+20381256 [Talisman] Ailment Talisman
+20381261 [Talisman] Ailment Talisman: Reduce Poison Aux
+20381262 [Talisman] Ailment Talisman: Reduce Scarlet Rot Aux
+20381263 [Talisman] Ailment Talisman: Reduce Blood Loss Aux
+20381264 [Talisman] Ailment Talisman: Reduce Frostbite Aux
+20381265 [Talisman] Ailment Talisman: Reduce Sleep Reduce
+20381266 [Talisman] Ailment Talisman: Reduce Madness Aux
+20381271 [Talisman] Ailment Talisman: Setup Poison Reduction
+20381272 [Talisman] Ailment Talisman: Setup Scarlet Rot Reduction
+20381273 [Talisman] Ailment Talisman: Setup Blood Loss Reduction
+20381274 [Talisman] Ailment Talisman: Setup Frostbite Reduction
+20381275 [Talisman] Ailment Talisman: Setup Sleep Reduction
+20381276 [Talisman] Ailment Talisman: Setup Madness Reduction
+20381281 [Talisman] Ailment Talisman: Poison Reduction Duration
+20381282 [Talisman] Ailment Talisman: Scarlet Rot Reduction Duration
+20381283 [Talisman] Ailment Talisman: Blood Loss Reduction Duration
+20381284 [Talisman] Ailment Talisman: Frostbite Reduction Duration
+20381285 [Talisman] Ailment Talisman: Sleep Reduction Duration
+20381286 [Talisman] Ailment Talisman: Madness Reduction Duration
+20381300 [Talisman] Retaliatory Crossed-Tree
+20381400 [Talisman] Lacerating Crossed-Tree
+20381600 [Talisman] St. Trina's Smile
+20381601 [Talisman] St. Trina's Smile
+20381700 [Talisman] Talisman of the Dread
+20381800 [Talisman] Enraged Divine Beast
+20381900 [Talisman] Beloved Stardust
+20381901 [Talisman] Beloved Stardust
+20382000 [Talisman] Talisman of Lord's Bestowal
+20382003 [Talisman] Talisman of Lord's Bestowal
+20382004 [Talisman] Talisman of Lord's Bestowal
+20382010 [Talisman] Talisman of Lord's Bestowal
+20382011 [Talisman] Talisman of Lord's Bestowal
+20382015 [Talisman] Talisman of Lord's Bestowal
+20382016 [Talisman] Talisman of Lord's Bestowal
+20382200 [Talisman] Rellana's Cameo
+20382201 [Talisman] Rellana's Cameo
+20382202 [Talisman] Rellana's Cameo
+20382203 [Talisman] Rellana's Cameo
+20382204 [Talisman] Rellana's Cameo
+20382205 [Talisman] Rellana's Cameo
+20382206 [Talisman] Rellana's Cameo
+20382300 [Talisman] Blade of Mercy
+20382301 [Talisman] Blade of Mercy: Critical Attack Check
+20382302 [Talisman] Blade of Mercy: Critical Attack Damage Boost
+20382400 [Talisman] Talisman of All Crucibles
+20382401 [Talisman] Talisman of All Crucibles
+20382402 [Talisman] Talisman of All Crucibles: Absorption Boost during Critical Hit
+20382403 [Talisman] Talisman of All Crucibles: Reduce Headshot Damage
+20382404 [Talisman] Talisman of All Crucibles: Extend Roll Invincibility + Reduce Absorptions
+20382405 [Talisman] Fine Crucible Feather Talisman (Cycled)
+20383000 [Talisman] Companion Jar: Boost Attack for Hefty Pots
+20500330 [Item] Hefty Fetid Pot: Apply Poison
+20500331 [Item] Hefty Fetid Pot: Apply Poison on User
+20500360 [Item] Hefty Freezing Pot: Apply Frostbite
+20500370 [Item] Hefty Poison Pot: Apply Poison
+20500380 [Item] Hefty Oil Pot: Apply Oil
+20500620 [Item] Hefty Frenzied Flame Pot: Apply Madness
+20500670 [Item] Hefty Rot Pot: Apply Scarlet Rot
+20500680 [Item] Hefty Furnace Pot
+20500681 [Item] Hefty Fire Pot
+20500690 [Item] Hefty Red Lightning Pot
+20500691 [Item] Hefty Red Lightning Pot (Chained)
+20500700 [Item] Red Lightning Pot
+20500701 [Item] Red Lightning Pot (Chained)
+20500710 [Item] Frenzied Flame Pot: Apply Madness
+20500740 [Item] Eternal Sleep Pot: Apply Sleep
+20500800 [Item] Spirit Raisin
+20500801 [Item] Spirit Raisin: Remove Stagger
+20500900 [Item] Blessing of Marika: Setup
+20500901 [Item] Blessing of Marika: HP Gain
+20500902 [Item] Blessing of Marika: Remove Blood Loss Buildup
+20500903 [Item] Blessing of Marika: Remove Sleep Buildup
+20500904 [Item] Blessing of Marika: Remove Poison Buildup
+20500905 [Item] Blessing of Marika: Remove Madness Buildup
+20500906 [Item] Blessing of Marika: Remove Scarlet Rot Buildup
+20500907 [Item] Blessing of Marika: Remove Frostbite Buildup
+20500908 [Item] Blessing of Marika: Remove Death Blight Buildup
+20500910 [Item] Lulling Branch: Setup + FP Gain
+20500911 [Item] Lulling Branch: Sleep Inflict
+20500912 [Item] Blessing of Marika: Clear Blood Loss
+20500913 [Item] Blessing of Marika: Clear Sleep
+20500914 [Item] Blessing of Marika: Clear Poison
+20500915 [Item] Blessing of Marika: Clear Madness
+20500916 [Item] Blessing of Marika: Clear Scarlet Rot
+20500917 [Item] Blessing of Marika: Clear Frostbite
+20500918 [Item] Blessing of Marika: Clear Death Blight
+20501100 [Item] Dragon Communion Flesh: Setup + Stat Boost
+20501101 [Item] Dragon Communion Flesh: HP Loss
+20501102 [Item] Dragon Communion Flesh
+20501103 [Item] Dragon Communion Flesh
+20501105 [Item] Dragonscale Flesh: Setup + Stat Boost
+20501106 [Item] Dragonscale Flesh: HP Loss
+20501110 [Item] Fingerprint Nostrum: Setup + Stat Boost
+20501111 [Item] Fingerprint Nostrum: HP Loss
+20501112 [Item] Fingerprint Nostrum
+20501120 [Item] Spellproof Pickled Liver: Magic Absorption Boost
+20501130 [Item] Fireproof Pickled Liver: Fire Absorption Boost
+20501140 [Item] Lightningproof Pickled Liver: Lightning Absorption Boost
+20501150 [Item] Holyproof Pickled Liver: Holy Absorption Boost
+20501160 [Item] Opaline Pickled Liver: Elemental Absorption Boost
+20501170 [Item] Well-Pickled Turtle Neck: Stamina Recovery
+20501200 [Item] Scorpion Stew: Setup
+20501201 [Item] Scorpion Stew: Physical Absorption Boost
+20501202 [Item] Scorpion Stew: HP Gain
+20501205 [Item] Gourmet Scorpion Stew: Setup
+20501206 [Item] Gourmet Scorpion Stew: Physical Absorption Boost
+20501207 [Item] Gourmet Scorpion Stew: HP Gain
+20501210 [Item] Sacred Bloody Flesh: Setup
+20501211 [Item] Sacred Bloody Flesh: Check for Blood Loss
+20501212 [Item] Sacred Bloody Flesh: Damage Boost on Blood Loss
+20501213 [Item] Sacred Bloody Flesh: Effect Category
+20501220 [Item] Silver Horn Tender: Item Discovery Modifier
+20501230 [Item] Golden Horn Tender: Rune Gain Modifier
+20501400 [Item] Messmerfire Grease - Right: Application
+20501401 [Item] Drawstring Messmerfire Grease - Right: Application
+20501402 [Item] Messmerfire Grease - Left: Application
+20501403 [Item] Drawstring Messmerfire Grease - Left: Application
+20501410 [Item] Dragonbolt Grease - Right: Application
+20501411 [Item] Drawstring Dragonbolt Grease - Right: Application
+20501412 [Item] Dragonbolt Grease - Left: Application
+20501413 [Item] Drawstring Dragonbolt Grease - Left: Application
+20501420 [Item] Royal Magic Grease - Right: Application
+20501421 [Item] Drawstring Royal Magic Grease - Right: Application
+20501422 [Item] Royal Magic Grease - Left: Application
+20501423 [Item] Drawstring Royal Magic Grease - Left: Application
+20501430 [Item] Golden Grease - Right: Application
+20501431 [Item] Drawstring Golden Grease - Right: Application
+20501432 [Item] Golden Grease - Left: Application
+20501433 [Item] Drawstring Golden Grease - Left: Application
+20501480 [Item] Dragon Communion Grease - Right: Application
+20501481 [Item] Dragon Communion Grease - Left: Application
+20501601 [Item] Festive Grease - Right: Accumulator Check
+20501602 [Item] Festive Grease - Right: Accumulator Clear
+20501603 [Item] Festive Grease - Right: Rune Gain
+20501611 [Item] Festive Grease - Left: Accumulator Check
+20501612 [Item] Festive Grease - Left: Accumulator Clear
+20501613 [Item] Festive Grease - Left: Rune Gain
+20501620 [Item] Festive Grease - Right: Application
+20501622 [Item] Festive Grease - Left: Application
+20502010 [Item] Rock Heart: Block Priestess Heart
+20502011 [Item] Rock Heart: Block Lamenter's Mask
+20502012 [Item] Rock Heart: Apply Form
+20502015 [Item] Rock Heart: Attack Boost
+20502020 [Item] Priestess Heart: Block Rock Heart
+20502021 [Item] Priestess Heart: Block Lamenter's Mask
+20502022 [Item] Priestess Heart: Apply Form
+20502025 [Item] Priestess Heart: Attack Boost
+20502030 [Item] Lamenter's Mask: Block Rock Heart
+20502031 [Item] Lamenter's Mask: Block Priestess Heart
+20502035 [Item] Lamenter's Mask: Behavior (Bullet)
+20502100 [Item] Ancient Dragon's Blessing
+20502101 [Item] Ancient Dragon's Blessing: Body Effect
+20502102 [Item] Ancient Dragon's Blessing: Left-hand Effect
+20502130 [Item] Iris of Occultation: Rune Arc Effect
+20502900 [Item] Remembrance of the Wild Boar Rider: Rune Gain
+20502901 [Item] Remembrance of the Impaler: Rune Gain
+20502902 [Item] Remembrance of the Shadow Sunflower: Rune Gain
+20502903 [Item] Remembrance of the Twin Moon Knight: Rune Gain
+20502904 [Item] Remembrance of the Saint of the Bud: Rune Gain
+20502905 [Item] Remembrance of the Dancing Lion: Rune Gain
+20502907 [Item] Remembrance of a God and a Lord: Rune Gain
+20502908 [Item] Remembrance of the Lord of Frenzied Flame: Rune Gain
+20502909 [Item] Remembrance of the Mother of Fingers: Rune Gain
+20502910 [Item] Remembrance of Putrescence: Rune Gain
+20502950 [Item] Leda's Rune: Rune Gain
+20502951 [Item] Broken Rune: Rune Gain
+20502952 [Item] Shadow Realm Rune [1]: Rune Gain
+20502953 [Item] Shadow Realm Rune [2]: Rune Gain
+20502954 [Item] Shadow Realm Rune [3]: Rune Gain
+20502955 [Item] Shadow Realm Rune [4]: Rune Gain
+20502956 [Item] Shadow Realm Rune [5]: Rune Gain
+20502957 [Item] Shadow Realm Rune [6]: Rune Gain
+20502958 [Item] Shadow Realm Rune [7]: Rune Gain
+20502959 [Item] Rune of an Unsung Hero: Rune Gain
+20502960 [Item] Marika's Rune: Rune Gain
+20503170 [Item] Golden Vow: Damage / Absorption Boost
+20503171 [Item] Golden Vow
+20503310 [Item] Sunwarmth Stone: HP Gain
+20503350 [Item] Charming Branch: Change Team Type
+20511010 [Tear] Crimsonburst Dried Tear: Setup
+20511011 [Tear] Crimsonburst Dried Tear: Behavior
+20511012 [Tear] Crimsonburst Dried Tear: HP Gain
+20511020 [Tear] Crimson-Sapping Cracked Tear: Setup
+20511021 [Tear] Crimson-Sapping Cracked Tear: Accumulator Check
+20511022 [Tear] Crimson-Sapping Cracked Tear: Accumulator Clear
+20511023 [Tear] Crimson-Sapping Cracked Tear: HP Gain
+20511030 [Tear] Cerulean-Sapping Cracked Tear: Setup
+20511031 [Tear] Cerulean-Sapping Cracked Tear: Accumulator Check
+20511032 [Tear] Cerulean-Sapping Cracked Tear: Accumulator Clear
+20511033 [Tear] Cerulean-Sapping Cracked Tear: FP Gain
+20511040 [Tear] Oil-Soaked Tear: Setup
+20511041 [Tear] Oil-Soaked Tear: Behavior
+20511042 [Tear] Oil-Soaked Tear: Oil Effect
+20511050 [Tear] Bloodsucking Cracked Tear: Damage Boost
+20511051 [Tear] Bloodsucking Cracked Tear: HP Loss
+20511060 [Tear] Glovewort Crystal Tear: Setup
+20511061 [Tear] Glovewort Crystal Tear: Spirit Summon Damage Boost
+21430000 [Sorcery] Miriam's Vanishing: Enemy Sight Reduction
+21490000 [Sorcery] Mantle of Thorns: Damage on Roll
+21490001 [Sorcery] Mantle of Thorns: VFX
+21490002 [Sorcery] Mantle of Thorns: HP Loss
+21490003 [Sorcery] Mantle of Thorns: Apply Blood Loss
+21491000 [Sorcery] Impenetrable Thorns: HP Loss
+21491001 [Sorcery] Impenetrable Thorns: Apply Blood Loss
+21491010 [Sorcery] Impenetrable Thorns: Apply Blood Loss
+21500000 [Sorcery] Rings of Spectral Light: Apply Frostbite
+21500001 [Sorcery] Rings of Spectral Light: Apply Frostbite
+21620000 [Sorcery] Vortex of Putrescence: Apply Frostbite
+21621000 [Sorcery] Mass of Putrescence: Apply Frostbite
+21621001 [Sorcery] Mass of Putrescence: Apply Frostbite
+21621002 [Sorcery] Mass of Putrescence: Apply Frostbite
+21621003 [Sorcery] Mass of Putrescence: Apply Frostbite
+21630000 [Incantation] Furious Blade of Ansbach: Attack 1
+21630001 [Incantation] Furious Blade of Ansbach: Attack 1 - Apply Blood Loss
+21630002 [Incantation] Furious Blade of Ansbach: Attack 2
+21630003 [Incantation] Furious Blade of Ansbach: Attack 2 - Apply Blood Loss
+21630010 [Incantation] Furious Blade of Ansbach: Attack 3
+21630011 [Incantation] Furious Blade of Ansbach: Attack 3 - Apply Blood Loss
+21630012 [Incantation] Furious Blade of Ansbach: Attack 4
+21630013 [Incantation] Furious Blade of Ansbach: Attack 4 - Apply Blood Loss
+21640000 [Incantation] Heal from Afar: HP Gain
+21640001 [Incantation] Heal from Afar: HP Gain for Allies
+21667000 [Incantation] Minor Erdtree: HP Gain
+21691000 [Incantation] Dragonbolt of Florissax: Setup
+21691001 [Incantation] Dragonbolt of Florissax: Body Effect - Absorption Boost
+21691002 [Incantation] Dragonbolt of Florissax: Left-hand Effect - Absorption Boost
+21692000 [Incantation] Electrocharge: Setup
+21692001 [Incantation] Electrocharge: Behavior (Bullet)
+21692002 [Incantation] Electrocharge:
+21692010 [Incantation] Electrocharge: Setup
+21692011 [Incantation] Electrocharge: Behavior (Bullet)
+21692012 [Incantation] Electrocharge
+21702000 [Incantation] Ghostflame Breath: Apply Frostbite
+21720000 [Incantation] Rotten Butterflies: Apply Scarlet Rot
+21720001 [Incantation] Rotten Butterflies: Apply Scarlet Rot
+21730000 [Incantation] Midra's Flame of Frenzy: Apply Madness
+21730001 [Incantation] Midra's Flame of Frenzy: Apply Madness
+21730002 [Incantation] Midra's Flame of Frenzy: Apply Madness

@@ -221,12 +221,12 @@
       <Maximum>1</Maximum>
       <SortID>350</SortID>
     </Field>
-    <Field Def="dummy8 pad_1:1">
-      <DisplayName>Padding - パディング</DisplayName>
-      <Description>Padding - パディング</Description>
-      <DisplayFormat>%d</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>7201</SortID>
+    <Field Def="u8 isEnableLockOn_forCamouflage:1">
+      <DisplayName>isEnableLockOn_forCamouflage - 姿隠し時にロックオン可能か</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>姿隠し時にロックオン可能か</Description>
+      <Maximum>1</Maximum>
+      <SortID>650</SortID>
     </Field>
     <Field Def="s32 decalId1 = -1">
       <DisplayName>Decal ID1 - デカールID1</DisplayName>
@@ -447,7 +447,32 @@
       <Maximum>999</Maximum>
       <SortID>7000</SortID>
     </Field>
-    <Field Def="dummy8 pad[14]">
+    <Field Def="u16 fadeOutRateCamouflage = 150">
+      <DisplayName>fadeOutRateCamouflage - 姿隠しフェードアウト時の秒間のα値変化量[%]</DisplayName>
+      <Description>姿隠し特殊効果がかかった時に行われるフェードアウト処理で、秒間に変化させるα値。</Description>
+      <Minimum>0</Minimum>
+      <Maximum>9999</Maximum>
+      <SortID>2210</SortID>
+    </Field>
+    <Field Def="u16 fadeInRateCamouflage = 150">
+      <DisplayName>fadeInRateCamouflage - 姿隠しフェードイン時の秒間のα値変化量[%]</DisplayName>
+      <Description>姿隠し特殊効果が消えた時に行われるフェードイン処理で、秒間に変化させるα値。</Description>
+      <Minimum>1</Minimum>
+      <Maximum>9999</Maximum>
+      <SortID>2220</SortID>
+    </Field>
+    <Field Def="u8 isTransformGauntlet:1">
+      <DisplayName>isTransformGauntlet - 変身防具IDが腕用か</DisplayName>
+      <Enum>SP_EFFECT_BOOL</Enum>
+      <Description>変身防具IDが腕用か</Description>
+      <Maximum>1</Maximum>
+      <SortID>2320</SortID>
+    </Field>
+    <Field Def="dummy8 pad2:7">
+      <DisplayName>Padding - パディング</DisplayName>
+      <SortID>7201</SortID>
+    </Field>
+    <Field Def="dummy8 pad[9]">
       <DisplayName>Padding - パディング</DisplayName>
       <Description>Padding - パディング</Description>
       <DisplayFormat>%d</DisplayFormat>

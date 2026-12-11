@@ -13,3 +13,5 @@
 2007 Prisoner
 2008 Confessor
 2009 Wretch
+2010 Idus Knight
+2011 Heavy Knight

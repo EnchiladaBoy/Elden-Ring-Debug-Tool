@@ -264,7 +264,10 @@
       <Maximum>1</Maximum>
       <SortID>2100</SortID>
     </Field>
-    <Field Def="dummy8 pad1:7">
+    <Field Def="u8 dispMask10:1">
+      <DisplayName>dispMask10</DisplayName>
+    </Field>
+    <Field Def="dummy8 pad1:6">
       <DisplayName>pad1 - pad1</DisplayName>
       <SortID>1000002</SortID>
     </Field>

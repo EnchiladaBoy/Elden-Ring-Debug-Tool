@@ -47,3 +47,18 @@
 212 Fall Damage - Strength
 213 Fall Damage - Dexterity
 220 Equip Load - Endurance
+300 Multiplayer correction - HP
+301 Multiplayer correction - FP
+302 Multiplayer correction - Stamina
+303 Multiplayer correction - Defense
+304 Multiplayer correction - Resistance
+310 Multiplayer correction - Regular Weapons Damage
+320 Multiplayer correction - Daggers/Throwing Blades Damage
+330 Multiplayer correction - Colossal Weapons/Greatshields Damage
+340 Multiplayer correction - Bows/Bolts/Arrows Damage
+341 Multiplayer correction - Greatbows Damage
+342 Multiplayer correction - Crossbows Damage
+350 Multiplayer correction - Staffs Damage
+351 Multiplayer correction - Seals Damage
+400 Multiplayer correction - Throwing Items Damage
+401 Multiplayer correction - Consumable Items Damage

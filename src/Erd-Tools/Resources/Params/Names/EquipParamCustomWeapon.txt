@@ -325,6 +325,36 @@
 3890 Flowing Curved Sword +7 - Sword Dance
 3900 Blank +7 - Blank
 3901 Blank +7 - No Skill
+3910 Great Stars +9 - Lion's Claw
+3911 Clawmark Seal +11 - None
+4031 Dragon Communion Seal - No Skill
+4032 Igon's Greatbow - Igon's Drake Hunt
+4033 Dragon Communion Seal - No Skill
+4061 Flowerstone Gavel - None
+4062 Grave Stone Seal - No Skill
+4071 Dragon-Hunter's Great Katana - None
+4072 Dragon Communion Seal - No Skill
+4091 Sword of Night - None
+4092 Shield of Knight - None
+4121 Claws of Night - Scattershot Throw
+4122 Shield of Night
+4131 Queelign's Greatsword - Flame Skewer
+4132 Fire Knight's Seal - No Skill
+4162 Rapier - Impaling Thrust
+4164 Erdtree Seal - No Skill
+4171 Freyja's Greatsword - Savage Lion's Claw
+4172 Golden Lion Shield - No Skill
+4181 Leda's Sword - None
+4182 Dryleaf Seal - No Skill
+4201 Maternal Staff - No Skill
+4211 Red Bear's Claw - None
+4212 Clawmark Seal - No Skill
+4242 Repeating Crossbow - No Skill
+4251 Dryleaf Arts - Palm Blast
+4252 Dane's Footwork - Dryleaf Whirlwind
+4253 Dryleaf Seal - No Skill
+4261 Reduvia - Blood Blade
+4311 Beast Claw - Savage Claws
 5000 Banished Knight's Halberd +8 - Spinning Strikes
 5010 Rogier's Rapier +8 - Glintblade Phalanx
 5020 Spear +7 - Charge Forth
@@ -338,6 +368,20 @@
 9005 Banished Knight's Quality Greatsword +25 - Storm Stomp
 9006 Hoslow's Keen Petal Whip +25 - Bloodhound's Step
 9007 Composite Bow +25 - Barrage
+9100 Guardian's Keen Swordspear +25 - Charge Forth
+9101 Occult Ichigatana +25 - Bloodhound's Step
+9102 Blood Grave Scythe +25 - Sword Dance
+9103 Cold Godskin Peeler +25 - Bloodhound's Step
+9104 Magic Misericorde +25 - Royal Knight's Resolve
+9105 Blood Cross-Naginata +25 - Seppuku
+9106 Blood Cross-Naginata +25 - Charge Forth
+9107 Heavy Greatsword +25 - Bloodhound's Step
+9108 Heavy Fingerprint Stone Shield +25 - No Skill
+9109 Heavy Great Epee +25 - Bloodhound's Step
+9110 Magic Misericorde +25 - Bloodhound's Step
+9111 Hoslow's Petal Whip +10 - Bloodhound's Step
+9112 Cold Grave Scythe +25 - Sword Dance
+9113 Scavenger's Blood Curved Sword +25 - Seppuku
 10001 Heavy Longsword +25 - Lion's Claw
 10002 Heavy Bastard Sword +25 - Lion's Claw
 10003 Heavy Greatsword +25 - Lion's Claw
@@ -1367,3 +1411,242 @@
 14520 Quality Hookclaws +25 - White Shadow's Lure
 14521 Quality Whip +25 - White Shadow's Lure
 14522 Quality Duelist Greataxe +25 - White Shadow's Lure
+1000000 Longsword - No Skill
+1000001 Short Spear - No Skill
+1000002 Greatsword - No Skill
+1000003 Dueling Shield - No Skill
+1200055 Dryleaf Arts - Dryleaf Whirlwind
+1200120 Sacred Dagger - Aspects of the Crucible: Wings
+1200123 Sacred Longsword - Aspect of the Crucible: Wings
+1200124 Sacred Twinblade - Aspects of Crucible: Wings
+1200125 Sacred Bastard Sword - Aspects of the Crucible: Wings
+1200126 Sacred Greatsword - Aspects of the Crucible: Wings
+1200127 Sacred Rapier - Aspects of the Crucible: Wings
+1200128 Sacred Falchion - Aspects of the Crucible: Wings
+1200129 Sacred Uchigatana - Aspects of the Crucible: Wings
+1200136 Sacred Short Spear - Aspects of the Crucible: Wings
+1200137 Sacred Lance - Aspects of the Crucible: Wings
+1200138 Sacred Halberd - Aspects of the Crucible: Wings
+1200139 Sacred Great Epee - Aspects of the Crucible: Wings
+1200140 Sacred Dismounter - Aspects of the Crucible: Wings
+1200153 Sacted Smithscript Dagger - Aspects of the Crucible: Wings
+1200160 Sacted Milady - Aspects of the Crucible: Wings
+1200161 Sacred Great Katana - Aspects of the Crucible: Wings
+1400025 Heavy Bastard Sword - Spinning Gravity Thrust
+1400026 Heavy Dismounter - Spinning Gravity Thrust
+1400039 Heavy Great Epee - Spinning Gravity Thrust
+1400040 Heavy Greatsword - Spinning Gravity Thrust
+1400061 Heavy Great Katana - Spinning Gravity Thrust
+1401055 Dryleaf Arts - Palm Blast
+1402053 Keen Smithscript Dagger - Piercing Throw
+1403053 Keen Smithscript Dagger - Scattershot Throw
+1404056 Firespark Perfume Bottle - Wall of Sparks
+1405056 Firespark Perfume Bottle - Rolling Sparks
+1406062 Keen Beast Claw - Raging Beast
+1407062 Keen Beast Claw - Savage Claws
+1408062 Red Bear's Claw
+1409058 Keen Backhand Blade - Blind Spot
+1410058 Keen Backhand Blade - Swift Slash
+1411061 Keen Great Kanata - Overhead Stance
+1412060 Quality Milady - Wing Stance
+1413020 Lightning Dagger - Blinkbolt
+1413022 Lightning Hookclaws - Blinkbolt
+1413023 Lightning Longsword - Blinkbolt
+1413024 Lightning Twinblade - Blinkbolt
+1413025 Lightning Bastard Sword - Blinkbolt
+1413026 Lightning Greatsword - Blinkbolt
+1413027 Lightning Rapier - Blinkbolt
+1413028 Lightning Falchion - Blinkbolt
+1413029 Lightning Uchigatana - Blinkbolt
+1413030 Lightning Battle Axe - Blinkbolt
+1413031 Lightning Duelist Greataxe - Blinkbolt
+1413032 Lightning Greataxe - Blinkbolt
+1413033 Lightning Mace - Blinkbolt
+1413034 Lightning Nightrider Flail - Blinkbolt
+1413035 Lightning Large Club - Blinkbolt
+1413036 Lightning Short Spear - Blinkbolt
+1413037 Lightning Lance - Blinkbolt
+1413038 Lightning Halberd - Blinkbolt
+1413039 Lightning Great Epee - Blinkbolt
+1413040 Lightning Dismounter - Blinkbolt
+1413042 Lightning Caestus - Blinkbolt
+1413043 Lightning Whip - Blinkbolt
+1413050 Lightning Scythe - Blinkbolt
+1413053 Lightning Smithscript Dagger - Blinkbolt
+1413055 Lightning Dryleaf Arts - Blinkbolt
+1413057 Lightning Dueling Shield - Blinkbolt
+1413058 Lightning Backhand Blade - Blinkbolt
+1413060 Lightning Milady - Blinkbolt
+1413061 Lightning Great Katana - Blinkbolt
+1413062 Lightning Beast Claw - Blinkbolt
+1414024 Flame Art Twinblade - Flame Skewer
+1414025 Flame Art Claymore - Flame Skewer
+1414026 Flame Art Greatsword - Flame Skewer
+1414036 Flame Art Short Spear - Flame Skewer
+1414037 Flame Art Lance - Flame Skewer
+1414039 Flame Art Great Epee - Flame Skewer
+1414057 Flame Art Dueling Shield - Flame Skewer
+1414060 Flame Art Milady - Flame Skewer
+1414061 Flame Art Great Katana - Flame Skewer
+1415024 Heavy Longsword - Savage Lion's Claw
+1415025 Heavy Claymore - Savage Lion's Claw
+1415026 Heavy Greatsword - Savage Lion's Claw
+1415028 Heavy Falchion - Savage Lion's Claw
+1415040 Heavy Dismounter - Savage Lion's Claw
+1416020 Cold Dagger - Divine Beast Frost Stomp
+1416022 Cold Hookclaws - Divine Beast Frost Stomp
+1416023 Cold Longsword - Divine Beast Frost Stomp
+1416024 Cold Twinblade - Divine Beast Frost Stomp
+1416025 Cold Bastard Sword - Divine Beast Frost Stomp
+1416026 Cold Greatsword - Divine Beast Frost Stomp
+1416027 Cold Rapier - Divine Beast Frost Stomp
+1416028 Cold Falchion - Divine Beast Frost Stomp
+1416029 Cold Uchigatana - Divine Beast Frost Stomp
+1416030 Cold Battle Axe - Divine Beast Frost Stomp
+1416031 Cold Duelist Greataxe - Divine Beast Frost Stomp
+1416032 Cold Greataxe - Divine Beast Frost Stomp
+1416033 Cold Mace - Divine Beast Frost Stomp
+1416034 Cold Nightrider Flail - Divine Beast Frost Stomp
+1416035 Cold Large Club - Divine Beast Frost Stomp
+1416036 Cold Short Spear - Divine Beast Frost Stomp
+1416037 Cold Lance - Divine Beast Frost Stomp
+1416038 Cold Halberd - Divine Beast Frost Stomp
+1416039 Cold Great Epee - Divine Beast Frost Stomp
+1416040 Cold Dismounter - Divine Beast Frost Stomp
+1416042 Cold Caestus - Divine Beast Frost Stomp
+1416043 Cold Whip - Divine Beast Frost Stomp
+1416050 Cold Scythe - Divine Beast Frost Stomp
+1416053 Cold Smithscript Dagger - Divine Beast Frost Stomp
+1416055 Cold Dryleaf Arts - Divine Beast Frost Stomp
+1416057 Cold Dueling Shield - Divine Beast Frost Stomp
+1416058 Cold Backhand Blade - Divine Beast Frost Stomp
+1416060 Cold Milady - Divine Beast Frost Stomp
+1416061 Cold Great Katana - Divine Beast Frost Stomp
+1416062 Cold Beast Claw - Divine Beast Frost Stomp
+1417026 Zweihander - Flame Spear
+1418023 Longsword - Carain Sovereignty
+1419020 Occult Dagger - Shriek of Sorrow
+1419022 Occult Hookclaws - Shriek of Sorrow
+1419023 Occult Longsword - Shriek of Sorrow
+1419024 Occult Twinblade - Shriek of Sorrow
+1419025 Occult Bastard Sword - Shriek of Sorrow
+1419026 Occult Greatsword - Shriek of Sorrow
+1419027 Occult Rapier - Shriek of Sorrow
+1419028 Occult Falchion - Shriek of Sorrow
+1419029 Occult Uchigatana - Shriek of Sorrow
+1419030 Occult Battle Axe - Shriek of Sorrow
+1419031 Occult Duelist Greataxe - Shriek of Sorrow
+1419032 Occult Greataxe - Shriek of Sorrow
+1419033 Occult Mace - Shriek of Sorrow
+1419034 Occult Nightrider Flail - Shriek of Sorrow
+1419035 Occult Large Club - Shriek of Sorrow
+1419036 Occult Short Spear - Shriek of Sorrow
+1419037 Occult Lance - Shriek of Sorrow
+1419038 Occult Halberd - Shriek of Sorrow
+1419039 Occult Great Epee - Shriek of Sorrow
+1419040 Occult Dismounter - Shriek of Sorrow
+1419042 Occult Caestus - Shriek of Sorrow
+1419043 Occult Whip - Shriek of Sorrow
+1419050 Occult Scythe - Shriek of Sorrow
+1419053 Occult Smithscript Dagger - Shriek of Sorrow
+1419055 Occult Dryleaf Arts - Shriek of Sorrow
+1419057 Occult Dueling Shield - Shriek of Sorrow
+1419058 Occult Backhand Blade - Shriek of Sorrow
+1419060 Occult Milady - Shriek of Sorrow
+1419061 Occult Great Katana - Shriek of Sorrow
+1419062 Occult Beast Claw - Shriek of Sorrow
+1422023 Cold Longsword - Ghostflame Call
+1422025 Poison Claymore - Ghostflame Call
+1422026 Poison Greatsword - Ghostflame Call
+1422027 Blood Rapier - Ghostflame Call
+1422028 Poison Falchion - Ghostflame Call
+1422029 Blood Uchigatana - Ghostflame Call
+1422036 Blood Short Spear - Ghostflame Call
+1422037 Bloody Lance - Ghostflame Call
+1422038 Blood Halberd - Ghostflame Call
+1422039 Blood Great Epee - Ghostflame Call
+1422040 Poison Dismounter - Ghostflame Call
+1422060 Cold Milady - Ghostflame Call
+1422061 Cold Great Katana - Ghostflame Call
+1505020 Poison Dagger - The Poison Flower Blooms Twice
+1505022 Poison Hookclaws - The Poison Flower Blooms Twice
+1505023 Poison Longsword - The Poison Flower Blooms Twice
+1505024 Poison Twinblade - The Poison Flower Blooms Twice
+1505025 Poison Bastard Sword - The Poison Flower Blooms Twice
+1505026 Poison Greatsword - The Poison Flower Blooms Twice
+1505027 Poison Rapier - The Poison Flower Blooms Twice
+1505028 Poison Falchion - The Poison Flower Blooms Twice
+1505029 Poison Uchigatana - The Poison Flower Blooms Twice
+1505030 Poison Battle Axe - The Poison Flower Blooms Twice
+1505031 Poison Duelist Greataxe - The Poison Flower Blooms Twice
+1505032 Poison Greataxe - The Poison Flower Blooms Twice
+1505033 Poison Mace - The Poison Flower Blooms Twice
+1505034 Poison Nightrider Flail - The Poison Flower Blooms Twice
+1505035 Poison Large Club - The Poison Flower Blooms Twice
+1505036 Poison Short Spear - The Poison Flower Blooms Twice
+1505037 Poison Lance - The Poison Flower Blooms Twice
+1505038 Poison Halberd - The Poison Flower Blooms Twice
+1505039 Poison Great Epee - The Poison Flower Blooms Twice
+1505040 Poison Dismounter - The Poison Flower Blooms Twice
+1505042 Poison Caestus - The Poison Flower Blooms Twice
+1505043 Poison Whip - The Poison Flower Blooms Twice
+1505050 Poison Scythe - The Poison Flower Blooms Twice
+1505053 Poison Smithscript Dagger - The Poison Flower Blooms Twice
+1505055 Poison Dryleaf Arts - The Poison Flower Blooms Twice
+1505057 Poison Dueling Shield - The Poison Flower Blooms Twice
+1505058 Poison Backhand Blade - The Poison Flower Blooms Twice
+1505060 Poison Milady - The Poison Flower Blooms Twice
+1505061 Poison Great Katana - The Poison Flower Blooms Twice
+1505062 Poison Beast Claw - The Poison Flower Blooms Twice
+1548045 Greatbow - Igon's Drake Hunt
+1800057 Dueling Shield - Shield Strike
+2000000 Quality Longsword - Square Off
+2000001 Quality Claymore - Storm Blade
+2000002 Quality Halberd - Giant Hunt
+2000100 Heavy Greatsword - Stamp (Sweep)
+2000101 Heavy Stone Club - Wild Stikes
+2000102 Heavy Iron Ball - Barbaric Roar
+2000103 Heavy Fingerprint Stone Shield - No Skill
+2000104 Heavy Giant-Crusher - Lion's Claw
+2000105 Heavy Giant-Crusher - Royal Knight's Resolve
+2000106 Heavy Misericorde - Golden Vow
+2000107 Brass Shield - Golden Parry
+2001002 Magic Rift Shield - Carian Retaliation
+2001103 Carian Knight's Magic Shield - Carian Retaliation
+3000000 Dueling Shield - Impaling Thrust
+3000001 Dueling Shield - Piercing Fang
+3000002 Dueling Shield - Charge Forth
+3000003 Dueling Shield - Repeating Thrust
+3000004 Dueling Shield - Giant Hunt
+3000005 Dueling Shield - Spinning Weapon
+3000006 Dueling Shield - Storm Assault
+3000007 Dueling Shield - Glintblade Phalanx
+3000008 Dueling Shield - Glintstone Pebble
+3000009 Dueling Shield - Lifesteal Fist
+3000010 Dueling Shield - Gravitas
+3000011 Dueling Shield - Thunderbolt
+3000012 Dueling Shield - Barricade Shield
+3000013 Dueling Shield - Flame of the Redmanes
+3000014 Dueling Shield - Sacred Order
+3000015 Dueling Shield - Shared Order
+3000016 Dueling Shield - Beast's Roar
+3000017 Dueling Shield - Endure
+3000100 Backhand Blade - Spinning Slash
+3000101 Backhand Blade - Poison Moth Flight
+3000102 Backhand Blade - Sword Dance
+3000103 Backhand Blade - Gravitas
+3000104 Backhand Blade - Blood Blade
+3000105 Backhand Blade - Cragblade
+3001000 Chilling Perfume Bottle - Wall of Sparks
+3001001 Frenzyflame Perfume Bottle - Wall of Sparks
+3001002 Lightning Perfume Bottle - Wall of Sparks
+3001010 Chilling Perfume Bottle - Rolling Sparks
+3001011 Frenzyflame Perfume Bottle - Rolling Sparks
+3001012 Lightning Perfume Bottle - Rolling Sparks
+4400039 Sword Lance - Spinning Gravity Thrust
+4401055 Dryleaf Arts - Palm Blast
+4407062 Beast Claw - Savage Claws
+4409058 Backhand Blade - Blind Spot
+4411061 Great Katana - Overhead Stance
+4548045 Igon's Greatbow - Igon's Great Hunt
+4800057 Dueling Shield - Shield Strike

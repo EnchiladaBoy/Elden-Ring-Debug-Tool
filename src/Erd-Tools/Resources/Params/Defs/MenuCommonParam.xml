@@ -582,7 +582,47 @@
       <SortID>13000</SortID>
       <UnkC8>PC馬HPゲージ</UnkC8>
     </Field>
-    <Field Def="dummy8 reserved33[32]">
+    <Field Def="u32 worldMap_DlcLayerEventFlagId">
+      <DisplayName>worldMap_DlcLayerEventFlagId</DisplayName>
+    </Field>
+    <Field Def="dummy8 reserved[4]">
+      <DisplayName>reserve - 予約</DisplayName>
+      <Description>(dummy8)</Description>
+      <SortID>13002</SortID>
+    </Field>
+    <Field Def="u16 mouseScrollArea_Left = 150">
+      <DisplayName>mouseScrollArea_Left - マウスによるスクロール開始範囲[px]（左端）</DisplayName>
+      <Description>マウスによる左端スクロール開始[px]。マップメニューにて左方向へスクロールするための領域（画面左端からの距離）</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>50</Minimum>
+      <Maximum>960</Maximum>
+      <SortID>2340</SortID>
+    </Field>
+    <Field Def="u16 mouseScrollArea_Right = 150">
+      <DisplayName>mouseScrollArea_Right - マウスによるスクロール開始範囲[px]（右端）</DisplayName>
+      <Description>マウスによる右端スクロール開始[px]。マップメニューにて右方向へスクロールするための領域（画面右端からの距離）</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>50</Minimum>
+      <Maximum>960</Maximum>
+      <SortID>2341</SortID>
+    </Field>
+    <Field Def="u16 mouseScrollArea_Top = 150">
+      <DisplayName>mouseScrollArea_Top - マウスによるスクロール開始範囲[px]（上端）</DisplayName>
+      <Description>マウスによる上端スクロール開始[px]。マップメニューにて上方向へスクロールするための領域（画面上端からの距離）</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>50</Minimum>
+      <Maximum>540</Maximum>
+      <SortID>2342</SortID>
+    </Field>
+    <Field Def="u16 mouseScrollArea_Bottom = 150">
+      <DisplayName>mouseScrollArea_Bottom - マウスによるスクロール開始範囲[px]（下端）</DisplayName>
+      <Description>マウスによる下端スクロール開始[px]。マップメニューにて下方向へスクロールするための領域（画面下端からの距離）</Description>
+      <EditFlags>None</EditFlags>
+      <Minimum>50</Minimum>
+      <Maximum>540</Maximum>
+      <SortID>2343</SortID>
+    </Field>
+    <Field Def="dummy8 reserved33[16]">
       <DisplayName>reserve - 予約</DisplayName>
       <Description>(dummy8) - (dummy8)</Description>
       <SortID>13002</SortID>

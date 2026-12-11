@@ -1,0 +1,1793 @@
+10 Player (Inescapable Frenzy)
+11 Player (Inescapable Frenzy)
+20 Player (Lifesteal Fist)
+30 Player (Golden Crux)
+10000000 Player (Backstab)
+10201020 Blaidd the Half-Wolf - Lifesteal Fist
+10210020 Black Knife Assassin - Lifesteal Fist
+10250020 Crucible Knight - Lifesteal Fist
+10300020 Exile Soldier - Lifesteal Fist
+10301020 Banished Knight - Lifesteal Fist
+10302020 Large Exile Soldier - Lifesteal Fist
+10306020 Giant Skeleton - Lifesteal Fist
+10306120 Giant Beast Skeleton - Lifesteal Fist
+10307020 Dominula Celebrant - Lifesteal Fist
+10308020 Imp - Lifesteal Fist
+10315020 Night's Cavalry - Lifesteal Fist
+10320020 Merchant - Lifesteal Fist
+10320120 Frenzied Nomad - Lifesteal Fist
+10330020 Nox Swordstress/Monk/Nightmaiden - Lifesteal Fist
+10332020 Silver Tear - Lifesteal Fist
+10335020 Crystalian - Lifesteal Fist
+10336020 Ancestral Follower - Lifesteal Fist
+10336120 Putrid Ancestral Follower - Lifesteal Fist
+10337020 Ancestral Follower Shaman - Lifesteal Fist
+10337120 Putrid Ancestral Shaman - Lifesteal Fist
+10340020 Grave Warden Duelist - Lifesteal Fist
+10345020 Misbegotten - Lifesteal Fist
+10345120 Scaly Misbegotten - Lifesteal Fist
+10346020 Leonine Misbegotten - Lifesteal Fist
+10347020 Albinauric - Lifesteal Fist
+10347120 Large Albinauric - Lifesteal Fist
+10350020 Large Skeleton - Lifesteal Fist
+10351020 Skeleton - Lifesteal Fist
+10355020 Sanguine Noble - Lifesteal Fist
+10360020 Alabaster Lord - Lifesteal Fist
+10361020 Oracle Envoy - Lifesteal Fist
+10362020 Large Oracle Envoy - Lifesteal Fist
+10365020 Guardian - Lifesteal Fist
+10366020 Commoner - Lifesteal Fist
+10366120 Putrid Corpse - Lifesteal Fist
+10366220 Putrid Corpse (Large) - Lifesteal Fist
+10366420 Cemetery Shade - Lifesteal Fist
+10366520 Gatekeeper Gostoc - Lifesteal Fist
+10366620 The Noble Goldmask - Lifesteal Fist
+10370020 Depraved Perfumer - Lifesteal Fist
+10370120 Perfumer - Lifesteal Fist
+10370220 Glintstone Sorcerer - Lifesteal Fist
+10370320 Page - Lifesteal Fist
+10370420 Battlemage - Lifesteal Fist
+10375020 Clayman - Lifesteal Fist
+10380020 Cleanrot Knight - Lifesteal Fist
+10381020 Kindred of Rot - Lifesteal Fist
+10385020 Marionette - Lifesteal Fist
+10386020 Avionette - Lifesteal Fist
+10390020 Fire Monk - Lifesteal Fist
+10390120 Blackflame Monk - Lifesteal Fist
+10395020 Man-Serpent - Lifesteal Fist
+10397020 Azula Beastman - Lifesteal Fist
+10405020 Kaiden Sellsword - Lifesteal Fist
+10410020 Demi-Human - Lifesteal Fist
+10410120 Large Demi-Human - Lifesteal Fist
+10412020 Demi-Human Chief - Lifesteal Fist
+10430020 Wandering Noble - Lifesteal Fist
+10431020 Lordsworn Soldier - Lifesteal Fist
+10431120 Godrick Soldier - Lifesteal Fist
+10431220 Raya Lucaria Soldier - Lifesteal Fist
+10431320 Leyndell Soldier - Lifesteal Fist
+10431420 Radahn Soldier - Lifesteal Fist
+10431520 Mausoleum Soldier - Lifesteal Fist
+10431620 Haligtree Soldier - Lifesteal Fist
+10432120 Vulgar Militia - Lifesteal Fist
+10435020 Lordsworn Knight - Lifesteal Fist
+10435120 Godrick Knight - Lifesteal Fist
+10435220 Cuckoo Knight - Lifesteal Fist
+10435320 Leyndell Knight - Lifesteal Fist
+10435420 Redmane Knight - Lifesteal Fist
+10435520 Mausoleum Knight - Lifesteal Fist
+10435620 Haligtree Knight - Lifesteal Fist
+10435820 Unused? - Lifesteal Fist
+10437020 Foot Soldier - Lifesteal Fist
+10437120 Godrick Foot Soldier - Lifesteal Fist
+10437220 Raya Lucaria Foot Soldier - Lifesteal Fist
+10437320 Leyndell Foot Soldier - Lifesteal Fist
+10437420 Radahn Foot Soldier - Lifesteal Fist
+10437520 Mausoleum Foot Soldier - Lifesteal Fist
+10437620 Haligtree Foot Soldier - Lifesteal Fist
+10437720 Highwayman - Lifesteal Fist
+10438020 Starcaller - Lifesteal Fist
+10438120 Guilty - Lifesteal Fist
+10438220 Stonedigger - Lifesteal Fist
+10438320 Glintstone Digger - Lifesteal Fist
+10438420 Large Glintstone Digger - Lifesteal Fist
+10438520 Disciple of Rot - Lifesteal Fist
+10482020 Omenkiller - Lifesteal Fist
+10524020 [SOTE] Commoner (Pot) - Lifesteal Fist
+10524120 [SOTE] Commoner - Lifesteal Fist
+10536020 [SOTE] Giant Beast Skeleton - Lifesteal Fist
+10550020 [SOTE] Living Magma - Lifesteal Fist
+10550120 [SOTE] Living Magma - Lifesteal Fist
+10551120 [SOTE] Shade - Lifesteal Fist
+10551220 [SOTE] Shade - Lifesteal Fist
+10551320 [SOTE] Cemetary Shade - Lifesteal Fist
+10557020 [SOTE] Marionette Soldier - Lifesteal Fist
+10560020 [SOTE] Catacomb Skeleton - Lifesteal Fist
+10565120 [SOTE] Messmer Foot Soldier - Lifesteal Fist
+10566120 [SOTE] Shadow Militia - Lifesteal Fist
+10570020 [SOTE] Demi-Human - Lifesteal Fist
+10570120 [SOTE] Demi-Human (Large) - Lifesteal Fist
+10572020 [SOTE] Demi-Human Chief - Lifesteal Fist
+10574020 [SOTE] Kindred of Rot - Lifesteal Fist
+10583020 [SOTE] Messmer Soldier - Lifesteal Fist
+10587020 [SOTE] Imp (Lion Head) - Lifesteal Fist
+10593020 [SOTE] Giant Skeleton - Lifesteal Fist
+10593120 [SOTE] Giant Beast Skeleton - Lifesteal Fist
+10595020 [SOTE] Leonine Misbegotten - Lifesteal Fist
+10598020 [SOTE] Omenkiller - Lifesteal Fist
+10623120 [SOTE] Perfumer - Lifesteal Fist
+10623220 [SOTE] Glintstone Sorcerer - Lifesteal Fist
+10623320 [SOTE] Page - Lifesteal Fist
+10629020 [SOTE] Misbegotten - Lifesteal Fist
+10629120 [SOTE] Scaly Misbegotten - Lifesteal Fist
+10632020 [SOTE] Wandering Noble - Lifesteal Fist
+10700020 Fallen Hawks Soldier - Lifesteal Fist
+10905120 Unused? - Lifesteal Fist
+10910020 Unused? - Lifesteal Fist
+11201000 Blaidd the Half-Wolf - Backstab
+11210000 Black Knife Assassin - Backstab
+11214000 Omen - Backstab
+11300000 Exile Soldier - Backstab
+11301000 Banished Knight - Backstab
+11302000 Large Exile Soldier - Backstab
+11306000 Giant Skeleton - Backstab
+11306100 Giant Beast Skeleton - Backstab
+11307000 Dominula Celebrant - Backstab
+11308000 Imp - Backstab
+11315000 Night's Cavalry - Backstab
+11317000 Albinauric Archer - Backstab
+11320000 Merchant - Backstab
+11320100 Frenzied Nomad - Backstab
+11330000 Nox Swordstress/Monk/Nightmaiden - Backstab
+11335000 Crystalian - Backstab
+11336000 Ancestral Follower - Backstab
+11336100 Putrid Ancestral Follower - Backstab
+11340000 Grave Warden Duelist - Backstab
+11345000 Misbegotten - Backstab
+11345100 Scaly Misbegotten - Backstab
+11347000 Albinauric - Backstab
+11347100 Large Albinauric - Backstab
+11350000 Large Skeleton - Backstab
+11351000 Skeleton - Backstab
+11355000 Sanguine Noble - Backstab
+11361000 Oracle Envoy - Backstab
+11362000 Large Oracle Envoy - Backstab
+11365000 Guardian - Backstab
+11366000 Commoner - Backstab
+11366100 Putrid Corpse - Backstab
+11366200 Putrid Corpse (Large) - Backstab
+11366400 Cemetery Shade - Backstab
+11366500 Gatekeeper Gostoc - Backstab
+11370000 Depraved Perfumer - Backstab
+11370100 Perfumer - Backstab
+11370200 Glintstone Sorcerer - Backstab
+11370300 Page - Backstab
+11370400 Battlemage - Backstab
+11375000 Clayman - Backstab
+11380000 Cleanrot Knight - Backstab
+11381000 Kindred of Rot - Backstab
+11385000 Marionette - Backstab
+11386000 Avionette - Backstab
+11390000 Fire Monk - Backstab
+11390100 Blackflame Monk - Backstab
+11395000 Man-Serpent - Backstab
+11397000 Azula Beastman - Backstab
+11400000 Revenant Follower - Backstab
+11405000 Kaiden Sellsword - Backstab
+11410000 Demi-Human - Backstab
+11410100 Large Demi-Human - Backstab
+11430000 Wandering Noble - Backstab
+11431000 Lordsworn Soldier - Backstab
+11431100 Godrick Soldier - Backstab
+11431200 Raya Lucaria Soldier - Backstab
+11431300 Leyndell Soldier - Backstab
+11431400 Radahn Soldier - Backstab
+11431500 Mausoleum Soldier - Backstab
+11431600 Haligtree Soldier - Backstab
+11432100 Vulgar Militia - Backstab
+11435000 Lordsworn Knight - Backstab
+11435100 Godrick Knight - Backstab
+11435200 Cuckoo Knight - Backstab
+11435300 Leyndell Knight - Backstab
+11435400 Redmane Knight - Backstab
+11435500 Mausoleum Knight - Backstab
+11435600 Haligtree Knight - Backstab
+11435800 Unused? - Backstab
+11437000 Foot Soldier - Backstab
+11437100 Godrick Foot Soldier - Backstab
+11437200 Raya Lucaria Foot Soldier - Backstab
+11437300 Leyndell Foot Soldier - Backstab
+11437400 Radahn Foot Soldier - Backstab
+11437500 Mausoleum Foot Soldier - Backstab
+11437600 Haligtree Foot Soldier - Backstab
+11437700 Highwayman - Backstab
+11438000 Starcaller - Backstab
+11438100 Guilty - Backstab
+11438200 Stonedigger - Backstab
+11438300 Glintstone Digger - Backstab
+11438400 Large Glintstone Digger - Backstab
+11438500 Disciple of Rot - Backstab
+11446000 Flame Chariot - Backstab
+11482000 Omenkiller - Backstab
+11504000 [SOTE] Curseblade - Backstab
+11506000 [SOTE] Lamprey - Backstab
+11506100 [SOTE] Lamprey (Large) - Backstab
+11507000 [SOTE] Death Knight - Backstab
+11507001 Unused? - Backstab
+11508000 [SOTE] Bloodfiend - Backstab
+11516000 [SOTE] Fire Knight - Backstab
+11524000 [SOTE] Commoner (Pot) - Backstab
+11524100 [SOTE] Commoner - Backstab
+11525100 [SOTE] Horned Shaman - Backstab
+11527000 [SOTE] Jar Innards - Backstab
+11527100 [SOTE] Jar Innards - Backstab
+11531000 [SOTE] Inquisitor (Candles) - Backstab
+11531200 [SOTE] Inquisitor (Staff) - Backstab
+11532000 [SOTE] Fat Inquisitor - Backstab
+11536000 [SOTE] Giant Beast Skeleton - Backstab
+11551100 [SOTE] Shade - Backstab
+11551200 [SOTE] Shade - Backstab
+11551300 [SOTE] Cemetary Shade - Backstab
+11557000 [SOTE] Marionette Soldier - Backstab
+11560000 [SOTE] Catacomb Skeleton - Backstab
+11565100 [SOTE] Messmer Foot Soldier - Backstab
+11566100 [SOTE] Shadow Militia - Backstab
+11570000 [SOTE] Demi-Human - Backstab
+11570100 [SOTE] Demi-Human (Large) - Backstab
+11574000 [SOTE] Kindred of Rot - Backstab
+11581000 [SOTE] Demi-Human Swordmaster Onze - Backstab
+11583000 [SOTE] Messmer Soldier - Backstab
+11584000 [SOTE] Black Knight - Backstab
+11587000 [SOTE] Imp (Lion Head) - Backstab
+11588000 [SOTE] Catacombs Sorcerer - Backstab
+11590000 [SOTE] Man-Fly - Backstab
+11593000 [SOTE] Giant Skeleton - Backstab
+11593100 [SOTE] Giant Beast Skeleton - Backstab
+11598000 [SOTE] Omenkiller - Backstab
+11621000 [SOTE] Albinauric Archer - Backstab
+11623100 [SOTE] Perfumer - Backstab
+11623200 [SOTE] Glintstone Sorcerer - Backstab
+11623300 [SOTE] Page - Backstab
+11629000 [SOTE] Misbegotten - Backstab
+11629100 [SOTE] Scaly Misbegotten - Backstab
+11632000 [SOTE] Wandering Noble - Backstab
+11700000 Fallen Hawks Soldier - Backstab
+11905100 Unused? - Backstab
+12210000 Black Knife Assassin - Backstab (Type 23)
+12214000 Omen - Backstab (Type 23)
+12300000 Exile Soldier - Backstab (Type 23)
+12301000 Banished Knight - Backstab (Type 23)
+12302000 Large Exile Soldier - Backstab (Type 23)
+12320000 Merchant - Backstab (Type 23)
+12320100 Frenzied Nomad - Backstab (Type 23)
+12330000 Nox Swordstress/Monk/Nightmaiden - Backstab (Type 23)
+12335000 Crystalian - Backstab (Type 23)
+12340000 Grave Warden Duelist - Backstab (Type 23)
+12345000 Misbegotten - Backstab (Type 23)
+12350000 Large Skeleton - Backstab (Type 23)
+12355000 Sanguine Noble - Backstab (Type 23)
+12360000 Alabaster Lord - Backstab (Type 23)
+12366000 Commoner - Backstab (Type 23)
+12381000 Kindred of Rot - Backstab (Type 23)
+12390000 Fire Monk - Backstab (Type 23)
+12405000 Kaiden Sellsword - Backstab (Type 23)
+12430000 Wandering Noble - Backstab (Type 23)
+12431000 Lordsworn Soldier - Backstab (Type 23)
+12458000 Giant Wormface - Backstab (Type 23)
+12524000 [SOTE] Commoner (Pot) - Backstab (Type 23)
+12524100 [SOTE] Commoner - Backstab (Type 23)
+12574000 [SOTE] Kindred of Rot - Backstab (Type 23)
+12583000 [SOTE] Messmer Soldier - Backstab (Type 23)
+12629000 [SOTE] Misbegotten - Backstab (Type 23)
+12632000 [SOTE] Wandering Noble - Backstab (Type 23)
+12905100 Unused? - Backstab (Type 23)
+13201000 Blaidd the Half-Wolf - Front Stab (After parry)
+13210000 Black Knife Assassin - Front Stab (After parry)
+13212000 Malenia- Blade of Miquella - Front Stab (After parry)
+13213000 Margit - Front Stab (After parry)
+13214000 Omen - Front Stab (After parry)
+13219000 Radagon - Front Stab (After parry)
+13250000 Crucible Knight - Front Stab (After parry)
+13300000 Exile Soldier - Front Stab (After parry)
+13301000 Banished Knight - Front Stab (After parry)
+13302000 Large Exile Soldier - Front Stab (After parry)
+13305000 Commander - Front Stab (After parry)
+13306000 Giant Skeleton - Front Stab (After parry)
+13306100 Giant Beast Skeleton - Front Stab (After parry)
+13307000 Dominula Celebrant - Front Stab (After parry)
+13308000 Imp - Front Stab (After parry)
+13310000 Bell Bearing Hunter - Front Stab (After parry)
+13315000 Night's Cavalry - Front Stab (After parry)
+13317000 Albinauric Archer - Front Stab (After parry)
+13320000 Merchant - Front Stab (After parry)
+13320100 Frenzied Nomad - Front Stab (After parry)
+13330000 Nox Swordstress/Monk/Nightmaiden - Front Stab (After parry)
+13332000 Silver Tear - Front Stab (After parry)
+13335000 Crystalian - Front Stab (After parry)
+13336000 Ancestral Follower - Front Stab (After parry)
+13336100 Putrid Ancestral Follower - Front Stab (After parry)
+13337000 Ancestral Follower Shaman - Front Stab (After parry)
+13337100 Putrid Ancestral Shaman - Front Stab (After parry)
+13340000 Grave Warden Duelist - Front Stab (After parry)
+13345000 Misbegotten - Front Stab (After parry)
+13345100 Scaly Misbegotten - Front Stab (After parry)
+13346000 Leonine Misbegotten - Front Stab (After parry)
+13347000 Albinauric - Front Stab (After parry)
+13347100 Large Albinauric - Front Stab (After parry)
+13350000 Large Skeleton - Front Stab (After parry)
+13351000 Skeleton - Front Stab (After parry)
+13355000 Sanguine Noble - Front Stab (After parry)
+13356000 Godskin Apostle - Front Stab (After parry)
+13357000 Godskin Noble - Front Stab (After parry)
+13360000 Alabaster Lord - Front Stab (After parry)
+13361000 Oracle Envoy - Front Stab (After parry)
+13362000 Large Oracle Envoy - Front Stab (After parry)
+13365000 Guardian - Front Stab (After parry)
+13366000 Commoner - Front Stab (After parry)
+13366100 Putrid Corpse - Front Stab (After parry)
+13366200 Putrid Corpse (Large) - Front Stab (After parry)
+13366400 Cemetery Shade - Front Stab (After parry)
+13366500 Gatekeeper Gostoc - Front Stab (After parry)
+13366600 The Noble Goldmask - Front Stab (After parry)
+13370000 Depraved Perfumer - Front Stab (After parry)
+13370100 Perfumer - Front Stab (After parry)
+13370200 Glintstone Sorcerer - Front Stab (After parry)
+13370300 Page - Front Stab (After parry)
+13370400 Battlemage - Front Stab (After parry)
+13375000 Clayman - Front Stab (After parry)
+13380000 Cleanrot Knight - Front Stab (After parry)
+13381000 Kindred of Rot - Front Stab (After parry)
+13385000 Marionette - Front Stab (After parry)
+13386000 Avionette - Front Stab (After parry)
+13390000 Fire Monk - Front Stab (After parry)
+13390100 Blackflame Monk - Front Stab (After parry)
+13395000 Man-Serpent - Front Stab (After parry)
+13397000 Azula Beastman - Front Stab (After parry)
+13405000 Kaiden Sellsword - Front Stab (After parry)
+13410000 [SOTE] Demi-Human Swordmaster Onze - Front Stab (After parry)
+13410100 Large Demi-Human - Front Stab (After parry)
+13412000 Demi-Human Chief - Front Stab (After parry)
+13426000 Erdtree Burial Watchdog - Front Stab (After parry)
+13429000 Bloodhound Knight - Front Stab (After parry)
+13430000 Wandering Noble - Front Stab (After parry)
+13431000 Lordsworn Soldier - Front Stab (After parry)
+13431100 Godrick Soldier - Front Stab (After parry)
+13431200 Raya Lucaria Soldier - Front Stab (After parry)
+13431300 Leyndell Soldier - Front Stab (After parry)
+13431400 Radahn Soldier - Front Stab (After parry)
+13431500 Mausoleum Soldier - Front Stab (After parry)
+13431600 Haligtree Soldier - Front Stab (After parry)
+13432100 Vulgar Militia - Front Stab (After parry)
+13434000 Mad Pumpkin Head - Front Stab (After parry)
+13435000 Lordsworn Knight - Front Stab (After parry)
+13435100 Godrick Knight - Front Stab (After parry)
+13435200 Cuckoo Knight - Front Stab (After parry)
+13435300 Leyndell Knight - Front Stab (After parry)
+13435400 Redmane Knight - Front Stab (After parry)
+13435500 Mausoleum Knight - Front Stab (After parry)
+13435600 Haligtree Knight - Front Stab (After parry)
+13435800 Unused? - Front Stab (After parry)
+13437000 Foot Soldier - Front Stab (After parry)
+13437100 Godrick Foot Soldier - Front Stab (After parry)
+13437200 Raya Lucaria Foot Soldier - Front Stab (After parry)
+13437300 Leyndell Foot Soldier - Front Stab (After parry)
+13437400 Radahn Foot Soldier - Front Stab (After parry)
+13437500 Mausoleum Foot Soldier - Front Stab (After parry)
+13437600 Haligtree Foot Soldier - Front Stab (After parry)
+13437700 Highwayman - Front Stab (After parry)
+13438000 Starcaller - Front Stab (After parry)
+13438100 Guilty - Front Stab (After parry)
+13438200 Stonedigger - Front Stab (After parry)
+13438300 Glintstone Digger - Front Stab (After parry)
+13438400 Large Glintstone Digger - Front Stab (After parry)
+13438500 Disciple of Rot - Front Stab (After parry)
+13457000 Wormface - Front Stab (After parry)
+13469000 Grafted Scion - Front Stab (After parry)
+13482000 Omenkiller - Front Stab (After parry)
+13503000 [SOTE] Romina- Saint of the Bud - Front Stab (After parry)
+13504000 [SOTE] Curseblade - Front Stab (After parry)
+13505000 [SOTE] Midra - Human - Front Stab (After parry)
+13505100 [SOTE] Midra- Lord of Frenzied Flame - Front Stab (After parry)
+13507000 [SOTE] Death Knight - Front Stab (After parry)
+13507001 Unused? - Front Stab (After parry)
+13508000 [SOTE] Bloodfiend - Front Stab (After parry)
+13508100 [SOTE] Chief Bloodfiend - Front Stab (After parry)
+13513000 [SOTE] Messmer the Impaler - Front Stab (After parry)
+13516000 [SOTE] Fire Knight - Front Stab (After parry)
+13522000 [SOTE] Promised Consort Radahn - Front Stab (After parry)
+13524000 [SOTE] Commoner (Pot) - Front Stab (After parry)
+13524100 [SOTE] Commoner - Front Stab (After parry)
+13525000 [SOTE] Horned Warrior - Front Stab (After parry)
+13527000 [SOTE] Jar Innards - Front Stab (After parry)
+13527100 [SOTE] Jar Innards - Front Stab (After parry)
+13528000 [SOTE] Winter-Lantern - Front Stab (After parry)
+13530000 [SOTE] Rellana- Twin Moon Knight - Front Stab (After parry)
+13531000 [SOTE] Inquisitor (Candles) - Front Stab (After parry)
+13531200 [SOTE] Inquisitor (Staff) - Front Stab (After parry)
+13532000 [SOTE] Fat Inquisitor - Front Stab (After parry)
+13536000 [SOTE] Giant Beast Skeleton - Front Stab (After parry)
+13550000 [SOTE] Living Magma - Front Stab (After parry)
+13550100 [SOTE] Living Magma - Front Stab (After parry)
+13551100 [SOTE] Shade - Front Stab (After parry)
+13551200 [SOTE] Shade - Front Stab (After parry)
+13551300 [SOTE] Cemetary Shade - Front Stab (After parry)
+13557000 [SOTE] Marionette Soldier - Front Stab (After parry)
+13560000 [SOTE] Catacomb Skeleton - Front Stab (After parry)
+13565100 [SOTE] Messmer Foot Soldier - Front Stab (After parry)
+13566100 [SOTE] Shadow Militia - Front Stab (After parry)
+13570000 [SOTE] Demi-Human - Front Stab (After parry)
+13570100 [SOTE] Demi-Human (Large) - Front Stab (After parry)
+13572000 [SOTE] Demi-Human Chief - Front Stab (After parry)
+13574000 [SOTE] Kindred of Rot - Front Stab (After parry)
+13583000 [SOTE] Messmer Soldier - Front Stab (After parry)
+13584000 [SOTE] Black Knight - Front Stab (After parry)
+13587000 [SOTE] Imp (Lion Head) - Front Stab (After parry)
+13588000 [SOTE] Catacombs Sorcerer - Front Stab (After parry)
+13593000 [SOTE] Giant Skeleton - Front Stab (After parry)
+13593100 [SOTE] Giant Beast Skeleton - Front Stab (After parry)
+13595000 [SOTE] Leonine Misbegotten - Front Stab (After parry)
+13598000 [SOTE] Omenkiller - Front Stab (After parry)
+13621000 [SOTE] Albinauric Archer - Front Stab (After parry)
+13623100 [SOTE] Perfumer - Front Stab (After parry)
+13623200 [SOTE] Glintstone Sorcerer - Front Stab (After parry)
+13623300 [SOTE] Page - Front Stab (After parry)
+13629000 [SOTE] Misbegotten - Front Stab (After parry)
+13629100 [SOTE] Scaly Misbegotten - Front Stab (After parry)
+13632000 [SOTE] Wandering Noble - Front Stab (After parry)
+13700000 Fallen Hawks Soldier - Front Stab (After parry)
+13710000 Ancient Hero of Zamor - Front Stab (After parry)
+13905100 Unused? - Front Stab (After parry)
+13910000 Unused? - Front Stab (After parry)
+14201000 Blaidd the Half-Wolf - Frontstab (After breaking stance)
+14201001 Blaidd the Half-Wolf - Backstab (After breaking stance)
+14203100 Rennala- Queen of the Full Moon - Frontstab (After breaking stance)
+14203101 Rennala- Queen of the Full Moon - Backstab (After breaking stance)
+14210000 Black Knife Assassin - Frontstab (After breaking stance)
+14210001 Black Knife Assassin - Backstab (After breaking stance)
+14211000 Beast Clergyman/Maliketh - Frontstab (After breaking stance)
+14212000 Malenia- Blade of Miquella - Frontstab (After breaking stance)
+14212001 Malenia- Blade of Miquella - Backstab (After breaking stance)
+14213000 Margit - Frontstab (After breaking stance)
+14213001 Margit - Back Stab - Backstab (After breaking stance)
+14214000 Omen - Frontstab (After breaking stance)
+14214001 Omen - Backstab (After breaking stance)
+14219000 Radagon - Frontstab (After breaking stance)
+14220000 Elden Beast - Frontstab (After breaking stance)
+14227000 Giant Crab - Frontstab (After breaking stance)
+14227200 Giant Black Crab - Frontstab (After breaking stance)
+14227400 Giant Albinauric Crab - Frontstab (After breaking stance)
+14227600 Giant Death Crab - Frontstab (After breaking stance)
+14250000 Crucible Knight - Frontstab (After breaking stance)
+14250001 Crucible Knight - Backstab (After breaking stance)
+14300000 Exile Soldier - Frontstab (After breaking stance)
+14300001 Exile Soldier - Backstab (After breaking stance)
+14301000 Banished Knight - Frontstab (After breaking stance)
+14301001 Banished Knight - Backstab (After breaking stance)
+14302000 Large Exile Soldier - Frontstab (After breaking stance)
+14302001 Large Exile Soldier - Backstab (After breaking stance)
+14305000 Commander - Frontstab (After breaking stance)
+14305001 Commander - Backstab (After breaking stance)
+14306000 Giant Skeleton - Frontstab (After breaking stance)
+14306001 Giant Skeleton - Backstab (After breaking stance)
+14306100 Giant Beast Skeleton - Frontstab (After breaking stance)
+14306101 Giant Beast Skeleton - Backstab (After breaking stance)
+14307000 Dominula Celebrant - Frontstab (After breaking stance)
+14307001 Dominula Celebrant - Backstab (After breaking stance)
+14308000 Imp - Frontstab (After breaking stance)
+14308001 Imp - Backstab (After breaking stance)
+14310000 Bell Bearing Hunter - Frontstab (After breaking stance)
+14310001 Bell Bearing Hunter - Backstab (After breaking stance)
+14315000 Night's Cavalry - Frontstab (After breaking stance)
+14315001 Night's Cavalry - Backstab (After breaking stance)
+14317000 Albinauric Archer - Frontstab (After breaking stance)
+14317001 Albinauric Archer - Backstab (After breaking stance)
+14318000 Albinauric Archer's Wolf - Frontstab (After breaking stance)
+14318100 Red Wolf of Radagon - Frontstab (After breaking stance)
+14320000 Merchant - Frontstab (After breaking stance)
+14320001 Merchant - Backstab (After breaking stance)
+14320100 Frenzied Nomad - Frontstab (After breaking stance)
+14320101 Frenzied Nomad - Backstab (After breaking stance)
+14321001 Vulgar Militia - Backstab (After breaking stance)
+14330000 Nox Swordstress/Monk/Nightmaiden - Frontstab (After breaking stance)
+14330001 Nox Swordstress/Monk/Nightmaiden - Backstab (After breaking stance)
+14332000 Silver Tear - Frontstab (After breaking stance)
+14335000 Crystalian - Frontstab (After breaking stance)
+14335001 Crystalian - Backstab (After breaking stance)
+14336000 Ancestral Follower - Frontstab (After breaking stance)
+14336001 Ancestral Follower - Backstab (After breaking stance)
+14336100 Putrid Ancestral Follower - Frontstab (After breaking stance)
+14336101 Putrid Ancestral Follower - Backstab (After breaking stance)
+14337000 Ancestral Follower Shaman - Frontstab (After breaking stance)
+14337001 Ancestral Follower Shaman - Backstab (After breaking stance)
+14337100 Putrid Ancestral Shaman - Frontstab (After breaking stance)
+14337101 Putrid Ancestral Shaman - Backstab (After breaking stance)
+14340000 Grave Warden Duelist - Frontstab (After breaking stance)
+14340001 Grave Warden Duelist - Backstab (After breaking stance)
+14345000 Misbegotten - Frontstab (After breaking stance)
+14345001 Misbegotten - Backstab (After breaking stance)
+14345100 Scaly Misbegotten - Frontstab (After breaking stance)
+14345101 Scaly Misbegotten - Backstab (After breaking stance)
+14346000 Leonine Misbegotten - Frontstab (After breaking stance)
+14346001 Leonine Misbegotten - Backstab (After breaking stance)
+14347000 Albinauric - Frontstab (After breaking stance)
+14347001 Albinauric - Backstab (After breaking stance)
+14347100 Large Albinauric - Frontstab (After breaking stance)
+14347101 Large Albinauric - Backstab (After breaking stance)
+14350000 Large Skeleton - Frontstab (After breaking stance)
+14350001 Large Skeleton - Backstab (After breaking stance)
+14351000 Skeleton - Frontstab (After breaking stance)
+14351001 Skeleton - Backstab (After breaking stance)
+14355000 Sanguine Noble - Frontstab (After breaking stance)
+14355001 Sanguine Noble - Backstab (After breaking stance)
+14356000 Godskin Apostle - Frontstab (After breaking stance)
+14356001 Godskin Apostle - Backstab (After breaking stance)
+14357000 Godskin Noble - Frontstab (After breaking stance)
+14357001 Godskin Noble - Backstab (After breaking stance)
+14360000 Alabaster Lord - Frontstab (After breaking stance)
+14360001 Alabaster Lord - Backstab (After breaking stance)
+14361000 Oracle Envoy - Frontstab (After breaking stance)
+14361001 Oracle Envoy - Backstab (After breaking stance)
+14362000 Large Oracle Envoy - Frontstab (After breaking stance)
+14362001 Large Oracle Envoy - Backstab (After breaking stance)
+14363000 Giant Oracle Envoy - Frontstab (After breaking stance)
+14365000 Guardian - Frontstab (After breaking stance)
+14365001 Guardian - Backstab (After breaking stance)
+14366000 Commoner - Frontstab (After breaking stance)
+14366001 Commoner - Backstab (After breaking stance)
+14366100 Putrid Corpse - Frontstab (After breaking stance)
+14366101 Putrid Corpse - Backstab (After breaking stance)
+14366200 Putrid Corpse (Large) - Frontstab (After breaking stance)
+14366201 Putrid Corpse (Large) - Backstab (After breaking stance)
+14366401 Cemetery Shade - Frontstab (After breaking stance)
+14366402 Cemetery Shade - Backstab (After breaking stance)
+14366500 Gatekeeper Gostoc - Frontstab (After breaking stance)
+14366501 Gatekeeper Gostoc - Backstab (After breaking stance)
+14366600 The Noble Goldmask - Frontstab (After breaking stance)
+14366601 The Noble Goldmask - Backstab (After breaking stance)
+14367000 Elder Albinauric - Frontstab (After breaking stance)
+14367001 Elder Albinauric - Backstab (After breaking stance)
+14370000 Depraved Perfumer - Frontstab (After breaking stance)
+14370001 Depraved Perfumer - Backstab (After breaking stance)
+14370100 Perfumer - Frontstab (After breaking stance)
+14370101 Perfumer - Backstab (After breaking stance)
+14370200 Glintstone Sorcerer - Frontstab (After breaking stance)
+14370201 Glintstone Sorcerer - Backstab (After breaking stance)
+14370300 Page - Frontstab (After breaking stance)
+14370301 Page - Backstab (After breaking stance)
+14370400 Battlemage - Frontstab (After breaking stance)
+14370401 Battlemage - Backstab (After breaking stance)
+14375000 Clayman - Frontstab (After breaking stance)
+14375001 Clayman - Backstab (After breaking stance)
+14380000 Cleanrot Knight - Frontstab (After breaking stance)
+14380001 Cleanrot Knight - Backstab (After breaking stance)
+14381000 Kindred of Rot - Frontstab (After breaking stance)
+14381001 Kindred of Rot - Backstab (After breaking stance)
+14385000 Marionette - Frontstab (After breaking stance)
+14385001 Marionette - Backstab (After breaking stance)
+14386000 Avionette - Frontstab (After breaking stance)
+14386001 Avionette - Backstab (After breaking stance)
+14390000 Fire Monk - Frontstab (After breaking stance)
+14390001 Fire Monk - Backstab (After breaking stance)
+14390100 Blackflame Monk - Frontstab (After breaking stance)
+14390101 Blackflame Monk - Backstab (After breaking stance)
+14391000 Fire Prelate - Frontstab (After breaking stance)
+14391001 Fire Prelate - Backstab (After breaking stance)
+14395000 Man-Serpent - Frontstab (After breaking stance)
+14395001 Man-Serpent - Backstab (After breaking stance)
+14397000 Azula Beastman - Frontstab (After breaking stance)
+14397001 Azula Beastman - Backstab (After breaking stance)
+14400000 Revenant Follower - Frontstab (After breaking stance)
+14400001 Revenant Follower - Backstab (After breaking stance)
+14402000 Royal Revenant - Frontstab (After breaking stance)
+14405000 Kaiden Sellsword - Frontstab (After breaking stance)
+14405001 Kaiden Sellsword - Backstab (After breaking stance)
+14409000 Giant Rat - Frontstab (After breaking stance)
+14410000 [SOTE] Demi-Human Swordmaster Onze - Frontstab (After breaking stance)
+14410001 [SOTE] Demi-Human Swordmaster Onze - Backstab (After breaking stance)
+14410100 Large Demi-Human - Frontstab (After breaking stance)
+14410101 Large Demi-Human - Backstab (After breaking stance)
+14412000 Demi-Human Chief - Frontstab (After breaking stance)
+14412001 Demi-Human Chief - Backstab (After breaking stance)
+14413000 Demi-Human Queen - Frontstab (After breaking stance)
+14422000 Giant Land Octopus - Frontstab (After breaking stance)
+14424000 Fingercreeper - Frontstab (After breaking stance)
+14426000 Erdtree Burial Watchdog - Frontstab (After breaking stance)
+14427000 Elder Lion - Frontstab (After breaking stance)
+14428000 Giant Ant - Frontstab (After breaking stance)
+14428001 Giant Ant - Frontstab (After breaking stance)
+14428002 Giant Ant - Frontstab (After breaking stance)
+14429000 Bloodhound Knight - Frontstab (After breaking stance)
+14430000 Wandering Noble - Frontstab (After breaking stance)
+14430001 Wandering Noble - Backstab (After breaking stance)
+14431000 Lordsworn Soldier - Frontstab (After breaking stance)
+14431001 Lordsworn Soldier - Backstab (After breaking stance)
+14431100 Godrick Soldier - Frontstab (After breaking stance)
+14431101 Godrick Soldier - Backstab (After breaking stance)
+14431200 Raya Lucaria Soldier - Frontstab (After breaking stance)
+14431201 Raya Lucaria Soldier - Backstab (After breaking stance)
+14431300 Leyndell Soldier - Frontstab (After breaking stance)
+14431301 Leyndell Soldier - Backstab (After breaking stance)
+14431400 Radahn Soldier - Frontstab (After breaking stance)
+14431401 Radahn Soldier - Backstab (After breaking stance)
+14431500 Mausoleum Soldier - Frontstab (After breaking stance)
+14431501 Mausoleum Soldier - Backstab (After breaking stance)
+14431600 Haligtree Soldier - Frontstab (After breaking stance)
+14431601 Haligtree Soldier - Backstab (After breaking stance)
+14432100 Vulgar Militia - Frontstab (After breaking stance)
+14434000 Mad Pumpkin Head - Frontstab (After breaking stance)
+14434001 Mad Pumpkin Head - Backstab (After breaking stance)
+14435000 Lordsworn Knight - Frontstab (After breaking stance)
+14435001 Lordsworn Knight - Backstab (After breaking stance)
+14435100 Godrick Knight - Frontstab (After breaking stance)
+14435101 Godrick Knight - Backstab (After breaking stance)
+14435200 Cuckoo Knight - Frontstab (After breaking stance)
+14435201 Cuckoo Knight - Backstab (After breaking stance)
+14435300 Leyndell Knight - Frontstab (After breaking stance)
+14435301 Leyndell Knight - Backstab (After breaking stance)
+14435400 Redmane Knight - Frontstab (After breaking stance)
+14435401 Redmane Knight - Backstab (After breaking stance)
+14435500 Mausoleum Knight - Frontstab (After breaking stance)
+14435501 Mausoleum Knight - Backstab (After breaking stance)
+14435600 Haligtree Knight - Frontstab (After breaking stance)
+14435601 Haligtree Knight - Backstab (After breaking stance)
+14435800 Unused? - Frontstab (After breaking stance)
+14435801 Unused? - Backstab (After breaking stance)
+14437000 Foot Soldier - Frontstab (After breaking stance)
+14437001 Foot Soldier - Backstab (After breaking stance)
+14437100 Godrick Foot Soldier - Frontstab (After breaking stance)
+14437101 Godrick Foot Soldier - Backstab (After breaking stance)
+14437200 Raya Lucaria Foot Soldier - Frontstab (After breaking stance)
+14437201 Raya Lucaria Foot Soldier - Backstab (After breaking stance)
+14437300 Leyndell Foot Soldier - Frontstab (After breaking stance)
+14437301 Leyndell Foot Soldier - Backstab (After breaking stance)
+14437400 Radahn Foot Soldier - Frontstab (After breaking stance)
+14437401 Radahn Foot Soldier - Backstab (After breaking stance)
+14437500 Mausoleum Foot Soldier - Frontstab (After breaking stance)
+14437501 Mausoleum Foot Soldier - Backstab (After breaking stance)
+14437600 Haligtree Foot Soldier - Frontstab (After breaking stance)
+14437601 Haligtree Foot Soldier - Backstab (After breaking stance)
+14437700 Highwayman - Frontstab (After breaking stance)
+14437701 Highwayman - Backstab (After breaking stance)
+14438000 Starcaller - Frontstab (After breaking stance)
+14438001 Starcaller - Backstab (After breaking stance)
+14438100 Guilty - Frontstab (After breaking stance)
+14438101 Guilty - Backstab (After breaking stance)
+14438200 Stonedigger - Frontstab (After breaking stance)
+14438201 Stonedigger - Backstab (After breaking stance)
+14438300 Glintstone Digger - Frontstab (After breaking stance)
+14438301 Glintstone Digger - Backstab (After breaking stance)
+14438400 Large Glintstone Digger - Frontstab (After breaking stance)
+14438401 Large Glintstone Digger - Backstab (After breaking stance)
+14438500 Disciple of Rot - Frontstab (After breaking stance)
+14438501 Disciple of Rot - Backstab (After breaking stance)
+14440000 Land Squirt - Frontstab (After breaking stance)
+14442000 Giant Crayfish - Frontstab (After breaking stance)
+14442001 Giant Crayfish - Frontstab (After breaking stance)
+14444100 Giant Land Squirt - Frontstab (After breaking stance)
+14444200 Giant Rotten Land Squirt - Frontstab (After breaking stance)
+14446000 Flame Chariot - Backstab (After breaking stance)
+14448000 Miranda Blossom - Frontstab (After breaking stance)
+14448200 Rotten Miranda Blossom - Frontstab (After breaking stance)
+14450000 Flying Dragon - Frontstab (After breaking stance)
+14450100 Decaying Ekzykes - Frontstab (After breaking stance)
+14450200 Glintstone Dragon - Frontstab (After breaking stance)
+14450300 Borealis the Freezing Fog - Frontstab (After breaking stance)
+14450500 Flying Dragon (Small) - Frontstab (After breaking stance)
+14451000 Ancient Dragon - Frontstab (After breaking stance)
+14451100 Lichdragon Fortissax - Frontstab (After breaking stance)
+14452000 Dragonlord Placidusax - Frontstab (After breaking stance)
+14455000 Giant Dog - Frontstab (After breaking stance)
+14456000 Giant Crow - Frontstab (After breaking stance)
+14456100 Bloodbane Giant Crow - Frontstab (After breaking stance)
+14457000 Wormface - Frontstab (After breaking stance)
+14457001 Wormface - Backstab (After breaking stance)
+14458000 Giant Wormface - Frontstab (After breaking stance)
+14460000 Troll - Frontstab (After breaking stance)
+14460100 Troll Knight - Frontstab (After breaking stance)
+14460200 Snowfield Troll - Frontstab (After breaking stance)
+14460300 Stonedigger Troll - Frontstab (After breaking stance)
+14460400 Smithing Master Iji - Frontstab (After breaking stance)
+14462000 Astel- Stars of Darkness - Frontstab (After breaking stance)
+14463000 Runebear - Frontstab (After breaking stance)
+14464000 Ulcerated Tree Spirit - Frontstab (After breaking stance)
+14465000 Dragonkin Soldier - Frontstab (After breaking stance)
+14466000 Guardian Golem - Frontstab (After breaking stance) (Hand without weapon on the ground)
+14466001 Guardian Golem - Frontstab (After breaking stance) (Hand with weapon on the ground)
+14467000 Ancestor Spirit - Frontstab (After breaking stance)
+14468000 Fallingstar Beast - Frontstab (After breaking stance)
+14469000 Grafted Scion - Frontstab (After breaking stance)
+14472000 Godfrey- First Elden Lord - Frontstab (After breaking stance)
+14472001 Godfrey- First Elden Lord - Backstab (After breaking stance)
+14472100 Hoarah Loux - Frontstab (After breaking stance)
+14472101 Hoarah Loux - Backstab (After breaking stance)
+14473000 Starscourge Radahn - Frontstab (After breaking stance)
+14475000 Godrick the Grafted - Frontstab (After breaking stance)
+14475001 Godrick the Grafted - Backstab (After breaking stance)
+14476000 Fire Giant - Frontstab (After breaking stance)
+14477000 Gargoyle - Frontstab (After breaking stance)
+14480000 Mohg - Frontstab (After breaking stance)
+14480001 Mohg - Backstab (After breaking stance)
+14481000 Erdtree Avatar - Frontstab (After breaking stance)
+14481100 Putrid Erdtree Avatar - Frontstab (After breaking stance)
+14482000 Omenkiller - Frontstab (After breaking stance)
+14482001 Omenkiller - Backstab (After breaking stance)
+14491000 Magma Wyrm - Frontstab (After breaking stance)
+14491100 Great Wyrm Theodorix - Frontstab (After breaking stance)
+14498000 Death Bird - Frontstab (After breaking stance)
+14500000 [SOTE] Commander Gaius - Frontstab (After breaking stance)
+14501000 [SOTE] Golden Hippopotamus - Frontstab (After breaking stance)
+14501100 [SOTE] Golden Hippopotamus - Frontstab (After breaking stance)
+14502000 [SOTE] Putrescent Knight - Frontstab (After breaking stance)
+14503000 [SOTE] Romina- Saint of the Bud - Frontstab (After breaking stance)
+14504000 [SOTE] Curseblade - Frontstab (After breaking stance)
+14504001 [SOTE] Curseblade - Backstab (After breaking stance)
+14505000 [SOTE] Midra - Human - Frontstab (After breaking stance)
+14505001 [SOTE] Midra - Human - Backstab (After breaking stance)
+14505100 [SOTE] Midra- Lord of Frenzied Flame - Frontstab (After breaking stance)
+14505101 [SOTE] Midra- Lord of Frenzied Flame - Backstab (After breaking stance)
+14506000 [SOTE] Lamprey - Frontstab (After breaking stance)
+14506001 [SOTE] Lamprey - Backstab (After breaking stance)
+14506100 [SOTE] Lamprey (Large) - Frontstab (After breaking stance)
+14506101 [SOTE] Lamprey (Large) - Backstab (After breaking stance)
+14507000 [SOTE] Death Knight - Frontstab (After breaking stance)
+14507001 [SOTE] Death Knight - Backstab (After breaking stance)
+14507002 Unused? - Frontstab (After breaking stance)
+14507003 Unused? - Backstab (After breaking stance)
+14508000 [SOTE] Bloodfiend - Frontstab (After breaking stance)
+14508001 [SOTE] Bloodfiend - Backstab (After breaking stance)
+14508100 [SOTE] Chief Bloodfiend - Frontstab (After breaking stance)
+14508101 [SOTE] Chief Bloodfiend - Backstab (After breaking stance)
+14509000 [SOTE] Gravebird - Backstab (After breaking stance)
+14509001 [SOTE] Gravebird - Backstab (After breaking stance)
+14509002 [SOTE] Gravebird - Backstab (After breaking stance)
+14509003 [SOTE] Gravebird - Backstab (After breaking stance)
+14512000 [SOTE] Bayle the Dread - Frontstab (After breaking stance)
+14513000 [SOTE] Messmer the Impaler - Frontstab (After breaking stance)
+14513001 [SOTE] Messmer the Impaler - Backstab (After breaking stance)
+14516000 [SOTE] Fire Knight - Frontstab (After breaking stance)
+14516001 [SOTE] Fire Knight - Backstab (After breaking stance)
+14517000 [SOTE] Furnace Golem - Frontstab (After breaking stance)
+14517001 [SOTE] Furnace Golem - Backstab (After breaking stance)
+14519000 [SOTE] Spider Scorpion - Frontstab (After breaking stance)
+14519200 [SOTE] Spider Scorpion - Frontstab (After breaking stance)
+14520000 [SOTE] Metyr- Mother of Fingers - Frontstab (After breaking stance)
+14521000 [SOTE] Divine Beast Dancing Lion - Frontstab (After breaking stance)
+14522000 [SOTE] Promised Consort Radahn - Frontstab (After breaking stance)
+14523000 [SOTE] Scadutree Avatar - Frontstab (After breaking stance)
+14524000 [SOTE] Commoner (Pot) - Frontstab (After breaking stance)
+14524001 [SOTE] Commoner (Pot) - Backstab (After breaking stance)
+14524100 [SOTE] Commoner - Frontstab (After breaking stance)
+14524101 [SOTE] Commoner - Backstab (After breaking stance)
+14525000 [SOTE] Horned Warrior - Frontstab (After breaking stance)
+14525001 [SOTE] Horned Warrior - Backstab (After breaking stance)
+14526000 [SOTE] Golem Smith - Backstab (After breaking stance)
+14527000 [SOTE] Jar Innards - Frontstab (After breaking stance)
+14527001 [SOTE] Jar Innards - Backstab (After breaking stance)
+14527100 [SOTE] Jar Innards - Frontstab (After breaking stance)
+14527101 [SOTE] Jar Innards - Backstab (After breaking stance)
+14528000 [SOTE] Winter-Lantern - Frontstab (After breaking stance)
+14530000 [SOTE] Rellana- Twin Moon Knight - Frontstab (After breaking stance)
+14530001 [SOTE] Rellana- Twin Moon Knight - Backstab (After breaking stance)
+14531000 [SOTE] Inquisitor (Candles) - Frontstab (After breaking stance)
+14531001 [SOTE] Inquisitor (Candles) - Backstab (After breaking stance)
+14531200 [SOTE] Inquisitor (Staff) - Frontstab (After breaking stance)
+14531201 [SOTE] Inquisitor (Staff) - Backstab (After breaking stance)
+14532000 [SOTE] Fat Inquisitor - Frontstab (After breaking stance)
+14532001 [SOTE] Fat Inquisitor - Backstab (After breaking stance)
+14536000 [SOTE] Giant Beast Skeleton - Frontstab (After breaking stance)
+14536001 [SOTE] Giant Beast Skeleton - Backstab (After breaking stance)
+14537000 [SOTE] Ancient Dragon Senessax - Frontstab (After breaking stance)
+14538000 [SOTE] Miranda Blossom - Frontstab (After breaking stance)
+14539000 [SOTE] Troll - Frontstab (After breaking stance)
+14539100 [SOTE] Troll Knight - Frontstab (After breaking stance)
+14539200 [SOTE] Troll - Unknown - Frontstab (After breaking stance)
+14550000 [SOTE] Living Magma - Frontstab (After breaking stance)
+14550100 [SOTE] Living Magma - Frontstab (After breaking stance)
+14551100 [SOTE] Shade - Frontstab (After breaking stance)
+14551101 [SOTE] Winter-Lantern - Backstab (After breaking stance)
+14551200 [SOTE] Shade - Frontstab (After breaking stance)
+14551201 [SOTE] Shade - Backstab (After breaking stance)
+14551301 [SOTE] Cemetary Shade - Frontstab (After breaking stance)
+14551302 [SOTE] Cemetary Shade - Backstab (After breaking stance)
+14555000 [SOTE] Fingercreeper - Frontstab (After breaking stance)
+14557000 [SOTE] Marionette Soldier - Frontstab (After breaking stance)
+14557001 [SOTE] Marionette Soldier - Backstab (After breaking stance)
+14558000 [SOTE] Jagged Peak Drake - Frontstab (After breaking stance)
+14558100 [SOTE] Jagged Peak Drake - Frontstab (After breaking stance)
+14560000 [SOTE] Catacomb Skeleton - Frontstab (After breaking stance)
+14560001 [SOTE] Catacomb Skeleton - Backstab (After breaking stance)
+14563000 [SOTE] Giant Crayfish - Frontstab (After breaking stance)
+14564000 [SOTE] Giant Crab - Frontstab (After breaking stance)
+14565100 [SOTE] Messmer Foot Soldier - Frontstab (After breaking stance)
+14565101 [SOTE] Messmer Foot Soldier - Backstab (After breaking stance)
+14566100 [SOTE] Shadow Militia - Frontstab (After breaking stance)
+14566101 [SOTE] Shadow Militia - Backstab (After breaking stance)
+14570000 [SOTE] Demi-Human - Frontstab (After breaking stance)
+14570001 [SOTE] Demi-Human - Backstab (After breaking stance)
+14570100 [SOTE] Demi-Human (Large) - Frontstab (After breaking stance)
+14570101 [SOTE] Demi-Human (Large) - Backstab (After breaking stance)
+14572000 [SOTE] Demi-Human Chief - Frontstab (After breaking stance)
+14572001 [SOTE] Demi-Human Chief - Backstab (After breaking stance)
+14573000 [SOTE] Demi-Human Queen - Frontstab (After breaking stance)
+14574000 [SOTE] Kindred of Rot - Frontstab (After breaking stance)
+14574001 [SOTE] Kindred of Rot - Backstab (After breaking stance)
+14576100 [SOTE] Giant Rat - Frontstab (After breaking stance)
+14578000 [SOTE] Runebear - Frontstab (After breaking stance)
+14579000 [SOTE] Guardian Golem - Frontstab (After breaking stance) (Hand without weapon on the ground)
+14579001 [SOTE] Guardian Golem - Frontstab (After breaking stance) (Hand with weapon on the ground)
+14580000 [SOTE] Crucible Knight Devonia - Frontstab (After breaking stance)
+14580001 [SOTE] Crucible Knight Devonia - Backstab (After breaking stance)
+14582000 [SOTE] Great Red Bear - Frontstab (After breaking stance)
+14583000 [SOTE] Messmer Soldier - Frontstab (After breaking stance)
+14583001 [SOTE] Messmer Soldier - Backstab (After breaking stance)
+14584000 [SOTE] Black Knight - Frontstab (After breaking stance)
+14584001 [SOTE] Black Knight - Backstab (After breaking stance)
+14586000 [SOTE] Ghostflame Dragon - Frontstab (After breaking stance)
+14587000 [SOTE] Imp (Lion Head) - Frontstab (After breaking stance)
+14587001 [SOTE] Imp (Lion Head) - Backstab (After breaking stance)
+14588000 [SOTE] Catacombs Sorcerer - Frontstab (After breaking stance)
+14588001 [SOTE] Catacombs Sorcerer - Backstab (After breaking stance)
+14590000 [SOTE] Man-Fly - Frontstab (After breaking stance)
+14590001 [SOTE] Man-Fly - Backstab (After breaking stance)
+14592000 [SOTE] Magma Wyrm - Frontstab (After breaking stance)
+14593000 [SOTE] Giant Skeleton - Frontstab (After breaking stance)
+14593001 [SOTE] Giant Skeleton - Backstab (After breaking stance)
+14593100 [SOTE] Giant Beast Skeleton - Frontstab (After breaking stance)
+14593101 [SOTE] Giant Beast Skeleton - Backstab (After breaking stance)
+14595000 [SOTE] Leonine Misbegotten - Frontstab (After breaking stance)
+14595001 [SOTE] Leonine Misbegotten - Backstab (After breaking stance)
+14596000 [SOTE] Ulcerated Tree Spirit - Frontstab (After breaking stance)
+14598000 [SOTE] Omenkiller - Frontstab (After breaking stance)
+14598001 [SOTE] Omenkiller - Backstab (After breaking stance)
+14621000 [SOTE] Albinauric Archer - Frontstab (After breaking stance)
+14621001 [SOTE] Albinauric Archer - Backstab (After breaking stance)
+14622000 [SOTE] Wolf - Frontstab (After breaking stance)
+14622100 [SOTE] Wolf - Frontstab (After breaking stance)
+14623100 [SOTE] Perfumer - Frontstab (After breaking stance)
+14623101 [SOTE] Perfumer - Backstab (After breaking stance)
+14623200 [SOTE] Glintstone Sorcerer - Frontstab (After breaking stance)
+14623201 [SOTE] Glintstone Sorcerer - Backstab (After breaking stance)
+14623300 [SOTE] Page - Frontstab (After breaking stance)
+14623301 [SOTE] Page - Backstab (After breaking stance)
+14626000 [SOTE] Death Rite Bird - Frontstab (After breaking stance)
+14627000 [SOTE] Royal Revenant - Frontstab (After breaking stance)
+14629000 [SOTE] Misbegotten - Frontstab (After breaking stance)
+14629001 [SOTE] Misbegotten - Backstab (After breaking stance)
+14629100 [SOTE] Scaly Misbegotten - Frontstab (After breaking stance)
+14629101 [SOTE] Scaly Misbegotten - Backstab (After breaking stance)
+14631000 [SOTE] Fallingstar Beast - Frontstab (After breaking stance)
+14632000 [SOTE] Wandering Noble - Frontstab (After breaking stance)
+14632001 [SOTE] Wandering Noble - Backstab (After breaking stance)
+14700000 Fallen Hawks Soldier - Frontstab (After breaking stance)
+14700001 Fallen Hawks Soldier - Backstab (After breaking stance)
+14710000 Ancient Hero of Zamor - Frontstab (After breaking stance)
+14710001 Ancient Hero of Zamor - Backstab (After breaking stance)
+15446000 Flame Chariot - Stab on head
+16315000 Night's Cavalry - Frontstab (After falling off mount)
+16315001 Night's Cavalry - Frontstab (After falling off mount)
+16315002 Night's Cavalry - Frontstab (After falling off mount)
+16315003 Night's Cavalry - Frontstab (After falling off mount)
+16315004 Night's Cavalry - Frontstab (After falling off mount)
+16315005 Night's Cavalry - Frontstab (After falling off mount)
+16315006 Night's Cavalry - Frontstab (After falling off mount)
+16315007 Night's Cavalry - Frontstab (After falling off mount)
+16317000 Albinauric Archer - Frontstab (After falling off mount)
+16317001 Albinauric Archer - Frontstab (After falling off mount)
+16317002 Albinauric Archer - Frontstab (After falling off mount)
+16317003 Albinauric Archer - Frontstab (After falling off mount)
+16317004 Albinauric Archer - Frontstab (After falling off mount)
+16317005 Albinauric Archer - Frontstab (After falling off mount)
+16317006 Albinauric Archer - Frontstab (After falling off mount)
+16317007 Albinauric Archer - Frontstab (After falling off mount)
+16320000 Merchant - Frontstab (After falling off mount)
+16320001 Merchant - Frontstab (After falling off mount)
+16320002 Merchant - Frontstab (After falling off mount)
+16320003 Merchant - Frontstab (After falling off mount)
+16320004 Merchant - Frontstab (After falling off mount)
+16320005 Merchant - Frontstab (After falling off mount)
+16320006 Merchant - Frontstab (After falling off mount)
+16320007 Merchant - Frontstab (After falling off mount)
+16330000 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330001 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330002 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330003 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330004 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330005 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330006 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16330007 Nox Swordstress/Monk/Nightmaiden - Frontstab (After falling off mount)
+16395000 Man-Serpent - Frontstab (After falling off mount)
+16395001 Man-Serpent - Frontstab (After falling off mount)
+16395002 Man-Serpent - Frontstab (After falling off mount)
+16395003 Man-Serpent - Frontstab (After falling off mount)
+16395004 Man-Serpent - Frontstab (After falling off mount)
+16395005 Man-Serpent - Frontstab (After falling off mount)
+16395006 Man-Serpent - Frontstab (After falling off mount)
+16395007 Man-Serpent - Frontstab (After falling off mount)
+16400000 Revenant Follower - Frontstab (After falling off mount)
+16400001 Revenant Follower - Frontstab (After falling off mount)
+16400002 Revenant Follower - Frontstab (After falling off mount)
+16400003 Revenant Follower - Frontstab (After falling off mount)
+16400004 Revenant Follower - Frontstab (After falling off mount)
+16400005 Revenant Follower - Frontstab (After falling off mount)
+16400006 Revenant Follower - Frontstab (After falling off mount)
+16400007 Revenant Follower - Frontstab (After falling off mount)
+16405000 Kaiden Sellsword - Frontstab (After falling off mount)
+16405001 Kaiden Sellsword - Frontstab (After falling off mount)
+16405002 Kaiden Sellsword - Frontstab (After falling off mount)
+16405003 Kaiden Sellsword - Frontstab (After falling off mount)
+16405004 Kaiden Sellsword - Frontstab (After falling off mount)
+16405005 Kaiden Sellsword - Frontstab (After falling off mount)
+16405006 Kaiden Sellsword - Frontstab (After falling off mount)
+16405007 Kaiden Sellsword - Frontstab (After falling off mount)
+16435000 Lordsworn Knight - Frontstab (After falling off mount)
+16435001 Lordsworn Knight - Frontstab (After falling off mount)
+16435002 Lordsworn Knight - Frontstab (After falling off mount)
+16435003 Lordsworn Knight - Frontstab (After falling off mount)
+16435004 Lordsworn Knight - Frontstab (After falling off mount)
+16435005 Lordsworn Knight - Frontstab (After falling off mount)
+16435006 Lordsworn Knight - Frontstab (After falling off mount)
+16435007 Lordsworn Knight - Frontstab (After falling off mount)
+16435100 Godrick Knight - Frontstab (After falling off mount)
+16435101 Godrick Knight - Frontstab (After falling off mount)
+16435102 Godrick Knight - Frontstab (After falling off mount)
+16435103 Godrick Knight - Frontstab (After falling off mount)
+16435104 Godrick Knight - Frontstab (After falling off mount)
+16435105 Godrick Knight - Frontstab (After falling off mount)
+16435106 Godrick Knight - Frontstab (After falling off mount)
+16435107 Godrick Knight - Frontstab (After falling off mount)
+16435200 Cuckoo Knight - Frontstab (After falling off mount)
+16435201 Cuckoo Knight - Frontstab (After falling off mount)
+16435202 Cuckoo Knight - Frontstab (After falling off mount)
+16435203 Cuckoo Knight - Frontstab (After falling off mount)
+16435204 Cuckoo Knight - Frontstab (After falling off mount)
+16435205 Cuckoo Knight - Frontstab (After falling off mount)
+16435206 Cuckoo Knight - Frontstab (After falling off mount)
+16435207 Cuckoo Knight - Frontstab (After falling off mount)
+16435300 Leyndell Knight - Frontstab (After falling off mount)
+16435301 Leyndell Knight - Frontstab (After falling off mount)
+16435302 Leyndell Knight - Frontstab (After falling off mount)
+16435303 Leyndell Knight - Frontstab (After falling off mount)
+16435304 Leyndell Knight - Frontstab (After falling off mount)
+16435305 Leyndell Knight - Frontstab (After falling off mount)
+16435306 Leyndell Knight - Frontstab (After falling off mount)
+16435307 Leyndell Knight - Frontstab (After falling off mount)
+16435400 Redmane Knight - Frontstab (After falling off mount)
+16435401 Redmane Knight - Frontstab (After falling off mount)
+16435402 Redmane Knight - Frontstab (After falling off mount)
+16435403 Redmane Knight - Frontstab (After falling off mount)
+16435404 Redmane Knight - Frontstab (After falling off mount)
+16435405 Redmane Knight - Frontstab (After falling off mount)
+16435406 Redmane Knight - Frontstab (After falling off mount)
+16435407 Redmane Knight - Frontstab (After falling off mount)
+16435500 Mausoleum Knight - Frontstab (After falling off mount)
+16435501 Mausoleum Knight - Frontstab (After falling off mount)
+16435502 Mausoleum Knight - Frontstab (After falling off mount)
+16435503 Mausoleum Knight - Frontstab (After falling off mount)
+16435504 Mausoleum Knight - Frontstab (After falling off mount)
+16435505 Mausoleum Knight - Frontstab (After falling off mount)
+16435506 Mausoleum Knight - Frontstab (After falling off mount)
+16435507 Mausoleum Knight - Frontstab (After falling off mount)
+16435600 Haligtree Knight - Frontstab (After falling off mount)
+16435601 Haligtree Knight - Frontstab (After falling off mount)
+16435602 Haligtree Knight - Frontstab (After falling off mount)
+16435603 Haligtree Knight - Frontstab (After falling off mount)
+16435604 Haligtree Knight - Frontstab (After falling off mount)
+16435605 Haligtree Knight - Frontstab (After falling off mount)
+16435606 Haligtree Knight - Frontstab (After falling off mount)
+16435607 Haligtree Knight - Frontstab (After falling off mount)
+16435800 Unused? - Frontstab (After falling off mount)
+16435801 Unused? - Frontstab (After falling off mount)
+16435802 Unused? - Frontstab (After falling off mount)
+16435803 Unused? - Frontstab (After falling off mount)
+16435804 Unused? - Frontstab (After falling off mount)
+16435805 Unused? - Frontstab (After falling off mount)
+16435806 Unused? - Frontstab (After falling off mount)
+16435807 Unused? - Frontstab (After falling off mount)
+16584000 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584001 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584002 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584003 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584004 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584005 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584006 [SOTE] Black Knight - Frontstab (After falling off mount)
+16584007 [SOTE] Black Knight - Frontstab (After falling off mount)
+16621000 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621001 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621002 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621003 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621004 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621005 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621006 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+16621007 [SOTE] Albinauric Archer - Frontstab (After falling off mount)
+17227000 Giant Crab - Frontstab (In sleep state)
+17227200 Giant Black Crab - Frontstab (In sleep state)
+17227400 Giant Albinauric Crab - Frontstab (In sleep state)
+17227600 Giant Death Crab - Frontstab (In sleep state)
+17300000 Exile Soldier - Frontstab (In sleep state)
+17300001 Exile Soldier - Frontstab (In sleep state)
+17300002 Exile Soldier - Frontstab (In sleep state)
+17300003 Exile Soldier - Frontstab (In sleep state)
+17300004 Exile Soldier - Frontstab (In sleep state)
+17300005 Exile Soldier - Frontstab (In sleep state)
+17300006 Exile Soldier - Frontstab (In sleep state)
+17300007 Exile Soldier - Frontstab (In sleep state)
+17302000 Large Exile Soldier - Frontstab (In sleep state)
+17302001 Large Exile Soldier - Frontstab (In sleep state)
+17302002 Large Exile Soldier - Frontstab (In sleep state)
+17302003 Large Exile Soldier - Frontstab (In sleep state)
+17302004 Large Exile Soldier - Frontstab (In sleep state)
+17302005 Large Exile Soldier - Frontstab (In sleep state)
+17302006 Large Exile Soldier - Frontstab (In sleep state)
+17302007 Large Exile Soldier - Frontstab (In sleep state)
+17307000 Dominula Celebrant - Frontstab (In sleep state)
+17307001 Dominula Celebrant - Frontstab (In sleep state)
+17307002 Dominula Celebrant - Frontstab (In sleep state)
+17307003 Dominula Celebrant - Frontstab (In sleep state)
+17307004 Dominula Celebrant - Frontstab (In sleep state)
+17307005 Dominula Celebrant - Frontstab (In sleep state)
+17307006 Dominula Celebrant - Frontstab (In sleep state)
+17307007 Dominula Celebrant - Frontstab (In sleep state)
+17317000 Albinauric Archer - Frontstab (In sleep state)
+17317001 Albinauric Archer - Frontstab (In sleep state)
+17317002 Albinauric Archer - Frontstab (In sleep state)
+17317003 Albinauric Archer - Frontstab (In sleep state)
+17317004 Albinauric Archer - Frontstab (In sleep state)
+17317005 Albinauric Archer - Frontstab (In sleep state)
+17317006 Albinauric Archer - Frontstab (In sleep state)
+17317007 Albinauric Archer - Frontstab (In sleep state)
+17318000 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318001 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318002 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318003 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318004 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318005 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318006 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318007 Albinauric Archer's Wolf - Frontstab (In sleep state)
+17318100 Red Wolf of Radagon - Frontstab (In sleep state)
+17336000 Ancestral Follower - Frontstab (In sleep state)
+17336001 Ancestral Follower - Frontstab (In sleep state)
+17336002 Ancestral Follower - Frontstab (In sleep state)
+17336003 Ancestral Follower - Frontstab (In sleep state)
+17336004 Ancestral Follower - Frontstab (In sleep state)
+17336005 Ancestral Follower - Frontstab (In sleep state)
+17336006 Ancestral Follower - Frontstab (In sleep state)
+17336007 Ancestral Follower - Frontstab (In sleep state)
+17336100 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336101 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336102 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336103 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336104 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336105 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336106 Putrid Ancestral Follower - Frontstab (In sleep state)
+17336107 Putrid Ancestral Follower - Frontstab (In sleep state)
+17345000 Misbegotten - Frontstab (In sleep state)
+17345001 Misbegotten - Frontstab (In sleep state)
+17345002 Misbegotten - Frontstab (In sleep state)
+17345003 Misbegotten - Frontstab (In sleep state)
+17345004 Misbegotten - Frontstab (In sleep state)
+17345005 Misbegotten - Frontstab (In sleep state)
+17345006 Misbegotten - Frontstab (In sleep state)
+17345007 Misbegotten - Frontstab (In sleep state)
+17345100 Scaly Misbegotten - Frontstab (In sleep state)
+17345101 Scaly Misbegotten - Frontstab (In sleep state)
+17345102 Scaly Misbegotten - Frontstab (In sleep state)
+17345103 Scaly Misbegotten - Frontstab (In sleep state)
+17345104 Scaly Misbegotten - Frontstab (In sleep state)
+17345105 Scaly Misbegotten - Frontstab (In sleep state)
+17345106 Scaly Misbegotten - Frontstab (In sleep state)
+17345107 Scaly Misbegotten - Frontstab (In sleep state)
+17347000 Albinauric - Frontstab (In sleep state)
+17347001 Albinauric - Frontstab (In sleep state)
+17347002 Albinauric - Frontstab (In sleep state)
+17347003 Albinauric - Frontstab (In sleep state)
+17347004 Albinauric - Frontstab (In sleep state)
+17347005 Albinauric - Frontstab (In sleep state)
+17347006 Albinauric - Frontstab (In sleep state)
+17347007 Albinauric - Frontstab (In sleep state)
+17347100 Large Albinauric - Frontstab (In sleep state)
+17347101 Large Albinauric - Frontstab (In sleep state)
+17347102 Large Albinauric - Frontstab (In sleep state)
+17347103 Large Albinauric - Frontstab (In sleep state)
+17347104 Large Albinauric - Frontstab (In sleep state)
+17347105 Large Albinauric - Frontstab (In sleep state)
+17347106 Large Albinauric - Frontstab (In sleep state)
+17347107 Large Albinauric - Frontstab (In sleep state)
+17356000 Godskin Apostle - Frontstab (In sleep state)
+17357000 Godskin Noble - Frontstab (In sleep state)
+17361000 Oracle Envoy - Frontstab (In sleep state)
+17362000 Large Oracle Envoy - Frontstab (In sleep state)
+17363000 Giant Oracle Envoy - Frontstab (In sleep state)
+17365000 Guardian - Frontstab (In sleep state)
+17365001 Guardian - Frontstab (In sleep state)
+17365002 Guardian - Frontstab (In sleep state)
+17365003 Guardian - Frontstab (In sleep state)
+17365004 Guardian - Frontstab (In sleep state)
+17365005 Guardian - Frontstab (In sleep state)
+17365006 Guardian - Frontstab (In sleep state)
+17365007 Guardian - Frontstab (In sleep state)
+17366000 Commoner - Frontstab (In sleep state)
+17366001 Commoner - Frontstab (In sleep state)
+17366002 Commoner - Frontstab (In sleep state)
+17366003 Commoner - Frontstab (In sleep state)
+17366004 Commoner - Frontstab (In sleep state)
+17366005 Commoner - Frontstab (In sleep state)
+17366006 Commoner - Frontstab (In sleep state)
+17366007 Commoner - Frontstab (In sleep state)
+17366100 Putrid Corpse - Frontstab (In sleep state)
+17366101 Putrid Corpse - Frontstab (In sleep state)
+17366102 Putrid Corpse - Frontstab (In sleep state)
+17366103 Putrid Corpse - Frontstab (In sleep state)
+17366104 Putrid Corpse - Frontstab (In sleep state)
+17366105 Putrid Corpse - Frontstab (In sleep state)
+17366106 Putrid Corpse - Frontstab (In sleep state)
+17366107 Putrid Corpse - Frontstab (In sleep state)
+17366200 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366201 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366202 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366203 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366204 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366205 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366206 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366207 Putrid Corpse (Large) - Frontstab (In sleep state)
+17366500 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366501 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366502 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366503 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366504 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366505 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366506 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366507 Gatekeeper Gostoc - Frontstab (In sleep state)
+17366600 The Noble Goldmask - Frontstab (In sleep state)
+17366601 The Noble Goldmask - Frontstab (In sleep state)
+17366602 The Noble Goldmask - Frontstab (In sleep state)
+17366603 The Noble Goldmask - Frontstab (In sleep state)
+17366604 The Noble Goldmask - Frontstab (In sleep state)
+17366605 The Noble Goldmask - Frontstab (In sleep state)
+17366606 The Noble Goldmask - Frontstab (In sleep state)
+17366607 The Noble Goldmask - Frontstab (In sleep state)
+17367000 Elder Albinauric - Frontstab (In sleep state)
+17367001 Elder Albinauric - Frontstab (In sleep state)
+17367002 Elder Albinauric - Frontstab (In sleep state)
+17367003 Elder Albinauric - Frontstab (In sleep state)
+17367004 Elder Albinauric - Frontstab (In sleep state)
+17367005 Elder Albinauric - Frontstab (In sleep state)
+17367006 Elder Albinauric - Frontstab (In sleep state)
+17367007 Elder Albinauric - Frontstab (In sleep state)
+17370400 Battlemage - Frontstab (In sleep state)
+17370401 Battlemage - Frontstab (In sleep state)
+17370402 Battlemage - Frontstab (In sleep state)
+17370403 Battlemage - Frontstab (In sleep state)
+17370404 Battlemage - Frontstab (In sleep state)
+17370405 Battlemage - Frontstab (In sleep state)
+17370406 Battlemage - Frontstab (In sleep state)
+17370407 Battlemage - Frontstab (In sleep state)
+17375000 Clayman - Frontstab (In sleep state)
+17375001 Clayman - Frontstab (In sleep state)
+17375002 Clayman - Frontstab (In sleep state)
+17375003 Clayman - Frontstab (In sleep state)
+17375004 Clayman - Frontstab (In sleep state)
+17375005 Clayman - Frontstab (In sleep state)
+17375006 Clayman - Frontstab (In sleep state)
+17375007 Clayman - Frontstab (In sleep state)
+17381000 Kindred of Rot - Frontstab (In sleep state)
+17381001 Kindred of Rot - Frontstab (In sleep state)
+17381002 Kindred of Rot - Frontstab (In sleep state)
+17381003 Kindred of Rot - Frontstab (In sleep state)
+17381004 Kindred of Rot - Frontstab (In sleep state)
+17381005 Kindred of Rot - Frontstab (In sleep state)
+17381006 Kindred of Rot - Frontstab (In sleep state)
+17381007 Kindred of Rot - Frontstab (In sleep state)
+17395000 Man-Serpent - Frontstab (In sleep state)
+17395001 Man-Serpent - Frontstab (In sleep state)
+17395002 Man-Serpent - Frontstab (In sleep state)
+17395003 Man-Serpent - Frontstab (In sleep state)
+17395004 Man-Serpent - Frontstab (In sleep state)
+17395005 Man-Serpent - Frontstab (In sleep state)
+17395006 Man-Serpent - Frontstab (In sleep state)
+17395007 Man-Serpent - Frontstab (In sleep state)
+17397000 Azula Beastman - Frontstab (In sleep state)
+17397001 Azula Beastman - Frontstab (In sleep state)
+17397002 Azula Beastman - Frontstab (In sleep state)
+17397003 Azula Beastman - Frontstab (In sleep state)
+17397004 Azula Beastman - Frontstab (In sleep state)
+17397005 Azula Beastman - Frontstab (In sleep state)
+17397006 Azula Beastman - Frontstab (In sleep state)
+17397007 Azula Beastman - Frontstab (In sleep state)
+17409000 Giant Rat - Frontstab (In sleep state)
+17410000 Demi-Human - Frontstab (In sleep state)
+17410001 Demi-Human - Frontstab (In sleep state)
+17410002 Demi-Human - Frontstab (In sleep state)
+17410003 Demi-Human - Frontstab (In sleep state)
+17410004 Demi-Human - Frontstab (In sleep state)
+17410005 Demi-Human - Frontstab (In sleep state)
+17410006 Demi-Human - Frontstab (In sleep state)
+17410007 Demi-Human - Frontstab (In sleep state)
+17410100 Large Demi-Human - Frontstab (In sleep state)
+17410101 Large Demi-Human - Frontstab (In sleep state)
+17410102 Large Demi-Human - Frontstab (In sleep state)
+17410103 Large Demi-Human - Frontstab (In sleep state)
+17410104 Large Demi-Human - Frontstab (In sleep state)
+17410105 Large Demi-Human - Frontstab (In sleep state)
+17410106 Large Demi-Human - Frontstab (In sleep state)
+17410107 Large Demi-Human - Frontstab (In sleep state)
+17412000 Demi-Human Chief - Frontstab (In sleep state)
+17412001 Demi-Human Chief - Frontstab (In sleep state)
+17412002 Demi-Human Chief - Frontstab (In sleep state)
+17412003 Demi-Human Chief - Frontstab (In sleep state)
+17412004 Demi-Human Chief - Frontstab (In sleep state)
+17412005 Demi-Human Chief - Frontstab (In sleep state)
+17412006 Demi-Human Chief - Frontstab (In sleep state)
+17412007 Demi-Human Chief - Frontstab (In sleep state)
+17413000 Demi-Human Queen - Frontstab (In sleep state)
+17422000 Giant Land Octopus - Frontstab (In sleep state)
+17428000 Giant Ant - Frontstab (In sleep state)
+17428002 Giant Ant - Frontstab (In sleep state)
+17428003 Giant Ant - Frontstab (In sleep state)
+17430000 Wandering Noble - Frontstab (In sleep state)
+17430001 Wandering Noble - Frontstab (In sleep state)
+17430002 Wandering Noble - Frontstab (In sleep state)
+17430003 Wandering Noble - Frontstab (In sleep state)
+17430004 Wandering Noble - Frontstab (In sleep state)
+17430005 Wandering Noble - Frontstab (In sleep state)
+17430006 Wandering Noble - Frontstab (In sleep state)
+17430007 Wandering Noble - Frontstab (In sleep state)
+17431000 Lordsworn Soldier - Frontstab (In sleep state)
+17431001 Lordsworn Soldier - Frontstab (In sleep state)
+17431002 Lordsworn Soldier - Frontstab (In sleep state)
+17431003 Lordsworn Soldier - Frontstab (In sleep state)
+17431004 Lordsworn Soldier - Frontstab (In sleep state)
+17431005 Lordsworn Soldier - Frontstab (In sleep state)
+17431006 Lordsworn Soldier - Frontstab (In sleep state)
+17431007 Lordsworn Soldier - Frontstab (In sleep state)
+17431100 Godrick Soldier - Frontstab (In sleep state)
+17431101 Godrick Soldier - Frontstab (In sleep state)
+17431102 Godrick Soldier - Frontstab (In sleep state)
+17431103 Godrick Soldier - Frontstab (In sleep state)
+17431104 Godrick Soldier - Frontstab (In sleep state)
+17431105 Godrick Soldier - Frontstab (In sleep state)
+17431106 Godrick Soldier - Frontstab (In sleep state)
+17431107 Godrick Soldier - Frontstab (In sleep state)
+17431200 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431201 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431202 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431203 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431204 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431205 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431206 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431207 Raya Lucaria Soldier - Frontstab (In sleep state)
+17431300 Leyndell Soldier - Frontstab (In sleep state)
+17431301 Leyndell Soldier - Frontstab (In sleep state)
+17431302 Leyndell Soldier - Frontstab (In sleep state)
+17431303 Leyndell Soldier - Frontstab (In sleep state)
+17431304 Leyndell Soldier - Frontstab (In sleep state)
+17431305 Leyndell Soldier - Frontstab (In sleep state)
+17431306 Leyndell Soldier - Frontstab (In sleep state)
+17431307 Leyndell Soldier - Frontstab (In sleep state)
+17431400 Radahn Soldier - Frontstab (In sleep state)
+17431401 Radahn Soldier - Frontstab (In sleep state)
+17431402 Radahn Soldier - Frontstab (In sleep state)
+17431403 Radahn Soldier - Frontstab (In sleep state)
+17431404 Radahn Soldier - Frontstab (In sleep state)
+17431405 Radahn Soldier - Frontstab (In sleep state)
+17431406 Radahn Soldier - Frontstab (In sleep state)
+17431407 Radahn Soldier - Frontstab (In sleep state)
+17431500 Mausoleum Soldier - Frontstab (In sleep state)
+17431501 Mausoleum Soldier - Frontstab (In sleep state)
+17431502 Mausoleum Soldier - Frontstab (In sleep state)
+17431503 Mausoleum Soldier - Frontstab (In sleep state)
+17431504 Mausoleum Soldier - Frontstab (In sleep state)
+17431505 Mausoleum Soldier - Frontstab (In sleep state)
+17431506 Mausoleum Soldier - Frontstab (In sleep state)
+17431507 Mausoleum Soldier - Frontstab (In sleep state)
+17431600 Haligtree Soldier - Frontstab (In sleep state)
+17431601 Haligtree Soldier - Frontstab (In sleep state)
+17431602 Haligtree Soldier - Frontstab (In sleep state)
+17431603 Haligtree Soldier - Frontstab (In sleep state)
+17431604 Haligtree Soldier - Frontstab (In sleep state)
+17431605 Haligtree Soldier - Frontstab (In sleep state)
+17431606 Haligtree Soldier - Frontstab (In sleep state)
+17431607 Haligtree Soldier - Frontstab (In sleep state)
+17432100 Vulgar Militia - Frontstab (In sleep state)
+17432101 Vulgar Militia - Frontstab (In sleep state)
+17432102 Vulgar Militia - Frontstab (In sleep state)
+17432103 Vulgar Militia - Frontstab (In sleep state)
+17432104 Vulgar Militia - Frontstab (In sleep state)
+17432105 Vulgar Militia - Frontstab (In sleep state)
+17432106 Vulgar Militia - Frontstab (In sleep state)
+17432107 Vulgar Militia - Frontstab (In sleep state)
+17434000 Mad Pumpkin Head - Frontstab (In sleep state)
+17434001 Mad Pumpkin Head - Frontstab (In sleep state)
+17434002 Mad Pumpkin Head - Frontstab (In sleep state)
+17434003 Mad Pumpkin Head - Frontstab (In sleep state)
+17434004 Mad Pumpkin Head - Frontstab (In sleep state)
+17434006 Mad Pumpkin Head - Frontstab (In sleep state)
+17434007 Mad Pumpkin Head - Frontstab (In sleep state)
+17437000 Foot Soldier - Frontstab (In sleep state)
+17437001 Foot Soldier - Frontstab (In sleep state)
+17437002 Foot Soldier - Frontstab (In sleep state)
+17437003 Foot Soldier - Frontstab (In sleep state)
+17437004 Foot Soldier - Frontstab (In sleep state)
+17437005 Foot Soldier - Frontstab (In sleep state)
+17437006 Foot Soldier - Frontstab (In sleep state)
+17437007 Foot Soldier - Frontstab (In sleep state)
+17437100 Godrick Foot Soldier - Frontstab (In sleep state)
+17437101 Godrick Foot Soldier - Frontstab (In sleep state)
+17437102 Godrick Foot Soldier - Frontstab (In sleep state)
+17437103 Godrick Foot Soldier - Frontstab (In sleep state)
+17437104 Godrick Foot Soldier - Frontstab (In sleep state)
+17437105 Godrick Foot Soldier - Frontstab (In sleep state)
+17437106 Godrick Foot Soldier - Frontstab (In sleep state)
+17437107 Godrick Foot Soldier - Frontstab (In sleep state)
+17437200 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437201 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437202 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437203 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437204 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437205 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437206 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437207 Raya Lucaria Foot Soldier - Frontstab (In sleep state)
+17437300 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437301 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437302 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437303 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437304 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437305 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437306 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437307 Leyndell Foot Soldier - Frontstab (In sleep state)
+17437400 Radahn Foot Soldier - Frontstab (In sleep state)
+17437401 Radahn Foot Soldier - Frontstab (In sleep state)
+17437402 Radahn Foot Soldier - Frontstab (In sleep state)
+17437403 Radahn Foot Soldier - Frontstab (In sleep state)
+17437404 Radahn Foot Soldier - Frontstab (In sleep state)
+17437405 Radahn Foot Soldier - Frontstab (In sleep state)
+17437406 Radahn Foot Soldier - Frontstab (In sleep state)
+17437407 Radahn Foot Soldier - Frontstab (In sleep state)
+17437500 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437501 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437502 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437503 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437504 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437505 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437506 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437507 Mausoleum Foot Soldier - Frontstab (In sleep state)
+17437600 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437601 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437602 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437603 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437604 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437605 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437606 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437607 Haligtree Foot Soldier - Frontstab (In sleep state)
+17437700 Highwayman - Frontstab (In sleep state)
+17437701 Highwayman - Frontstab (In sleep state)
+17437702 Highwayman - Frontstab (In sleep state)
+17437703 Highwayman - Frontstab (In sleep state)
+17437704 Highwayman - Frontstab (In sleep state)
+17437705 Highwayman - Frontstab (In sleep state)
+17437706 Highwayman - Frontstab (In sleep state)
+17437707 Highwayman - Frontstab (In sleep state)
+17438000 Starcaller - Frontstab (In sleep state)
+17438001 Starcaller - Frontstab (In sleep state)
+17438002 Starcaller - Frontstab (In sleep state)
+17438003 Starcaller - Frontstab (In sleep state)
+17438004 Starcaller - Frontstab (In sleep state)
+17438005 Starcaller - Frontstab (In sleep state)
+17438006 Starcaller - Frontstab (In sleep state)
+17438007 Starcaller - Frontstab (In sleep state)
+17438100 Guilty - Frontstab (In sleep state)
+17438101 Guilty - Frontstab (In sleep state)
+17438102 Guilty - Frontstab (In sleep state)
+17438103 Guilty - Frontstab (In sleep state)
+17438104 Guilty - Frontstab (In sleep state)
+17438105 Guilty - Frontstab (In sleep state)
+17438106 Guilty - Frontstab (In sleep state)
+17438107 Guilty - Frontstab (In sleep state)
+17438200 Stonedigger - Frontstab (In sleep state)
+17438201 Stonedigger - Frontstab (In sleep state)
+17438202 Stonedigger - Frontstab (In sleep state)
+17438203 Stonedigger - Frontstab (In sleep state)
+17438204 Stonedigger - Frontstab (In sleep state)
+17438205 Stonedigger - Frontstab (In sleep state)
+17438206 Stonedigger - Frontstab (In sleep state)
+17438207 Stonedigger - Frontstab (In sleep state)
+17438300 Glintstone Digger - Frontstab (In sleep state)
+17438301 Glintstone Digger - Frontstab (In sleep state)
+17438302 Glintstone Digger - Frontstab (In sleep state)
+17438303 Glintstone Digger - Frontstab (In sleep state)
+17438304 Glintstone Digger - Frontstab (In sleep state)
+17438305 Glintstone Digger - Frontstab (In sleep state)
+17438306 Glintstone Digger - Frontstab (In sleep state)
+17438307 Glintstone Digger - Frontstab (In sleep state)
+17438400 Large Glintstone Digger - Frontstab (In sleep state)
+17438401 Large Glintstone Digger - Frontstab (In sleep state)
+17438402 Large Glintstone Digger - Frontstab (In sleep state)
+17438403 Large Glintstone Digger - Frontstab (In sleep state)
+17438404 Large Glintstone Digger - Frontstab (In sleep state)
+17438405 Large Glintstone Digger - Frontstab (In sleep state)
+17438406 Large Glintstone Digger - Frontstab (In sleep state)
+17438407 Large Glintstone Digger - Frontstab (In sleep state)
+17438500 Disciple of Rot - Frontstab (In sleep state)
+17438501 Disciple of Rot - Frontstab (In sleep state)
+17438502 Disciple of Rot - Frontstab (In sleep state)
+17438503 Disciple of Rot - Frontstab (In sleep state)
+17438504 Disciple of Rot - Frontstab (In sleep state)
+17438505 Disciple of Rot - Frontstab (In sleep state)
+17438506 Disciple of Rot - Frontstab (In sleep state)
+17438507 Disciple of Rot - Frontstab (In sleep state)
+17442000 Giant Crayfish - Frontstab (In sleep state)
+17446000 Flame Chariot - Frontstab (In sleep state)
+17448000 Miranda Blossom - Frontstab (In sleep state)
+17448200 Rotten Miranda Blossom - Frontstab (In sleep state)
+17450000 Flying Dragon - Frontstab (In sleep state)
+17450100 Decaying Ekzykes - Frontstab (In sleep state)
+17450200 Glintstone Dragon - Frontstab (In sleep state)
+17450300 Borealis the Freezing Fog - Frontstab (In sleep state)
+17450500 Flying Dragon (Small) - Frontstab (In sleep state)
+17455000 Giant Dog - Frontstab (In sleep state)
+17456000 Giant Crow - Frontstab (In sleep state)
+17456100 Bloodbane Giant Crow - Frontstab (In sleep state)
+17460000 Troll - Frontstab (In sleep state)
+17460100 Troll Knight - Frontstab (In sleep state)
+17460200 Snowfield Troll - Frontstab (In sleep state)
+17460300 Stonedigger Troll - Frontstab (In sleep state)
+17460400 Smithing Master Iji - Frontstab (In sleep state)
+17463000 Runebear - Frontstab (In sleep state)
+17508000 [SOTE] Bloodfiend - Frontstab (In sleep state)
+17519000 [SOTE] Spider Scorpion - Frontstab (In sleep state)
+17519200 [SOTE] Spider Scorpion - Frontstab (In sleep state)
+17524000 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524001 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524002 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524003 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524004 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524005 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524006 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524007 [SOTE] Commoner (Pot) - Frontstab (In sleep state)
+17524100 [SOTE] Commoner - Frontstab (In sleep state)
+17524101 [SOTE] Commoner - Frontstab (In sleep state)
+17524102 [SOTE] Commoner - Frontstab (In sleep state)
+17524103 [SOTE] Commoner - Frontstab (In sleep state)
+17524104 [SOTE] Commoner - Frontstab (In sleep state)
+17524105 [SOTE] Commoner - Frontstab (In sleep state)
+17524106 [SOTE] Commoner - Frontstab (In sleep state)
+17524107 [SOTE] Commoner - Frontstab (In sleep state)
+17527000 [SOTE] Jar Innards - Frontstab (In sleep state)
+17527100 [SOTE] Jar Innards - Frontstab (In sleep state)
+17538000 [SOTE] Miranda Blossom - Frontstab (In sleep state)
+17539000 [SOTE] Troll - Frontstab (In sleep state)
+17539100 [SOTE] Troll Knight - Frontstab (In sleep state)
+17539200 [SOTE] Troll - Unknown - Frontstab (In sleep state)
+17551100 [SOTE] Shade - Frontstab (In sleep state)
+17551101 [SOTE] Shade - Frontstab (In sleep state)
+17551102 [SOTE] Shade - Frontstab (In sleep state)
+17551103 [SOTE] Shade - Frontstab (In sleep state)
+17551104 [SOTE] Shade - Frontstab (In sleep state)
+17551105 [SOTE] Shade - Frontstab (In sleep state)
+17551106 [SOTE] Shade - Frontstab (In sleep state)
+17551107 [SOTE] Shade - Frontstab (In sleep state)
+17551200 [SOTE] Shade - Frontstab (In sleep state)
+17551201 [SOTE] Shade - Frontstab (In sleep state)
+17551202 [SOTE] Shade - Frontstab (In sleep state)
+17551203 [SOTE] Shade - Frontstab (In sleep state)
+17551204 [SOTE] Shade - Frontstab (In sleep state)
+17551205 [SOTE] Shade - Frontstab (In sleep state)
+17551206 [SOTE] Shade - Frontstab (In sleep state)
+17551207 [SOTE] Shade - Frontstab (In sleep state)
+17558000 [SOTE] Jagged Peak Drake - Frontstab (In sleep state)
+17558100 [SOTE] Jagged Peak Drake - Frontstab (In sleep state)
+17563000 [SOTE] Giant Crayfish - Frontstab (In sleep state)
+17564000 [SOTE] Giant Crab - Frontstab (In sleep state)
+17565100 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565101 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565102 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565103 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565104 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565105 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565106 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17565107 [SOTE] Messmer Foot Soldier - Frontstab (In sleep state)
+17566100 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566101 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566102 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566103 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566104 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566105 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566106 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17566107 [SOTE] Shadow Militia - Frontstab (In sleep state)
+17570000 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570001 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570002 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570003 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570004 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570005 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570006 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570007 [SOTE] Demi-Human - Frontstab (In sleep state)
+17570100 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570101 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570102 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570103 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570104 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570105 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570106 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17570107 [SOTE] Demi-Human (Large) - Frontstab (In sleep state)
+17572000 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572001 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572002 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572003 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572004 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572005 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572006 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17572007 [SOTE] Demi-Human Chief - Frontstab (In sleep state)
+17573000 [SOTE] Demi-Human Queen - Frontstab (In sleep state)
+17574000 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574001 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574002 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574003 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574004 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574005 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574006 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17574007 [SOTE] Kindred of Rot - Frontstab (In sleep state)
+17576100 [SOTE] Giant Rat - Frontstab (In sleep state)
+17582000 [SOTE] Great Red Bear - Frontstab (In sleep state)
+17583000 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583001 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583002 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583003 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583004 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583005 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583006 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17583007 [SOTE] Messmer Soldier - Frontstab (In sleep state)
+17588000 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588001 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588002 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588003 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588004 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588005 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588006 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17588007 [SOTE] Catacombs Sorcerer - Frontstab (In sleep state)
+17621000 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621001 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621002 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621003 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621004 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621005 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621006 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17621007 [SOTE] Albinauric Archer - Frontstab (In sleep state)
+17622000 [SOTE] Wolf - Frontstab (In sleep state)
+17622001 [SOTE] Wolf - Frontstab (In sleep state)
+17622002 [SOTE] Wolf - Frontstab (In sleep state)
+17622003 [SOTE] Wolf - Frontstab (In sleep state)
+17622004 [SOTE] Wolf - Frontstab (In sleep state)
+17622005 [SOTE] Wolf - Frontstab (In sleep state)
+17622006 [SOTE] Wolf - Frontstab (In sleep state)
+17622007 [SOTE] Wolf - Frontstab (In sleep state)
+17622100 [SOTE] Wolf - Frontstab (In sleep state)
+17629000 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629001 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629002 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629003 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629004 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629005 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629006 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629007 [SOTE] Misbegotten - Frontstab (In sleep state)
+17629100 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629101 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629102 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629103 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629104 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629105 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629106 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17629107 [SOTE] Scaly Misbegotten - Frontstab (In sleep state)
+17632000 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632001 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632002 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632003 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632004 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632005 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632006 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17632007 [SOTE] Wandering Noble - Frontstab (In sleep state)
+17700000 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700001 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700002 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700003 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700004 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700005 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700006 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700007 Fallen Hawks Soldier - Frontstab (In sleep state)
+17700100 Unused? - Frontstab (In sleep state)
+17700101 Unused? - Frontstab (In sleep state)
+17700102 Unused? - Frontstab (In sleep state)
+17700103 Unused? - Frontstab (In sleep state)
+17700104 Unused? - Frontstab (In sleep state)
+17700105 Unused? - Frontstab (In sleep state)
+17700106 Unused? - Frontstab (In sleep state)
+17700107 Unused? - Frontstab (In sleep state)
+20428000 Nox Swordstress/Monk/Nightmaiden - Backstab (by Ant)
+30000000 Player - Frontstab Player (After a parry)
+31355000 Sanguine noble - Backstab Player
+31366000 Commoner - Backstab Player
+31516000 Fire Knight - Backstab Player
+33301000 Banished Knight - Frontstab Player (After a parry)
+33355000 Sanguine noble - Frontstab Player (After a parry)
+34201000 Blaidd - Grab Player No.1 (Multiple Bites)
+34201010 Blaidd - Grab Player No.2 (Big Bite)
+34210000 Black Knife Assassin - Grab Player
+34210010 Black Knife Assassin - Grab Player
+34212000 Malenia- Blade of Miquella - Grab Player
+34213000 Margit - Grab Player
+34214000 Omen - Grab Player
+34219000 Radagon - Grab Player
+34220000 Elden Beast - Grab Player
+34227000 Giant Crab - Grab Player
+34227200 Giant Black Crab - Grab Player
+34227400 Giant Albinauric Crab - Grab Player
+34227600 Giant Death Crab - Grab Player
+34250000 Crucible Knight - Grab Player
+34307000 Dominula Celebrant - Grab
+34308000 Imp - Grab Player
+34310000 Elemer of the Briar - Grab Player
+34332000 Silver Tear - Grab Player
+34340000 Grave Warden Duelist - Grab Player
+34340010 Grave Warden Duelist - Grab Player
+34345000 Misbegotten - Grab Player
+34360000 Alabaster Lord - Grab Player
+34365000 Guardian - Grab Player
+34366100 Putrid Corpse - Grab Player
+34366110 Putrid Corpse - Grab Player
+34366120 Putrid Corpse - Grab Player
+34366130 Putrid Corpse - Grab Player
+34366140 Putrid Corpse - Grab Player
+34366200 Putrid Corpse (Large) - Grab Player
+34366210 Putrid Corpse (Large) - Grab Player
+34366220 Putrid Corpse (Large) - Grab Player
+34366230 Putrid Corpse (Large) - Grab Player
+34366240 Putrid Corpse (Large) - Grab Player
+34366400 Cemetery Shade - Grab Player
+34367000 Elder Albinauric - Grab Player
+34370000 Depraved Perfumer - Grab Player
+34375000 Clayman - Grab Player
+34380000 Cleanrot Knight - Grab Player
+34395000 Man-Serpent - Grab Player No.1
+34395010 Man-Serpent - Grab Player No.2
+34402000 Royal Revenant - Grab Player (Not Used)
+34411000 Demi-Human Shaman - Grab Player
+34413000 Demi-Human Queen - Grab Player
+34414000 Snail - Grab Player
+34417000 Putrid Flesh - Grab Player
+34420000 Man-Bat - Grab Player
+34420100 Operatic Bat - Grab Player
+34422000 Giant Land Octopus - Grab Player
+34424000 Fingercreeper - Grab Player No.1 (Hand Above)
+34424010 Fingercreeper - Grab Player No.2 (Hand Below)
+34428000 Giant Ant - Grab Player
+34432100 Vulgar Militia - Grab Player
+34432110 Vulgar Militia - Grab Player
+34442000 Giant Crayfish - Grab Player
+34447000 Abductor Virgin - Grab Player
+34456000 Giant Crow - Grab Player
+34456100 Bloodbane Giant Crow - Grab Player
+34458000 Giant Wormface - Grab Player
+34462000 Astel- Stars of Darkness - Grab Player No.1 (Jaw)
+34462010 Astel- Stars of Darkness - Grab Player No.2 (Gravitational)
+34462020 Astel- Stars of Darkness - Grab Player No.3 (Hand)
+34463000 Runebear - Grab Player
+34464000 Ulcerated Tree Spirit - Grab Player
+34464010 Ulcerated Tree Spirit - Grab Player
+34468000 Fallingstar Beast - Grab Player No.1 (Jaw)
+34468010 Fallingstar Beast - Grab Player No.2 (Gravitational)
+34471000 God-Devouring Serpent - Grab Player
+34472100 Hoarah Loux - Grab Player No.1 (Vertical Dunk)
+34472110 Hoarah Loux - Grab Player No.2 (Normal Throw)
+34472120 Hoarah Loux - Grab Player No.3 (Diagonal Dunk)
+34475000 Godrick the Grafted - Grab Player
+34498000 Death Bird - Grab Player
+34500000 [SOTE] Commander Gaius - Grab Player
+34501000 [SOTE] Golden Hippopotamus - Grab Player
+34501100 [SOTE] Golden Hippopotamus - Grab Player
+34503000 [SOTE] Romina- Saint of the Bud - Grab Player
+34504000 [SOTE] Curseblade - Grab Player
+34505000 [SOTE] Midra - Human - Grab Player
+34505100 [SOTE] Midra- Lord of Frenzied Flame - Grab Player
+34506000 [SOTE] Lamprey - Grab Player
+34506010 [SOTE] Lamprey - Grab Player
+34507000 [SOTE] Death Knight - Grab Player
+34507001 Unused? - Grab Player
+34508000 [SOTE] Bloodfiend - Grab Player
+34512000 [SOTE] Bayle the Dread - Grab Player
+34513000 [SOTE] Messmer the Impaler - Grab Player
+34516000 [SOTE] Fire Knight - Grab Player
+34517000 [SOTE] Furnace Golem - Grab Player
+34519000 [SOTE] Spider Scorpion - Grab Player
+34519200 [SOTE] Spider Scorpion - Grab Player
+34521000 [SOTE] Divine Beast Dancing Lion - Grab Player
+34522000 [SOTE] Promised Consort Radahn - Grab Player
+34523000 [SOTE] Scadutree Avatar - Grab Player
+34524000 [SOTE] Commoner (Pot) - Grab Player
+34525000 [SOTE] Horned Warrior - Grab Player
+34525010 [SOTE] Horned Warrior - Grab Player
+34527000 [SOTE] Jar Innards - Grab Player
+34527100 [SOTE] Jar Innards - Grab Player
+34528000 [SOTE] Winter-Lantern - Grab Player
+34550000 [SOTE] Living Magma - Grab Player
+34550100 [SOTE] Living Magma - Grab Player
+34551100 [SOTE] Shade - Grab Player
+34551110 [SOTE] Shade - Grab Player
+34551120 [SOTE] Shade - Grab Player
+34551130 [SOTE] Shade - Grab Player
+34551140 [SOTE] Shade - Grab Player
+34551200 [SOTE] Shade - Grab Player
+34551210 [SOTE] Shade - Grab Player
+34551220 [SOTE] Shade - Grab Player
+34551230 [SOTE] Shade - Grab Player
+34551240 [SOTE] Shade - Grab Player
+34551300 [SOTE] Cemetary Shade - Grab Player
+34553000 [SOTE] Man-Bat - Grab Player
+34555000 [SOTE] Fingercreeper - Grab Player No.1 (Hand Above)
+34555010 [SOTE] Fingercreeper - Grab Player No.2 (Hand Below)
+34559000 [SOTE] Putrid Flesh - Grab Player
+34563000 [SOTE] Giant Crayfish - Grab Player
+34564000 [SOTE] Giant Crab - Grab Player
+34566100 [SOTE] Shadow Militia - Grab Player
+34566110 [SOTE] Shadow Militia - Grab Player
+34571000 [SOTE] Demi-Human Shaman - Grab Player
+34573000 [SOTE] Demi-Human Queen - Grab Player
+34578000 [SOTE] Runebear - Grab Player
+34582000 [SOTE] Great Red Bear - Grab Player
+34587000 [SOTE] Imp (Lion Head) - Grab Player
+34590000 [SOTE] Man-Fly - Grab Player
+34596000 [SOTE] Ulcerated Tree Spirit - Grab Player
+34596010 [SOTE] Ulcerated Tree Spirit - Grab Player
+34597000 [SOTE] Abductor Virgin - Grab Player
+34626000 [SOTE] Death Rite Bird - Grab Player
+34627000 [SOTE] Royal Revenant - Grab Player
+34629000 [SOTE] Misbegotten - Grab Player
+34630000 [SOTE] Snail - Grab Player
+34631000 [SOTE] Fallingstar Beast - Grab Player No.1 (Jaw)
+34631010 [SOTE] Fallingstar Beast - Grab Player No.2 (Gravitational)
+35810000 [SOTE] Demi-Human Swordmaster Onze - Grab Player (Throw Behind)
+36210000 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210001 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210002 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210003 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210004 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210005 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210006 Black Knife Assassin - Frontstab Player (After falling off horse)
+36210007 Black Knife Assassin - Frontstab Player (After falling off horse)
+36330000 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330001 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330002 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330003 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330004 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330005 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330006 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36330007 Nox Swordstress/Monk/Nightmaiden - Frontstab Player (After falling off horse)
+36370300 Page - Frontstab Player (After falling off horse)
+36370301 Page - Frontstab Player (After falling off horse)
+36370302 Page - Frontstab Player (After falling off horse)
+36370303 Page - Frontstab Player (After falling off horse)
+36370304 Page - Frontstab Player (After falling off horse)
+36370305 Page - Frontstab Player (After falling off horse)
+36370306 Page - Frontstab Player (After falling off horse)
+36370307 Page - Frontstab Player (After falling off horse)
+36405000 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405001 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405002 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405003 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405004 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405005 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405006 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36405007 Kaiden Sellsword - Frontstab Player (After falling off horse)
+36434000 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434001 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434002 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434003 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434004 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434005 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434006 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36434007 Mad Pumpkin Head - Frontstab Player (After falling off horse)
+36623300 [SOTE] Page - Frontstab Player (After falling off horse)
+36623301 [SOTE] Page - Frontstab Player (After falling off horse)
+36623302 [SOTE] Page - Frontstab Player (After falling off horse)
+36623303 [SOTE] Page - Frontstab Player (After falling off horse)
+36623304 [SOTE] Page - Frontstab Player (After falling off horse)
+36623305 [SOTE] Page - Frontstab Player (After falling off horse)
+36623306 [SOTE] Page - Frontstab Player (After falling off horse)
+36623307 [SOTE] Page - Frontstab Player (After falling off horse)

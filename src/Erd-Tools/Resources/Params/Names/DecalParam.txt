@@ -1,0 +1,192 @@
+0 Empty
+10 No noticeable effect
+20 Poison(?) green square decal that stains character
+30 MASSIVE area covered in permanent small fires with sound and burnt terrain
+40 MASSIVE area covered in permanent blue paint splotch
+100010 No noticeable effect
+100020 No noticeable effect
+300010 Permanent Large purple rift accompanied by an even larger purple light, has small rocks floating upwards from rift
+300011 Permanent Large purple rift accompanied by an even larger purple light, has small rocks floating upwards from rift
+300020 Medium size Blood splatter
+300030 Large Permanent Burnt Impact area
+300031 MASSIVE burnt terrain that fades into a burnt impact area before fully disappearing
+300040 MASSIVE area covered in permanent burnt terrain
+320000 Medium size Black liquid Splatter
+320001 Medium size Black liquid Splatter (different pattern)
+320002 Medium size Black liquid Splatter (Slash pattern)
+320003 Medium size Black liquid Splatter (Thinner Slash pattern)
+320004 Medium size Black liquid Splatter (Thinnest Slash pattern)
+320005 Medium size Black liquid Splatter (Curved Slash pattern)
+320006 Medium size Black liquid Splatter (Curved Slash pattern 2)
+320007 Medium size Black liquid Splatter (Curved Slash pattern 3)
+320008 Medium size Black liquid Splatter (Droplets)
+320009 Medium size Black liquid Splatter (Curved Slash pattern 4)
+320010 Medium size Black liquid Splatter (Curved Slash pattern 5)
+360000 Small size Blood splatter
+400000 Medium burnt terrain that fades into a burnt impact area before fully disappearing
+400010 Large size Blood splatter
+400011 Large size Blood splatter (different pattern)
+400012 Huge size Blood splatter
+400020 Medium size very light layer of snow
+400040 Large size Black liquid Splatter with burnt overlay
+400050 Large size very light layer of snow
+400060 Medium burnt terrain that fades quickly into a burnt impact area before fully disappearing
+400070 Medium glintstone burnt terrain that fades quickly into a burnt impact area before fully disappearing
+400080 Medium size very light layer of snow
+400090 Medium Bright red burnt terrain that fades quickly into a burnt impact area before fully disappearing
+400100 Medium burnt terrain that fades slowly into a burnt impact area before fully disappearing
+400110 Large burnt terrain that fades almost instantly into a burnt impact area before fully disappearing
+401000 Large circular burnt terrain that fades into a burnt impact area before fully disappearing
+401010 Large circular burnt terrain that fades quickly almost into a burnt impact area before fully disappearing
+401020 Large size very light layer of snow
+401021 Large size very light layer of snow
+401030 Large size very light layer of snow with small blue hints
+401040 Large Bright orange mark that fades very quickly into a burnt impact area before fully disappearing
+421500 Tiny Glintstone burn mark that produces small particles floating upwards
+421501 No noticeable Effect
+421502 Tiny Glintstone straight slash mark
+430700 Medium size Blood Splatter
+431800 Large size very light layer of snow
+433000 Small size Bright white glowing Splatter
+435500 Massive deep red blood Splatter with bright red outline
+435505 Large circular bright red blood splatter that turns deep red and shiny
+436610 Large pool of dark yellow vomit
+436611 Large pool of dark green and black vomit
+436612 Large pool of dull yellow vomit
+436613 Large pool of dark green and yellow vomit
+436620 Large size light pink Splatter
+436621 Large size Dirty blood Splatter
+436622 Large size light pink Splatter
+436623 Large size Dirty blood Splatter
+438000 Large size Black liquid Splatter
+439500 Medium size Dark Green liquid Splatter
+440200 Medium size Light Green liquid Splatter
+440400 Small circular burnt terrain that fades into a burnt impact area before fully disappearing
+440401 Medium size Dark Red Splatter
+440402 Small pool of dull yellow vomit
+441300 No Noticeable Effect
+441301 Small size Blood Splatter
+441908 Medium size spread of small glowing white dots that produce particles that fly upwards
+441909 Medium size spread of small glowing light blue dots that produce particles that fly upwards
+441910 Medium size spread of small glowing yellow dots that produce particles that fly upwards
+442200 MASSIVE size pool of Black Liquid
+442201 MASSIVE size pool of Black Liquid (Alternate Pattern)
+442202 MASSIVE size bundle of straight thin black lines
+442203 MASSIVE size bundle of straight thin black lines (Shorter and Wider)
+442204 Large size Black Liquid Slash Splatter
+442600 Small burnt terrain that fades into a burnt impact area before fully disappearing
+442601 Medium size very light layer of snow
+442701 Medium size very light layer of snow
+442800 Large size light blue Liquid Splatter (looks like ice)
+442801 No Noticeable Effect
+442802 No Noticeable Effect
+443001 No Noticeable Effect
+443200 Large size Wide Black Liquid Line
+443400 Medium size Black Liquid Splatter
+443800 Large size Blood Splatter
+443801 MASSIVE size Blood Splatter
+443802 MASSIVE size Blood Splatter
+443803 Large size Blood Splatter
+443810 Medium size Blood Splatter
+443812 Medium size Blood Splatter
+443850 Medium size Blood Splatter
+445000 Medium size Blood Splatter
+445002 Medium size Blood Splatter
+445004 Medium size Blood Splatter
+445006 Medium size Blood Splatter
+445100 Medium size Blood Splatter
+445101 Medium size Blood Splatter
+445700 Medium size Blood Splatter
+445800 Medium size Blood Splatter
+446000 Medium size Blood Splatter
+446400 Medium size Blood Splatter
+446600 Medium size Blood Splatter
+446601 Medium size Blood Splatter
+446602 Medium size Blood Splatter
+447500 Medium size Blood Splatter
+447501 Medium size Blood Splatter
+447502 Medium size Blood Splatter
+447600 Large burnt terrain that fades quickly into a burnt impact area before fully disappearing
+447601 MASSIVE burnt terrain that fades quickly into a burnt impact area before fully disappearing
+447602 Medium burnt terrain that fades quickly into a burnt impact area before fully disappearing
+447603 Medium burnt terrain that fades quickly into a burnt impact area before fully disappearing
+447604 GIGANTIC burnt terrain that fades quickly into a burnt impact area before fully disappearing
+447605 MASSIVE burnt terrain that fades quickly into a burnt impact area before fully disappearing
+447606 GIGANTIC burnt terrain that fades quickly into a burnt impact area before fully disappearing
+448000 MASSIVE size Blood Splatter (Mohg Blood Attacks)
+448100 MASSIVE size Blood Splatter (Erdtree Avatar)
+449000 MASSIVE size Blood Splatter
+449001 MASSIVE size Blood Splatter
+449100 MASSIVE size Blood Splatter (Magma Wyrm)
+451200 MASSIVE size Blood Splatter (Bayle)
+451201 MASSIVE size Blood Splatter (Bayle)
+451300 MASSIVE size Blood Splatter
+451301 MASSIVE size Blood Splatter
+451700 MASSIVE size Blood Splatter
+451701 MASSIVE size Blood Splatter
+452000 MASSIVE size Blood Splatter (Metyr)
+452100 MASSIVE size Blood Splatter (Dancing Lion)
+452600 MASSIVE size Blood Splatter (Golem Smith)
+455000 MASSIVE size Blood Splatter
+459000 MASSIVE size Blood Splatter (Man-Fly)
+471000 MASSIVE size Blood Splatter
+471001 MASSIVE size Blood Splatter
+471002 MASSIVE size Blood Splatter (Ancient Hero)
+471003 MASSIVE size Blood Splatter
+610001 MASSIVE size Blood Splatter
+610002 MASSIVE size Blood Splatter
+610003 MASSIVE size Blood Splatter
+610004 MASSIVE size Blood Splatter
+611520 Blood Splotches on Player Character
+611521 Blood Splotches on Player Character
+611522 Blood Splotches on Player Character
+611523 Blood Splotches on Player Character
+611524 Blood Splotches on Player Character
+611701 Blood Splotches on Player Character
+613001 Blood Splotches on Player Character
+619000 Blood Splotches on Player Character
+619001 Blood Splotches on Player Character
+619002 Blood Splotches on Player Character
+619003 Blood Splotches on Player Character
+619004 Blood Splotches on Player Character
+619005 Blood Splotches on Player Character
+619006 Blood Splotches on Player Character
+619007 Blood Splotches on Player Character
+619008 Blood Splotches on Player Character
+619010 Blood Splotches on Player Character
+619011 Blood Splotches on Player Character
+619012 Blood Splotches on Player Character
+660520 Blood Splotches on Player Character
+810001 Blood Splotches on Player Character
+810101 Blood Splotches on Player Character
+811201 Blood Splotches on Player Character
+811211 Blood Splotches on Player Character
+820001 Blood Splotches on Player Character
+820101 Blood Splotches on Player Character
+821200 Blood Splotches on Player Character
+821201 Blood Splotches on Player Character
+821210 Blood Splotches on Player Character
+821211 Blood Splotches on Player Character
+821220 Blood Splotches on Player Character
+821221 Blood Splotches on Player Character
+100300020 Blood Splotches on Player Character
+100320000 Blood Splotches on Player Character
+100320001 Blood Splotches on Player Character
+100320002 Blood Splotches on Player Character
+100320003 Blood Splotches on Player Character
+100320004 Blood Splotches on Player Character
+100320005 Blood Splotches on Player Character
+100320006 Blood Splotches on Player Character
+100320007 Blood Splotches on Player Character
+100320008 Blood Splotches on Player Character
+100320009 Blood Splotches on Player Character
+100320010 Blood Splotches on Player Character
+100360000 Blood Splotches on Player Character
+100400010 Blood Splotches on Player Character
+100400011 Blood Splotches on Player Character
+100400012 Blood Splotches on Player Character
+100435505 Blood Splotches on Player Character
+100800001 Blood Splotches on Player Character
+100801001 Blood Splotches on Player Character
+100812001 Blood Splotches on Player Character
+100812011 Blood Splotches on Player Character

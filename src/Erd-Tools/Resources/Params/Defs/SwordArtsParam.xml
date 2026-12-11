@@ -25,10 +25,9 @@
       <DisplayFormat>%d</DisplayFormat>
       <SortID>1102</SortID>
     </Field>
-    <Field Def="u8 swordArtsType">
-      <DisplayName>Swashbuckler ID - 剣戟ID</DisplayName>
-      <Description>To pass to the behavior script to determine which swashbuckler - ビヘイビアスクリプトに渡してどの剣戟か判定するためのもの</Description>
-      <SortID>100</SortID>
+    <Field Def="dummy8 pad2[1]">
+      <DisplayName>pad2 - pad</DisplayName>
+      <SortID>1103</SortID>
     </Field>
     <Field Def="u8 artsSpeedType">
       <DisplayName>Arts speed - アーツ速度</DisplayName>
@@ -36,13 +35,9 @@
       <Maximum>2</Maximum>
       <SortID>200</SortID>
     </Field>
-    <Field Def="s8 refStatus">
-      <DisplayName>Related status - 関連ステータス</DisplayName>
-      <Enum>SWORD_ARTS_REF_STATUS_TYPE</Enum>
-      <Description>Which system of arts points to refer to - どの系統のアーツポイントを参照するか</Description>
-      <Minimum>0</Minimum>
-      <Maximum>128</Maximum>
-      <SortID>400</SortID>
+    <Field Def="dummy8 pad3[1]">
+      <DisplayName>pad3 - pad</DisplayName>
+      <SortID>1104</SortID>
     </Field>
     <Field Def="u8 isRefRightArts:1">
       <DisplayName>Whether to display the arts of the right hand when the left hand (holding one hand) - 左手（片手持ち）時に右手のアーツを表示するか</DisplayName>
@@ -76,33 +71,9 @@
       <DisplayName>Reserved area - 予約領域</DisplayName>
       <SortID>1103</SortID>
     </Field>
-    <Field Def="s8 usePoint_L1">
-      <DisplayName>Consumption point L1 - 消費ポイント L1</DisplayName>
-      <Description>Points to spend when putting out arts by L1 - L1によりアーツを出したときに消費するポイント</Description>
-      <Minimum>-1</Minimum>
-      <Maximum>99</Maximum>
-      <SortID>500</SortID>
-    </Field>
-    <Field Def="s8 usePoint_L2">
-      <DisplayName>Consumption point L2 - 消費ポイント L2</DisplayName>
-      <Description>Points to spend when putting out arts by L2 - L2によりアーツを出したときに消費するポイント</Description>
-      <Minimum>-1</Minimum>
-      <Maximum>99</Maximum>
-      <SortID>600</SortID>
-    </Field>
-    <Field Def="s8 usePoint_R1">
-      <DisplayName>Consumption point R1 - 消費ポイント R1</DisplayName>
-      <Description>Points to spend when putting out arts by R1 - R1によりアーツを出したときに消費するポイント</Description>
-      <Minimum>-1</Minimum>
-      <Maximum>99</Maximum>
-      <SortID>700</SortID>
-    </Field>
-    <Field Def="s8 usePoint_R2">
-      <DisplayName>Consumption point R2 - 消費ポイント R2</DisplayName>
-      <Description>Points to spend when putting out arts by R2 - R2によりアーツを出したときに消費するポイント</Description>
-      <Minimum>-1</Minimum>
-      <Maximum>99</Maximum>
-      <SortID>800</SortID>
+    <Field Def="dummy8 pad1[4]">
+      <DisplayName>pad1 - pad</DisplayName>
+      <SortID>1106</SortID>
     </Field>
     <Field Def="s32 textId">
       <DisplayName>Text ID - テキストID</DisplayName>
@@ -139,19 +110,8 @@
       <Maximum>999</Maximum>
       <SortID>840</SortID>
     </Field>
-    <Field Def="s8 shieldIconType">
-      <DisplayName>Shield type icon (overwrite) - 盾種別アイコン（上書き）</DisplayName>
-      <Enum>SWORD_ARTS_SHIELD_ICON_TYPE</Enum>
-      <Description>If you do not overwrite it, the icon will be displayed based on the swashbuckler ID of the weapon para. - 上書きしない場合は、武器パラの剣戟IDを元にアイコン表示されます。</Description>
-      <Minimum>0</Minimum>
-      <Maximum>128</Maximum>
-      <SortID>990</SortID>
-    </Field>
-    <Field Def="dummy8 pad[1]">
-      <DisplayName>pad - pad</DisplayName>
-      <DisplayFormat>%d</DisplayFormat>
-      <EditFlags>Wrap</EditFlags>
-      <SortID>1104</SortID>
+    <Field Def="u16 swordArtsTypeNew">
+      <DisplayName>swordArtsTypeNew</DisplayName>
     </Field>
     <Field Def="u16 iconId">
       <DisplayName>Icon ID - アイコンID</DisplayName>

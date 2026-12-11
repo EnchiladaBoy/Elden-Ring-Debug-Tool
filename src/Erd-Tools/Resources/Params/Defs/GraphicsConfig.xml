@@ -110,7 +110,10 @@
       <Maximum>4</Maximum>
       <SortID>13</SortID>
     </Field>
-    <Field Def="dummy8 m_dummy[3]">
+    <Field Def="u8 m_RayTracingQuality">
+      <DisplayName>m_RayTracingQuality</DisplayName>
+    </Field>
+    <Field Def="dummy8 m_dummy[2]">
       <DisplayName>dmy - dmy</DisplayName>
       <DisplayFormat>%u</DisplayFormat>
       <EditFlags>Wrap</EditFlags>

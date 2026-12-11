@@ -378,7 +378,35 @@
       <Description>Model 3_ Left hand sword display position (used to specify the non-display position from TAE) - モデル3_左手納刀時表示位置(TAE から非表示位置を指定するのに使用する)</Description>
       <SortID>1411</SortID>
     </Field>
-    <Field Def="dummy8 reserve[12]">
+    <Field Def="s8 primInvisibleMask_right_0 = -1">
+      <DisplayName>primInvisibleMask_right_0 - 右手吸着時非表示マスク_1</DisplayName>
+      <Description>右手吸着時非表示マスク_1</Description>
+      <Minimum>-1</Minimum>
+      <Maximum>127</Maximum>
+      <SortID>1600</SortID>
+    </Field>
+    <Field Def="s8 primInvisibleMask_right_1 = -1">
+      <DisplayName>primInvisibleMask_right_1 - 右手吸着時非表示マスク_2</DisplayName>
+      <Description>右手吸着時非表示マスク_2</Description>
+      <Minimum>-1</Minimum>
+      <Maximum>127</Maximum>
+      <SortID>1610</SortID>
+    </Field>
+    <Field Def="s8 primInvisibleMask_left_0 = -1">
+      <DisplayName>primInvisibleMask_left_0 - 左手吸着時非表示マスク_1</DisplayName>
+      <Description>左手吸着時非表示マスク_1</Description>
+      <Minimum>-1</Minimum>
+      <Maximum>127</Maximum>
+      <SortID>1620</SortID>
+    </Field>
+    <Field Def="s8 primInvisibleMask_left_1 = -1">
+      <DisplayName>primInvisibleMask_left_1 - 左手吸着時非表示マスク_2</DisplayName>
+      <Description>左手吸着時非表示マスク_2</Description>
+      <Minimum>-1</Minimum>
+      <Maximum>127</Maximum>
+      <SortID>1630</SortID>
+    </Field>
+    <Field Def="dummy8 reserve[8]">
       <DisplayName>Reserved area - 予約領域</DisplayName>
       <SortID>1504</SortID>
     </Field>

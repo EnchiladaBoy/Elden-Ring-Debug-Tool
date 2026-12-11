@@ -30,6 +30,13 @@
 18000800 Ulcerated Tree Spirit - Stranded Graveyard
 18000850 Soldier of Godrick - Stranded Graveyard
 19000800 Elden Beast - Elden Throne
+20000800 [Belurat, Tower Settlement] Divine Beast Dancing Lion
+20010800 [Enir-Ilim] Promised Consort Radahn
+21000850 [Shadow Keep] Golden Hippopotamus
+21010800 [Specimen Storehouse] Messmer the Impaler
+22000800 [Stone Coffin Fissure] Putrescent Knight
+25000800 [Finger Birthing Grounds] Metyr, Mother of Fingers
+28000800 [Midra's Manse] Midra, Lord of Frenzied Flame
 30000800 Cemetery Shade - Tombsward Catacombs (Limgrave)
 30010800 Erdtree Burial Watchdog - Impaler's Catacombs (Weeping Penisula)
 30020800 Erdtree Burial Watchdog - Stormfoot Catacombs (Limgrave)
@@ -89,6 +96,13 @@
 35000800 Mohg, The Omen - Subterranean Shunning-Grounds (Leyndell)
 35000850 Esgar, Priest of Blood - Subterranean Shunning-Grounds (Leyndell)
 39200800 Magma Wyrm Makar - Ruin-Strewn Precipice (Liurnia)
+40000800 [Fog Rift Catacombs] Death Knight
+40010800 [Scorpion River Catacombs] Death Knight
+41000800 [Belurat Gaol] Demi-Human Swordmaster Onze
+41010800 [Bonny Gaol] Curseblade Labirith
+41020800 [Lamenter's Gaol] Lamenter
+43000800 [Rivermouth Cave] Chief Bloodfiend
+43010800 [Dragon's Pit] Ancient Dragon-man
 1033420800 Alecto, Black Knife Ringleader - Moonlight Altar (Liurnia)
 1033430800 Erdtree Avatar - Revenger's Shack (Liurnia)
 1033450800 Bols, Carian Knight - Cuckoo's Evergaol (Liurnia)
@@ -168,3 +182,29 @@
 1053560800 Roundtable Knight Vyke - Lord Contender's Evergaol (Mountaintops)
 1054560800 Borealis the Freezing Fog - Freezing Fields (Mountaintops)
 1248550800 Night's Cavalry - Sourthwest (Mountaintops)
+2044450800 [Ancient Ruins of Rauh] Romina, Saint of the Bud
+2044470800 [Ancient Ruins of Rauh] Rugalea the Great Red Bear
+2045440800 [Gravesite Plain] Ghostflame Dragon
+2046380800 [Cerulean Coast] Dancer of Ranah
+2046400800 [Cerulean Coast] Demi-Human Queen Marigga
+2046410800 [Gravesite Plain] Knight of the Solitary Gaol
+2046450800 [Gravesite Plain] Red Bear
+2046460800 [Gravesite Plain] Divine Beast Dancing Lion
+2047390800 [Cerulean Coast] Death Rite Bird
+2047450800 [Scadu Altus] Black Knight Garrew
+2048380850 [Cerulean Coast] Ghostflame Dragon
+2048440800 [Gravesite Plain] Rellana, Twin Moon Knight
+2049410800 [Jagged Peak] Jagged Peak Drake (Solo)
+2049430800 [Moorth Highway] Ghostflame Dragon
+2049430850 [Scadu Altus] Black Knight Edredd
+2049450800 [Scadu Altus] Ralva the Great Red Bear
+2049480800 [Scadu Altus] Commander Gaius
+2050470800 [Hinterland] Tree Sentinel - Torch
+2050480800 [Scaduview] Scadutree Avatar
+2050480860 [Hinterland] Tree Sentinel
+2051440800 [Scadu Altus] Rakshasa
+2052400800 [Jagged Peak] Jagged Peak Drake (Duo)
+2052430800 [Abyssal Woods] Jori, the Elder Inquisitor
+2052480800 [Finger Ruins] Fallingstar Beast
+2054390800 [Jagged Peak] Bayle the Dread
+2054390850 [Jagged Peak] Ancient Dragon Senessax
