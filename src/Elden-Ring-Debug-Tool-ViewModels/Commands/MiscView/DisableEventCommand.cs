@@ -24,7 +24,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
 
         public override void Execute(object? parameter)
         {
-            if (!(parameter is uint eventID))
+            if (!(parameter is int eventID))
                 throw new ArgumentNullException(nameof(parameter), "parameter was null. parameter must be an int");
 
             _miscViewViewModel.Hook.SetEventFlag(eventID, false);

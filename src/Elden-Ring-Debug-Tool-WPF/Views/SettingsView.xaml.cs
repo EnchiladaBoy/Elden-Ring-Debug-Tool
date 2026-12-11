@@ -35,13 +35,5 @@ namespace Elden_Ring_Debug_Tool_WPF.Views
                 _settingsViewViewModel = vm;
             }
         }
-        
-        private void OnIsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
-        {
-            if (DataContext is ViewModelBase vm)
-            {
-                vm.IsActiveView = IsVisible; 
-            }
-        }
     }
 }
