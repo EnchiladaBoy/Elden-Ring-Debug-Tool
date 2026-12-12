@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-labelledby="t">
+  <title id="t">Elden Ring Debug Tool — Revamped</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14120E"/>
+      <stop offset="1" stop-color="#0C0B09"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.55">
+      <stop offset="0" stop-color="#C9A961" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#C9A961" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3E6B6"/>
+      <stop offset="0.55" stop-color="#C9A961"/>
+      <stop offset="1" stop-color="#8F7841"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A961" stop-opacity="0"/>
+      <stop offset="1" stop-color="#C9A961" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A961" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#C9A961" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#glow)"/>
+
+  <!-- frame: a double rule with small diamonds at the corners -->
+  <g fill="none" stroke="#5E5031">
+    <rect x="14.5" y="14.5" width="1251" height="271" stroke-width="1"/>
+    <rect x="20.5" y="20.5" width="1239" height="259" stroke="#3B3323" stroke-width="1"/>
+  </g>
+  <g fill="#0C0B09" stroke="#8F7841" stroke-width="1">
+    <path d="M14.5 6.5 L22.5 14.5 L14.5 22.5 L6.5 14.5 Z"/>
+    <path d="M1265.5 6.5 L1273.5 14.5 L1265.5 22.5 L1257.5 14.5 Z"/>
+    <path d="M14.5 277.5 L22.5 285.5 L14.5 293.5 L6.5 285.5 Z"/>
+    <path d="M1265.5 277.5 L1273.5 285.5 L1265.5 293.5 L1257.5 285.5 Z"/>
+  </g>
+
+  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,'TeX Gyre Pagella',Georgia,'Times New Roman',serif" text-anchor="middle">
+    <text x="644" y="104" font-size="40" letter-spacing="8" fill="#DAD1BB">ELDEN RING DEBUG TOOL</text>
+
+    <!-- ornament: rules fading out from a diamond -->
+    <rect x="330" y="137.5" width="282" height="1" fill="url(#fadeL)"/>
+    <rect x="668" y="137.5" width="282" height="1" fill="url(#fadeR)"/>
+    <path d="M640 128 L650 138 L640 148 L630 138 Z" fill="none" stroke="#C9A961" stroke-width="1.2"/>
+    <path d="M640 133.5 L644.5 138 L640 142.5 L635.5 138 Z" fill="#C9A961"/>
+
+    <text x="649" y="214" font-size="70" letter-spacing="18" fill="url(#gold)">REVAMPED</text>
+    <text x="640" y="256" font-size="19" font-style="italic" letter-spacing="1" fill="#9E947E">for game version 1.17 and Shadow of the Erdtree</text>
+  </g>
+</svg>
