@@ -1,0 +1,3 @@
+6 [Player] Host
+7 [Player] Client
+8 [Chr] Unloaded/Loading character

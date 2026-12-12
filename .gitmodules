@@ -1,3 +1,8 @@
-[submodule "src/Erd-Tools"]
-	path = src/Erd-Tools
-	url = https://github.com/Nordgaren/Erd-Tools.git
+[submodule "src/Erd-Tools/src/PropertyHook"]
+	path = src/Erd-Tools/src/PropertyHook
+	url = https://github.com/Nordgaren/PropertyHook.git
+	branch = Original
+[submodule "src/Erd-Tools/src/SoulsFormats"]
+	path = src/Erd-Tools/src/SoulsFormats
+	url = https://github.com/Nordgaren/SoulsFormats.git
+	branch = er

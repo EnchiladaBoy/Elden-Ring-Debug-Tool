@@ -1,0 +1,5 @@
+//Format: hex(size) = Name : BitPosition(bitsize)
+000(4) = limitationTime_Normal
+004(4) = limitationTime_NormalDriedFinger
+008(4) = limitationTime_Guardian
+00C(4) = limitationTime_GuardianDriedFinger

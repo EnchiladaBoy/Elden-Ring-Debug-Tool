@@ -1,0 +1,5 @@
+//Format: hex(size) = Name : BitPosition(bitsize)
+000(4) = value
+004(4) = captionId
+008(1) = iconId
+009(7) = reserved

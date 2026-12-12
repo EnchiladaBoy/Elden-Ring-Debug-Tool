@@ -1,0 +1,5 @@
+//Format: hex(size) = Name : BitPosition(bitsize)
+000(4) = hitBulletDecalOffset_HitIns
+004(8) = reserved02
+00C(4) = charaWetDecalFadeRange
+010(240) = reserved04
