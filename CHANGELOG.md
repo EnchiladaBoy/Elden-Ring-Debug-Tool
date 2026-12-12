@@ -4,6 +4,19 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.6.8
+Travel to bosses:
+
+* A new Bosses panel lists the 71 bosses the game ranks highest: every boss whose defeat shows "Great Enemy Felled", "Legend Felled", "Demigod Felled" or "God Slain". 51 are in the base game and 20 in Shadow of the Erdtree.  
+
+* Travel goes to the last site of grace before the boss, with the game's own travel between graces. It does not land at a grace that stands in a boss room, except where the list says so.  
+
+* Each boss shows the grace it lands at and the straight-line distance from there to the boss, with a note where the way is more than a walk: a waygate, a coffin, a questline.  
+
+* Bosses the loaded character has defeated are marked and can be hidden. The search box takes a boss, a region, a rank, a site of grace or an area.  
+
+* The list is built from the game's own files: the banner each boss shows, its defeat flag and where it stands. The bosses of Shadow of the Erdtree are listed only when the game lists the DLC's graces.  
+
 ### 0.8.6.7
 Rune editor:
 

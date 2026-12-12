@@ -31,13 +31,14 @@
 | **Game 1.17 and the DLC** | Offsets and param definitions updated for game version 1.17.x (regulation 1.17.3). Shadow of the Erdtree items sit in the normal item categories, and missing items and tens of thousands of param row names were added. |
 | **Inventory editing** | Change the quantity of a stack or delete items, for carried items and the storage box, through the game's own inventory functions. |
 | **Rune editor** | Give, take or set runes from the Player panel by the game's own rules: its limits, its count of all runes gained, and an undo. It checks the game's rune routine first and stays off if an update has changed it. |
+| **Travel to bosses** | A Bosses panel lists the 71 bosses the game itself ranks as a great enemy, a legend, a demigod or a god, and travels to the last site of grace before each one. It shows where you land, how far that is from the boss, and which bosses the character has defeated. |
 | **Hotkeys that stay** | Bindings are saved between sessions, and keys are only taken from Windows while the game has the focus. |
 | **Sturdier** | An error no longer closes the tool: it is shown once and logged next to the exe. Plus fixes for the param editor, grace lists, locks, item creation, settings and more. |
 
 The full list is in the [change log](CHANGELOG.md).
 
 > [!NOTE]
-> So far Revamped has been tested outside the game: the interface under Wine, the inventory functions against a stand-in process laid out like the game's inventory, and the rune editor against the game's own rune routine running in that stand-in. Reports from real play are welcome.
+> So far Revamped has been tested outside the game: the interface under Wine, the inventory functions against a stand-in process laid out like the game's inventory, the rune editor against the game's own rune routine running in that stand-in, and the boss travel against the game's own list of graces there. Reports from real play are welcome.
 
 ## Panels
 
@@ -48,6 +49,7 @@ The full list is in the [change log](CHANGELOG.md).
 | **Inventory** | Create any item, with infusion, Ash of War, upgrade level and quantity, one at a time or many at once. List what you carry or what is in the storage box, change quantities and delete items. |
 | **Target** | The same information for the enemy you are locked on to, with locks. |
 | **Grace** | Warp to any site of grace, set your last grace, and unlock or lock graces one by one, per area or all at once. |
+| **Bosses** | Travel to the last site of grace before any of the game's 71 major bosses. Shows the grace, the distance from it to the boss, what to do where the way is more than a walk, and which bosses are defeated. |
 | **Gestures** | Unlock or lock gestures. |
 | **HotKey** | Bind a single key to a command: save or reset a param, open the param capture folder, create the selected item, warp to your last grace, and the debug toggles. |
 | **Debug** | Open the map during combat, force the weather. |
@@ -69,6 +71,11 @@ Panels can be docked side by side, stacked as tabs, or hidden and shown again fr
 
 <sub>The screenshots were taken with no game running, so the values are empty.</sub>
 
+<p align="center">
+  <img src="docs/images/bosses.png" alt="The Bosses panel: bosses by region, each with the site of grace it lands at, its rank and a Travel button" width="820">
+</p>
+<p align="center"><sub>Bosses: one Travel button per boss. Taken with a stand-in for the game that has four bosses marked as defeated.</sub></p>
+
 <p align="center"><img src="docs/images/divider.svg" alt="" width="420"></p>
 
 ## Getting started
@@ -83,6 +90,8 @@ Panels can be docked side by side, stacked as tabs, or hidden and shown again fr
 **Deleting items** asks first and cannot be undone. Unarmed and the empty armor pieces cannot be deleted, because the game needs them. Have your character loaded and no menu open, and back up your save before the first use.
 
 **Editing runes** keeps to what the game does itself. Runes stay between 0 and 999,999,999. Runes you give are added to the character's count of all runes ever gained, as runes gained in play are; runes you take are not, as with runes spent. **Undo** takes back the last change until the next loading screen. Before it writes anything, the editor compares the game's rune routine byte for byte with the one it was written for; after a game update that changes it, the buttons stay off. As a precaution, change runes before you open the level up screen or a shop, not while it is open.
+
+**Travelling to a boss** uses the game's own travel between sites of grace, as the Grace panel does. You land at the last grace before the boss, not in the boss room, and the line under the boss's name says which grace that is and how far it is from the boss. The list holds every boss whose defeat the game marks with "Great Enemy Felled", "Legend Felled", "Demigod Felled" or "God Slain". Travel takes you to places your character may not have reached yet, which skips parts of the game and can break questlines, so do not use it during a boss fight or on a character you mean to take online.
 
 **Seamless Co-op items:** in `Resources/ItemCategories.txt`, remove the `//` in front of the Seamless Coop line and restart the tool. An **Inventory** category named "Seamless Coop" then lists the mod's items.
 

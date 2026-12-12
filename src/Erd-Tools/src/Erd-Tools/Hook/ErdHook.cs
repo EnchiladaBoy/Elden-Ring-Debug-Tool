@@ -1746,6 +1746,63 @@ namespace Erd_Tools
 
         #endregion
 
+        #region Bosses
+
+        /// <summary>
+        /// The bosses the tool can travel to, each with its site of grace as the running game lists it.
+        /// A boss whose grace the game does not list is left out, so that the tool never travels to a place
+        /// the game does not know: without Shadow of the Erdtree that is every boss of it.
+        /// </summary>
+        public List<Boss> GetBosses()
+        {
+            Dictionary<int, Grace> graces = new();
+            foreach (Continent continent in GetContinents())
+            {
+                foreach (Hub hub in continent.Hubs)
+                {
+                    foreach (Grace grace in hub.Graces)
+                    {
+                        graces.TryAdd(grace.EntityID, grace);
+                    }
+                }
+            }
+
+            List<Boss> bosses = new();
+            foreach (Boss boss in Boss.ReadAll())
+            {
+                if (!graces.TryGetValue(boss.GraceEntityID, out Grace? grace))
+                    continue;
+
+                boss.Grace = grace;
+                bosses.Add(boss);
+            }
+
+            return bosses;
+        }
+
+        /// <summary>
+        /// Whether the game has the boss down as defeated. Only reads.
+        /// </summary>
+        public bool IsBossDefeated(Boss boss)
+        {
+            return CSFD4VirtualMemoryFlag.IsEventFlagFast(boss.DefeatFlagID);
+        }
+
+        /// <summary>
+        /// Travels to the last site of grace before the boss, with the game's own travel between graces.
+        /// Returns false, and does nothing, for a boss that has no grace in the running game's list.
+        /// </summary>
+        public bool WarpToBoss(Boss boss)
+        {
+            if (boss.Grace == null || boss.Grace.EntityID != boss.GraceEntityID)
+                return false;
+
+            Warp(boss.Grace.EntityID);
+            return true;
+        }
+
+        #endregion
+
         #region Player
 
         public void LevelUpPlayer(int vigor, int mind, int endurance, int strength, int dexterity, int intelligence,

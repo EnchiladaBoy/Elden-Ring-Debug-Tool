@@ -1838,6 +1838,8 @@
     <EmbeddedResource Include="Assembly\RemoveItem.asm" />
     <None Remove="Assembly\SetItemQuantity.asm" />
     <EmbeddedResource Include="Assembly\SetItemQuantity.asm" />
+    <None Remove="Models\Boss\Bosses.txt" />
+    <EmbeddedResource Include="Models\Boss\Bosses.txt" />
   </ItemGroup>
 
   <ItemGroup>
