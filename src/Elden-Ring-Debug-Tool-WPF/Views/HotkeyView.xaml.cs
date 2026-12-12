@@ -58,12 +58,19 @@ namespace Elden_Ring_Debug_Tool_WPF.Views
                 _ => e.Key
             };
 
-            // Tab keeps moving through the window
-            if (key is Key.Tab or Key.None)
+            // A hotkey is one key without Alt, Ctrl, Shift or Windows. Keys pressed with one of those belong to
+            // Windows or to the window (Alt+Tab, Alt+F4, Shift+Tab), and Tab keeps moving through the window.
+            if (Keyboard.Modifiers != ModifierKeys.None
+                || key is Key.Tab or Key.None
+                    or Key.LeftAlt or Key.RightAlt or Key.LeftCtrl or Key.RightCtrl
+                    or Key.LeftShift or Key.RightShift or Key.LWin or Key.RWin)
                 return;
 
             hotKey.Key = key == Key.Escape ? null : key;
             e.Handled = true;
+
+            // The next key goes to the list, not to this box again
+            DG.Focus();
         }
 
         private void TextBox_MouseEnter(object sender, MouseEventArgs e)

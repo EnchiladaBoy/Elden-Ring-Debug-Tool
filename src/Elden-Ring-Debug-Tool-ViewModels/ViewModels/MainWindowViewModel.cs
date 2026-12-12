@@ -324,8 +324,16 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             {
                 // The game was closed: clear what was shown for it
                 if (GameLoaded) UnloadGame();
+                if (!_gameClosedHandled)
+                {
+                    // The player panel keeps its locks through load screens, but not past the game
+                    Run(PlayerViewViewModel.ResetViewModel);
+                    _gameClosedHandled = true;
+                }
                 return;
             }
+
+            _gameClosedHandled = false;
 
             if (Hook.Loaded && Hook.Setup)
             {
@@ -336,7 +344,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 {
                     if (!GameLoaded)
                     {
-                        ReloadAllViewModels();
+                        Run(ReloadAllViewModels);
                         GameLoaded = true;
                         EnableAllCtrls(true);
                     }
@@ -356,6 +364,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 UnloadGame();
             }
         }
+
+        private bool _gameClosedHandled;
 
         private void UnloadGame()
         {
@@ -415,7 +425,6 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             Run(DebugViewViewModel.ResetViewModel);
             Run(HotKeyViewViewModel.ResetViewModel);
             Run(InventoryViewViewModel.ResetViewModel);
-            Run(PlayerViewViewModel.ResetViewModel);
             Run(TargetViewViewModel.ResetViewModel);
         }
 

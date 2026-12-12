@@ -42,6 +42,11 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 _reading = false;
             }
 
+            // Locks belong to the character they were set on: they stay through a load screen, and go when
+            // another character is loaded
+            if (AnyLock && !string.IsNullOrEmpty(Name) && Name != _lockedName)
+                ClearLocks();
+
             if (LockHp) PlayerIns.Hp = _lockHpValue;
             if (LockFp) PlayerIns.Fp = _lockFpValue;
             if (LockStam) PlayerIns.Stamina = _lockStamValue;
@@ -50,21 +55,32 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
         }
 
         /// <summary>
-        /// Called when the character is unloaded or the game closes. Locks must not carry over to the next
-        /// character that is loaded.
+        /// Called when the game closes.
         /// </summary>
         public void ResetViewModel()
+        {
+            ClearLocks();
+            PlayerIns = null;
+
+            _reading = true;
+            Name = string.Empty;
+            _reading = false;
+        }
+
+        private bool AnyLock => LockHp || LockFp || LockStam || LockTeam || LockChr;
+
+        /// <summary>
+        /// Name of the character the locks were set on.
+        /// </summary>
+        private string _lockedName = string.Empty;
+
+        private void ClearLocks()
         {
             LockHp = false;
             LockFp = false;
             LockStam = false;
             LockTeam = false;
             LockChr = false;
-            PlayerIns = null;
-
-            _reading = true;
-            Name = string.Empty;
-            _reading = false;
         }
 
         private EnemyViewModel? _playerIns;
@@ -100,7 +116,10 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 }
 
                 if (SetField(ref _lockHp, value) && value)
+                {
                     _lockHpValue = PlayerIns!.Hp;
+                    _lockedName = Name;
+                }
             }
         }
 
@@ -119,7 +138,10 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 }
 
                 if (SetField(ref _lockFp, value) && value)
+                {
                     _lockFpValue = PlayerIns!.Fp;
+                    _lockedName = Name;
+                }
             }
         }
 
@@ -138,7 +160,10 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 }
 
                 if (SetField(ref _lockStam, value) && value)
+                {
                     _lockStamValue = PlayerIns!.Stamina;
+                    _lockedName = Name;
+                }
             }
         }
 
@@ -157,7 +182,10 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 }
 
                 if (SetField(ref _lockTeamBool, value) && value)
+                {
                     _lockTeamValue = PlayerIns!.TeamType;
+                    _lockedName = Name;
+                }
             }
         }
 
@@ -176,7 +204,10 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
                 }
 
                 if (SetField(ref _lockChrBool, value) && value)
+                {
                     _lockChrValue = PlayerIns!.ChrType;
+                    _lockedName = Name;
+                }
             }
         }
     }

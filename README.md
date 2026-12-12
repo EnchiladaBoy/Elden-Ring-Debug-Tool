@@ -42,7 +42,7 @@ These are resource folders that expand the tool to work with overhauls, like Con
 ## Known Issues  
 * The fork's changes were tested outside the game (see the change log). Back up your save before using the inventory buttons for the first time.  
 * The tool looks for updates in the original repository, so it reports this build as newer than the latest release.  
-* The build workflows in `.github/workflows` are the original's and have not been run for the fork.  
+* `.github/workflows/build.yml` was moved to current GitHub runners and actions but has not been run yet. It checks out the submodules, so `.gitmodules` must point at an Erd-Tools repository that has the `er-1.17` branch.  
 
 ## Installing  
 * Extract contents of zip archive to it's own folder. You may have to run as admin if Elden Ring Debug Tool crashes  
@@ -104,7 +104,7 @@ Fixes:
 
 * Hotkeys were kept from every other program for as long as the tool ran. They are now released when the game loses the focus, unloads the character or closes.  
 
-* Binding Backspace, Delete, F10 or Alt to a hotkey crashed the tool or did nothing; unbinding a key and pressing it afterwards crashed it. Typing in a hotkey box no longer crashes.  
+* Binding Backspace, Delete or F10 to a hotkey crashed the tool or did nothing; unbinding a key and pressing it afterwards crashed it. Typing in a hotkey box no longer crashes. A hotkey is a single key: keys pressed with Alt, Ctrl, Shift or Windows are left to Windows (Alt+Tab, Alt+F4).  
 
 * The "Gib Item" hotkey did nothing.  
 
@@ -112,7 +112,9 @@ Fixes:
 
 * If the tool attached to the game but could not read it (for example after a game patch), it closed without a word. It now says what went wrong.  
 
-* Closing the game left the last character's values on screen with the locks still on; locking a value with no character loaded crashed. Panels are cleared, and locks refuse to turn on without a character or target.  
+* Closing the game left the last character's values on screen with the locks still on, and locks carried over to the next character loaded. Player locks now stay through load screens and are cleared when the game closes or another character is loaded. Locking a value with no character loaded crashed; locks now refuse to turn on without a character or target.  
+
+* If the game was closed while the tool was still reading it, the tool could act as if a game were running.  
 
 * Starting the game a second time while the tool was open filled the grace list twice and could crash. An empty search in the grace lists crashed when a button was pressed.  
 

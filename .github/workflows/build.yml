@@ -5,45 +5,39 @@ on: push
 jobs:
   build:
 
-    runs-on: windows-2019
+    # windows-2019 runners were retired by GitHub
+    runs-on: windows-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
       with:
         submodules: recursive
-    
+
     - name: setup .NET
-      uses: actions/setup-dotnet@v2
+      uses: actions/setup-dotnet@v4
       with:
         dotnet-version: 6.0.x
-        
+
     - name: restore dependencies
       run: dotnet restore
-      
+
     - name: build
       run: dotnet publish "src/Elden-Ring-Debug-Tool-WPF/Elden-Ring-Debug-Tool-WPF.csproj" /p:PublishProfile=FolderProfile.pubxml
 
-    - name: Zip up files
-      run: 7z a -t7z "Elden Ring Debug Tool.7z" ./src/Elden-Ring-Debug-Tool-WPF/bin/Publish/win-x64/* -xr!*.pdb
-      shell: cmd
-    # - uses: grez72/action-zip-7z@v0.1.0
-    #   with:
-    #     args: 7z a -t7z 'Elden Ring Debug Tool.7z' src/Elden-Ring-Debug-Tool-WPF/bin/Publish/win-x64/* -xr!*.pdb
-
-    - name: get-net-sdk-project-versions-action
-      uses: kzrnm/get-net-sdk-project-versions-action@v1.1.1
+    - name: get version
       id: get-version
-      with:
-        proj-path: src/Elden-Ring-Debug-Tool-WPF/Elden-Ring-Debug-Tool-WPF.csproj
+      shell: pwsh
+      run: |
+        $project = [xml](Get-Content "src/Elden-Ring-Debug-Tool-WPF/Elden-Ring-Debug-Tool-WPF.csproj")
+        $version = @($project.Project.PropertyGroup | ForEach-Object { $_.AssemblyVersion } | Where-Object { $_ })[0]
+        "assembly-version=$version" >> $env:GITHUB_OUTPUT
 
-
-    - name: move zipped file and rename
-      run: move 'Elden Ring Debug Tool.7z' './src/Elden-Ring-Debug-Tool-WPF/bin/Publish/Elden Ring Debug Tool ${{steps.get-version.outputs.assembly-version}}.7z'
+    - name: Zip up files
+      run: 7z a -t7z "Elden Ring Debug Tool ${{ steps.get-version.outputs.assembly-version }}.7z" ./src/Elden-Ring-Debug-Tool-WPF/bin/Publish/win-x64/* -xr!*.pdb
+      shell: cmd
 
     - name: publish artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: publish
-        path: src/Elden-Ring-Debug-Tool-WPF/bin/Publish/Elden Ring Debug Tool ${{steps.get-version.outputs.assembly-version}}.7z
-
-    
+        path: Elden Ring Debug Tool ${{ steps.get-version.outputs.assembly-version }}.7z
