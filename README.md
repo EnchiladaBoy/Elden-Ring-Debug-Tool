@@ -7,9 +7,9 @@ This is a fork of [Nordgaren's Elden Ring Debug Tool](https://github.com/Nordgar
 * Support for game version 1.17.x (eldenring.exe 2.7.2.0, regulation 1.17.3), with Shadow of the Erdtree items in the normal item categories
 * Deleting items and changing quantities in the Inventory panel, for carried items and the storage box
 * A new dark and gold look for the whole tool
-* A round of bug fixes, listed in the change log under **Fork 0.8.6.5**
+* A round of bug fixes, listed in the change log below
 
-The fork is based on the original's `main` branch without its unfinished live-param and Face Data work, which did not build. The hook library is the `src/Erd-Tools` submodule. The fork needs its own `er-1.17` branch of Erd-Tools, which the original [Erd-Tools](https://github.com/Nordgaren/Erd-Tools) repository does not have.
+The fork is based on the original's `main` branch without its unfinished live-param and Face Data work, which did not build. The hook library, [Erd-Tools](https://github.com/Nordgaren/Erd-Tools), is part of this repository in `src/Erd-Tools` (merged with its history) instead of a submodule, because the fork changes it too. PropertyHook and SoulsFormats are still submodules, so clone with `--recursive`. Later Erd-Tools changes from the original can be merged with `git subtree pull --prefix=src/Erd-Tools https://github.com/Nordgaren/Erd-Tools.git main`.
 
 Everything below this section is the original README, updated where the fork changed something.
  
@@ -41,14 +41,14 @@ These are resource folders that expand the tool to work with overhauls, like Con
 
 ## Known Issues  
 * The fork's changes were tested outside the game (see the change log). Back up your save before using the inventory buttons for the first time.  
-* The tool looks for updates in the original repository, so it reports this build as newer than the latest release.  
-* `.github/workflows/build.yml` was moved to current GitHub runners and actions but has not been run yet. It checks out the submodules, so `.gitmodules` must point at an Erd-Tools repository that has the `er-1.17` branch.  
+* The tool looks for updates in this fork's releases. Until a release is published here, the status bar says "Could not check for updates".  
+* `.github/workflows/build.yml` was moved to current GitHub runners and actions. GitHub Actions are off by default in a fork: turn them on in the Actions tab for it to build on every push.  
 
 ## Installing  
 * Extract contents of zip archive to it's own folder. You may have to run as admin if Elden Ring Debug Tool crashes  
 
 ## Building
-To publish final output, run this command in the `Elden-Ring-Debug-Tool\` directory
+Clone with `git clone --recursive` (or run `git submodule update --init` after cloning). To publish final output, run this command in the `Elden-Ring-Debug-Tool\` directory
 ```
 dotnet publish '.\src\Elden-Ring-Debug-Tool-WPF\Elden-Ring-Debug-Tool-WPF.csproj' -c Release /p:PublishProfile=FolderProfile
 ```
@@ -85,6 +85,11 @@ The assembly stubs in `src/Erd-Tools/src/Erd-Tools/Assembly` are assembled at ru
 **[wulf2k](https://github.com/Wulf2k)** Original author of the target script and various other contributions  
 
 # Change Log 
+### Fork 0.8.6.6
+* The update check looks at this fork's releases instead of the original's.  
+
+* Erd-Tools is part of this repository instead of a submodule, so the fork builds from one clone.  
+
 ### Fork 0.8.6.5
 New look:
 

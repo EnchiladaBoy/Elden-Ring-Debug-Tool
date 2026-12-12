@@ -30,7 +30,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         private System.Timers.Timer _updateTimer { get; } = new();
 
         // The repository the update check looks at for the latest release
-        private const string UpdateRepoOwner = "Nordgaren";
+        private const string UpdateRepoOwner = "EnchiladaBoy";
         private const string UpdateRepoName = "Elden-Ring-Debug-Tool";
         public ICommand OpenGitHubCommand { get; set; }
 
