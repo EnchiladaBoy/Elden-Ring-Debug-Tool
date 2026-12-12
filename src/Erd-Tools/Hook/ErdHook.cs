@@ -111,6 +111,10 @@ namespace Erd_Tools
                 catch (Exception ex)
                 {
                     Setup = false;
+
+                    // The game was closed while it was being read: nothing went wrong
+                    if (!Hooked) return;
+
                     SetupError = ex;
                     OnSetupFailed?.Invoke(this, ex);
                 }
@@ -235,6 +239,14 @@ namespace Erd_Tools
                     GestureParam, MsgRepository);
             CSFD4VirtualMemoryFlag = new CSFD4VirtualMemoryFlag(CSFD4VirtualMemoryFlagPtr, this);
             Setup = true;
+
+            // The game can close while its params are read, and the unhook handler may already have run
+            if (!Hooked)
+            {
+                Setup = false;
+                return;
+            }
+
             RaiseOnSetup();
         }
 
