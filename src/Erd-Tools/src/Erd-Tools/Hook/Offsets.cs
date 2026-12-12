@@ -37,8 +37,18 @@
             InventoryLength = 0x488,
             HeldNormalItems = 0x450,
             HeldSpecialItems = 0x460,
+            /// <summary>
+            /// int: runes held.
+            /// </summary>
             HeldRunes = 0x6C,
+            /// <summary>
+            /// Every rune the character ever gained. The game reads 32 bits of it and stores 64.
+            /// </summary>
             TotalRunes = 0x70,
+            /// <summary>
+            /// byte: set by the game while TotalRunes is at its limit.
+            /// </summary>
+            TotalRunesMaxed = 0x109,
             GestureGameData = 0x8D8,
         }
 
@@ -150,6 +160,39 @@
         public const string SetItemQuantityAoB =
             "41 56 48 83 EC 20 8B 81 80 00 00 00 45 8B F0 FF C0 8B EA 48 8B F9 3B D0 0F 83";
         public const int SetItemQuantityOffset = -0xA;
+
+        /// <summary>
+        /// int PlayerGameData::AddSoul(PlayerGameData* this, int amount): the routine the game gives and takes
+        /// runes with, from its first byte to its ret. Only the address of the 999999999 constant is left open.
+        /// <code>
+        /// runes = clamp(runes + amount, 0, 999999999)
+        /// if it went up: total = min(total + what was gained, 0xFFFFFFFF), maxed = (total == 0xFFFFFFFF)
+        /// </code>
+        /// The tool does not call it. It is the proof that this game version keeps runes where the tool writes
+        /// them and treats them the way the tool does: the rune editor is off unless every byte matches.
+        /// </summary>
+        public const string AddRunesAoB =
+            "44 8B 49 6C 45 33 DB 44 89 5C 24 10 45 8D 04 11 44 89 44 24 08 45 85 C0 79 07 48 8D 44 24 10 EB 17 " +
+            "41 81 F8 FF C9 9A 3B 48 8D 15 ? ? ? ? 48 8D 44 24 08 48 0F 4F C2 8B 00 89 41 6C 41 2B C1 85 C0 7E 4A " +
+            "8B 51 70 41 BA FF FF FF FF 48 98 48 03 D0 4C 89 54 24 18 48 89 54 24 20 4C 89 5C 24 08 79 07 " +
+            "48 8D 44 24 08 EB 11 49 3B D2 48 8D 44 24 18 4C 8D 44 24 20 49 0F 4E C0 48 8B 00 49 3B C2 " +
+            "48 89 41 70 0F 94 C0 88 81 09 01 00 00 8B 41 6C 41 2B C1 C3";
+
+        /// <summary>
+        /// Where in AddSoul the rip-relative address of the rune limit is, and where that instruction ends.
+        /// </summary>
+        public const int AddRunesLimitAddressOffset = 0x2B;
+        public const int AddRunesLimitInstructionEnd = 0x2F;
+
+        /// <summary>
+        /// The most runes that can be held.
+        /// </summary>
+        public const int MaxRunes = 999999999;
+
+        /// <summary>
+        /// Where the count of all runes ever gained stops.
+        /// </summary>
+        public const uint MaxTotalRunes = 0xFFFFFFFF;
 
         //public const string ItemGiveAoB = "40 55 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 B0 48 81 EC 50 01 00 00 48 C7 45 C0 FE FF FF FF";
         public const string MapItemManAoB =

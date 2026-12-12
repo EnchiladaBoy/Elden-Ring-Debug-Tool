@@ -229,6 +229,50 @@
                             <ProgressBar Value="{Binding PlayerIns.ResetTime, Mode=OneWay}" Maximum="5"/>
                         </StackPanel>
                     </GroupBox>
+                    <GroupBox Header="Runes">
+                        <StackPanel>
+                            <Grid IsEnabled="{Binding CanEditRunes}">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" MinWidth="62"/>
+                                    <ColumnDefinition Width="Auto" MinWidth="96"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Label Content="Held" Style="{StaticResource CaptionLabel}"/>
+                                <Label Grid.Column="1" Content="{Binding Runes, Mode=OneWay}" ContentStringFormat="N0"
+                                       Style="{StaticResource ValueLabel}" MouseDoubleClick="Label_MouseDoubleClick"
+                                       ToolTip="Runes held. Double click to copy."/>
+                                <Label Grid.Column="2" Content="Ever gained" Style="{StaticResource CaptionLabel}"
+                                       Margin="8,0,0,0"/>
+                                <Label Grid.Column="3" Content="{Binding TotalRunes, Mode=OneWay}" ContentStringFormat="N0"
+                                       MouseDoubleClick="Label_MouseDoubleClick"
+                                       ToolTip="Every rune this character ever gained. Giving runes raises it, as gaining them in play does. Taking runes leaves it, as spending them does."/>
+                                <Label Grid.Row="1" Content="Amount" Style="{StaticResource CaptionLabel}"/>
+                                <wpfTool:IntegerUpDown Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" Width="130"
+                                                       HorizontalAlignment="Left" VerticalAlignment="Center" Margin="0,2"
+                                                       Value="{Binding RuneAmount}" Minimum="0" Maximum="{Binding MaxRunes}"
+                                                       Increment="1000" FormatString="N0" ClipValueToMinMax="True"
+                                                       ToolTip="How many runes to give or take, or how many to hold with Set"/>
+                                <StackPanel Grid.Row="2" Grid.ColumnSpan="4" Orientation="Horizontal" Margin="5,4,0,0">
+                                    <Button Content="Give" MinWidth="58" Command="{Binding GiveRunesCommand}"
+                                            ToolTip="Give this many runes, the way the game does when runes are gained"/>
+                                    <Button Content="Take" MinWidth="58" Margin="6,0,0,0" Command="{Binding TakeRunesCommand}"
+                                            ToolTip="Take this many runes away, the way the game does when runes are spent"/>
+                                    <Button Content="Set" MinWidth="58" Margin="6,0,0,0" Command="{Binding SetRunesCommand}"
+                                            ToolTip="Give or take runes until this many are held"/>
+                                    <Button Content="Undo" MinWidth="58" Margin="18,0,0,0" Command="{Binding UndoRunesCommand}"
+                                            ToolTip="Take back the last change. Possible until the next loading screen."/>
+                                </StackPanel>
+                            </Grid>
+                            <TextBlock Text="{Binding RuneStatus}" Style="{StaticResource HintStyle}" Margin="5,6,2,0"
+                                       MinHeight="17"/>
+                        </StackPanel>
+                    </GroupBox>
                 </StackPanel>
             </Grid>
         </StackPanel>

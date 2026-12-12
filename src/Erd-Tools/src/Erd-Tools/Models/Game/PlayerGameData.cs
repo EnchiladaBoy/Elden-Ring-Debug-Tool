@@ -52,6 +52,30 @@ namespace Erd_Tools.Models.Game
         public int Level => _playerGameData.ReadInt32((int)Offsets.Player.Level);
         public string LevelString => _playerGameData?.ReadInt32((int)Offsets.Player.Level).ToString() ?? "";
         
+        /// <summary>
+        /// Runes held.
+        /// </summary>
+        public int Runes => _playerGameData.ReadInt32((int)Offsets.PlayerGameData.HeldRunes);
+
+        /// <summary>
+        /// Every rune the character ever gained. Use ErdHook.AddRunes to change runes: it keeps this in step.
+        /// </summary>
+        public uint TotalRunes => _playerGameData.ReadUInt32((int)Offsets.PlayerGameData.TotalRunes);
+
+        internal byte TotalRunesMaxed => _playerGameData.ReadByte((int)Offsets.PlayerGameData.TotalRunesMaxed);
+
+        internal bool WriteRunes(int runes) =>
+            _playerGameData.WriteInt32((int)Offsets.PlayerGameData.HeldRunes, runes);
+
+        /// <summary>
+        /// The game stores the total as 64 bits, so this does too.
+        /// </summary>
+        internal bool WriteTotalRunes(uint total) =>
+            _playerGameData.WriteInt64((int)Offsets.PlayerGameData.TotalRunes, total);
+
+        internal bool WriteTotalRunesMaxed(byte maxed) =>
+            _playerGameData.WriteByte((int)Offsets.PlayerGameData.TotalRunesMaxed, maxed);
+
         public EquipInventoryData Inventory;
         public EquipInventoryData Storage;
         

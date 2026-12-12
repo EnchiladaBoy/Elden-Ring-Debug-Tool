@@ -66,6 +66,7 @@ namespace Erd_Tools
         private PHPointer RemoveItemFunction { get; set; }
         private PHPointer RemoveEquipItemFunction { get; set; }
         private PHPointer SetItemQuantityFunction { get; set; }
+        private PHPointer AddRunesFunction { get; set; }
         public PHPointer MapItemMan { get; set; }
         public PHPointer SetEventFlagFunction { get; set; }
         public PHPointer IsEventFlagFunction { get; set; }
@@ -144,6 +145,7 @@ namespace Erd_Tools
             ItemGive = RegisterAbsoluteAOB(Offsets.ItemGiveAoB);
             RemoveItemFunction = RegisterAbsoluteAOB(Offsets.RemoveItemAoB);
             RemoveEquipItemFunction = RegisterAbsoluteAOB(Offsets.RemoveEquipItemAoB);
+            AddRunesFunction = RegisterAbsoluteAOB(Offsets.AddRunesAoB);
             SetItemQuantityFunction = RegisterAbsoluteAOB(Offsets.SetItemQuantityAoB);
 
             MapItemMan = RegisterRelativeAOB(Offsets.MapItemManAoB, Offsets.RelativePtrAddressOffset,
@@ -192,6 +194,8 @@ namespace Erd_Tools
             CombatMapEnabled = false;
             OriginalCombatCloseMap = null;
             LastTargetEnemy = null;
+            _lastRuneEdit = null;
+            _runeRoutineChecked = IntPtr.Zero;
         }
 
         private async Task ErdHook_OnHooked(object? sender, PHEventArgs e)
@@ -938,6 +942,285 @@ namespace Erd_Tools
         public void ResetStorage()
         {
             
+        }
+
+        #endregion
+
+        #region Runes
+
+        /// <summary>
+        /// Outcome of a change to the runes held.
+        /// </summary>
+        public enum RuneEditResult
+        {
+            Success,
+            /// <summary>No character is loaded.</summary>
+            NotLoaded,
+            /// <summary>The game's rune routine is not the one this library was written against.</summary>
+            NotSupported,
+            /// <summary>The amount is outside what the game can hold.</summary>
+            InvalidAmount,
+            /// <summary>The rune count in the game is not one the game could have produced. Nothing was written.</summary>
+            UnexpectedValue,
+            /// <summary>The game kept changing the runes while the tool was reading them. Nothing was written.</summary>
+            Busy,
+            /// <summary>The game's memory could not be written.</summary>
+            WriteFailed,
+            /// <summary>There is no change to take back.</summary>
+            NothingToUndo,
+            /// <summary>The last change can no longer be taken back exactly. Nothing was written.</summary>
+            CannotUndo,
+        }
+
+        /// <summary>
+        /// What a change did, as read back from the game.
+        /// </summary>
+        public readonly struct RuneEdit
+        {
+            public RuneEdit(int runesBefore, int runes, uint totalBefore, uint total)
+            {
+                RunesBefore = runesBefore;
+                Runes = runes;
+                TotalBefore = totalBefore;
+                Total = total;
+            }
+
+            public int RunesBefore { get; }
+            public int Runes { get; }
+            public uint TotalBefore { get; }
+            public uint Total { get; }
+
+            /// <summary>
+            /// Runes gained (positive) or lost (negative). Less than what was asked for when a limit was hit.
+            /// </summary>
+            public int Change => Runes - RunesBefore;
+        }
+
+        private sealed class LastRuneEdit
+        {
+            public int Change;
+            public int RunesAfter;
+            public uint TotalChange;
+            public uint TotalAfter;
+            public byte MaxedBefore;
+            public byte MaxedAfter;
+            public string Name = string.Empty;
+        }
+
+        /// <summary>
+        /// The most runes the game lets a character hold.
+        /// </summary>
+        public const int MaxRunes = Offsets.MaxRunes;
+
+        private const int RuneEditAttempts = 4;
+
+
+        private LastRuneEdit? _lastRuneEdit;
+        private IntPtr _runeRoutineChecked;
+        private bool _runeRoutineKnown;
+
+        /// <summary>
+        /// True if the game gives and takes runes with the routine this library knows. The routine is found by
+        /// all of its bytes, so a game update that moves the rune fields or changes the rules turns the editor
+        /// off instead of letting it write somewhere else.
+        /// </summary>
+        public bool CanEditRunes
+        {
+            get
+            {
+                if (!Hooked) return false;
+
+                IntPtr routine = AddRunesFunction.Resolve();
+                if (routine == IntPtr.Zero) return false;
+
+                if (routine != _runeRoutineChecked)
+                {
+                    // The limit the routine clamps to has to be the one this library clamps to
+                    int relative = CreateBasePointer(routine).ReadInt32(Offsets.AddRunesLimitAddressOffset);
+                    IntPtr limit = routine + Offsets.AddRunesLimitInstructionEnd + relative;
+                    _runeRoutineKnown = CreateBasePointer(limit).ReadInt32(0) == Offsets.MaxRunes;
+                    _runeRoutineChecked = routine;
+                }
+
+                return _runeRoutineKnown;
+            }
+        }
+
+        /// <summary>
+        /// True if there is a change to the runes that <see cref="UndoRuneEdit"/> can try to take back.
+        /// </summary>
+        public bool CanUndoRuneEdit => _lastRuneEdit != null && Hooked;
+
+        private RuneEditResult CheckRuneEdit()
+        {
+            if (!Setup || !Loaded || PlayerGameData.Resolve() == IntPtr.Zero) return RuneEditResult.NotLoaded;
+            if (!CanEditRunes) return RuneEditResult.NotSupported;
+
+            int runes = PlayerGameData.Runes;
+            if (runes < 0 || runes > Offsets.MaxRunes) return RuneEditResult.UnexpectedValue;
+
+            return RuneEditResult.Success;
+        }
+
+        /// <summary>
+        /// Gives runes, or takes them with a negative amount, by the rules of the game's own routine:
+        /// the runes held stay between 0 and 999,999,999, and what is gained is added to the count of all runes
+        /// ever gained, like runes from an enemy. Taking runes leaves that count alone, like spending them.
+        /// </summary>
+        /// <param name="amount">-999,999,999 to 999,999,999.</param>
+        /// <param name="edit">The values before and after, read back from the game.</param>
+        public RuneEditResult AddRunes(int amount, out RuneEdit edit)
+        {
+            edit = default;
+            if (amount < -Offsets.MaxRunes || amount > Offsets.MaxRunes) return RuneEditResult.InvalidAmount;
+
+            return ChangeRunes(amount, false, out edit);
+        }
+
+        /// <summary>
+        /// Gives or takes whatever it needs for the character to hold this many runes. See <see cref="AddRunes"/>.
+        /// </summary>
+        /// <param name="runes">0 to 999,999,999.</param>
+        public RuneEditResult SetRunes(int runes, out RuneEdit edit)
+        {
+            edit = default;
+            if (runes < 0 || runes > Offsets.MaxRunes) return RuneEditResult.InvalidAmount;
+
+            return ChangeRunes(runes, true, out edit);
+        }
+
+        private RuneEditResult ChangeRunes(int value, bool absolute, out RuneEdit edit)
+        {
+            edit = default;
+            RuneEditResult check = CheckRuneEdit();
+            if (check != RuneEditResult.Success) return check;
+
+            for (int attempt = 0; attempt < RuneEditAttempts; attempt++)
+            {
+                int runes = PlayerGameData.Runes;
+                uint total = PlayerGameData.TotalRunes;
+                byte maxed = PlayerGameData.TotalRunesMaxed;
+                if (runes < 0 || runes > Offsets.MaxRunes) return RuneEditResult.UnexpectedValue;
+
+                // Both numbers are at most 999,999,999 either way, so the sum cannot wrap around
+                int newRunes = absolute ? value : Math.Clamp(runes + value, 0, Offsets.MaxRunes);
+                int gained = newRunes - runes;
+
+                uint newTotal = total;
+                byte newMaxed = maxed;
+                if (gained > 0)
+                {
+                    newTotal = (uint)Math.Min((long)total + gained, Offsets.MaxTotalRunes);
+                    newMaxed = (byte)(newTotal == Offsets.MaxTotalRunes ? 1 : 0);
+                }
+
+                if (gained != 0)
+                {
+                    // The game may have given or taken runes since they were read: work it out again
+                    if (PlayerGameData.Runes != runes || PlayerGameData.TotalRunes != total) continue;
+
+                    // Same order as the game: runes, total, the flag for the total
+                    if (!PlayerGameData.WriteRunes(newRunes)) return RuneEditResult.WriteFailed;
+
+                    if (gained > 0 &&
+                        !(PlayerGameData.WriteTotalRunes(newTotal) && PlayerGameData.WriteTotalRunesMaxed(newMaxed)))
+                    {
+                        // Do not leave runes behind that the total does not know about
+                        PlayerGameData.WriteTotalRunes(total);
+                        PlayerGameData.WriteRunes(runes);
+                        return RuneEditResult.WriteFailed;
+                    }
+
+                    _lastRuneEdit = new LastRuneEdit
+                    {
+                        Change = gained,
+                        RunesAfter = newRunes,
+                        TotalChange = newTotal - total,
+                        TotalAfter = newTotal,
+                        MaxedBefore = maxed,
+                        MaxedAfter = newMaxed,
+                        Name = PlayerGameData.Name,
+                    };
+                }
+
+                edit = new RuneEdit(runes, PlayerGameData.Runes, total, PlayerGameData.TotalRunes);
+                return RuneEditResult.Success;
+            }
+
+            return RuneEditResult.Busy;
+        }
+
+        /// <summary>
+        /// Takes back the last change made by <see cref="AddRunes"/> or <see cref="SetRunes"/>, the count of
+        /// all runes ever gained included. Only for the character it was made on, and only while it can be
+        /// exact: runes that were given must still be there, runes that were taken must still fit, and a count
+        /// of all runes that reached its limit must not have been through anything else since.
+        /// </summary>
+        public RuneEditResult UndoRuneEdit(out RuneEdit edit)
+        {
+            edit = default;
+            LastRuneEdit? last = _lastRuneEdit;
+            if (last == null) return RuneEditResult.NothingToUndo;
+
+            RuneEditResult check = CheckRuneEdit();
+            if (check != RuneEditResult.Success) return check;
+
+            for (int attempt = 0; attempt < RuneEditAttempts; attempt++)
+            {
+                int runes = PlayerGameData.Runes;
+                uint total = PlayerGameData.TotalRunes;
+                if (runes < 0 || runes > Offsets.MaxRunes) return RuneEditResult.UnexpectedValue;
+
+                // The total never goes down in the game. If it is lower than the edit left it, or the name is
+                // another one, this is not the character the edit was made on.
+                if (PlayerGameData.Name != last.Name || total < last.TotalAfter)
+                {
+                    _lastRuneEdit = null;
+                    return RuneEditResult.CannotUndo;
+                }
+
+                long restored = (long)runes - last.Change;
+                if (restored < 0 || restored > Offsets.MaxRunes) return RuneEditResult.CannotUndo;
+
+                // A total at its limit no longer says what was gained after it got there. Runes given into
+                // such a total are only taken back while nothing else has happened to them.
+                bool totalAtLimit = last.TotalAfter == Offsets.MaxTotalRunes || total == Offsets.MaxTotalRunes;
+                if (last.Change > 0 && totalAtLimit && (runes != last.RunesAfter || total != last.TotalAfter))
+                    return RuneEditResult.CannotUndo;
+
+                if (PlayerGameData.Runes != runes || PlayerGameData.TotalRunes != total) continue;
+
+                if (!PlayerGameData.WriteRunes((int)restored)) return RuneEditResult.WriteFailed;
+
+                bool written = last.TotalChange == 0 || PlayerGameData.WriteTotalRunes(total - last.TotalChange);
+
+                // The flag only if the edit changed it and nothing changed it since
+                if (written && last.MaxedAfter != last.MaxedBefore &&
+                    PlayerGameData.TotalRunesMaxed == last.MaxedAfter)
+                    written = PlayerGameData.WriteTotalRunesMaxed(last.MaxedBefore);
+
+                if (!written)
+                {
+                    PlayerGameData.WriteTotalRunes(total);
+                    PlayerGameData.WriteRunes(runes);
+                    return RuneEditResult.WriteFailed;
+                }
+
+
+                _lastRuneEdit = null;
+                edit = new RuneEdit(runes, PlayerGameData.Runes, total, PlayerGameData.TotalRunes);
+                return RuneEditResult.Success;
+            }
+
+            return RuneEditResult.Busy;
+        }
+
+        /// <summary>
+        /// Forgets the last change to the runes.
+        /// </summary>
+        public void ForgetRuneEdit()
+        {
+            _lastRuneEdit = null;
         }
 
         #endregion

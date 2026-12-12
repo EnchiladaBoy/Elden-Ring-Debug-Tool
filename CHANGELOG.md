@@ -4,6 +4,19 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.6.7
+Rune editor:
+
+* The Player panel shows the runes held and all runes ever gained, and has Give, Take and Set for the runes held.  
+
+* It follows the game's own rune routine. Runes stay between 0 and 999,999,999. Runes given are added to the count of all runes ever gained, as runes gained in play are. Runes taken are not, as with runes spent.  
+
+* Undo takes back the last change, the count of all runes ever gained included. It is there until the next loading screen, and only while it can be exact: runes that were given must still be there.  
+
+* The editor compares the game's rune routine byte for byte with the one it was written for before it writes anything. If a game update changes the routine, the editor stays off and says so.  
+
+* It refuses to write when the game holds a rune count the game could not have produced, and when the runes change while it is reading them.  
+
 ### 0.8.6.6
 * The update check looks at this fork's releases instead of the original's.  
 

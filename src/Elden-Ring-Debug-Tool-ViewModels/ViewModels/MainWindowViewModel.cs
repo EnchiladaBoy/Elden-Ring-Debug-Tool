@@ -425,6 +425,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             Run(DebugViewViewModel.ResetViewModel);
             Run(HotKeyViewViewModel.ResetViewModel);
             Run(InventoryViewViewModel.ResetViewModel);
+            Run(PlayerViewViewModel.UnloadCharacter);
             Run(TargetViewViewModel.ResetViewModel);
         }
 

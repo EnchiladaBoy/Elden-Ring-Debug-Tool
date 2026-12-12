@@ -30,20 +30,21 @@
 | **A new look** | Dark panels, gold lines and serif type in every panel, menu, tooltip and dialog. Vitals, status build-up and stance are shown as bars. Drawn entirely in XAML with fonts that come with Windows. |
 | **Game 1.17 and the DLC** | Offsets and param definitions updated for game version 1.17.x (regulation 1.17.3). Shadow of the Erdtree items sit in the normal item categories, and missing items and tens of thousands of param row names were added. |
 | **Inventory editing** | Change the quantity of a stack or delete items, for carried items and the storage box, through the game's own inventory functions. |
+| **Rune editor** | Give, take or set runes from the Player panel by the game's own rules: its limits, its count of all runes gained, and an undo. It checks the game's rune routine first and stays off if an update has changed it. |
 | **Hotkeys that stay** | Bindings are saved between sessions, and keys are only taken from Windows while the game has the focus. |
 | **Sturdier** | An error no longer closes the tool: it is shown once and logged next to the exe. Plus fixes for the param editor, grace lists, locks, item creation, settings and more. |
 
 The full list is in the [change log](CHANGELOG.md).
 
 > [!NOTE]
-> So far Revamped has been tested outside the game: the interface under Wine, and the inventory functions against a stand-in process laid out like the game's inventory. Reports from real play are welcome.
+> So far Revamped has been tested outside the game: the interface under Wine, the inventory functions against a stand-in process laid out like the game's inventory, and the rune editor against the game's own rune routine running in that stand-in. Reports from real play are welcome.
 
 ## Panels
 
 | Panel | What it does |
 |---|---|
 | **Params** | Browse and edit every param the game has loaded, row by row. Save a param to the game's `capture/param` folder, or reset it to how it was when the tool read it. |
-| **Player** | Name, HP, FP and stamina with locks, character and team type, status build-up, stance and the current animation. |
+| **Player** | Name, HP, FP and stamina with locks, character and team type, status build-up, stance and the current animation. Runes held, with Give, Take, Set and Undo. |
 | **Inventory** | Create any item, with infusion, Ash of War, upgrade level and quantity, one at a time or many at once. List what you carry or what is in the storage box, change quantities and delete items. |
 | **Target** | The same information for the enemy you are locked on to, with locks. |
 | **Grace** | Warp to any site of grace, set your last grace, and unlock or lock graces one by one, per area or all at once. |
@@ -57,11 +58,11 @@ Panels can be docked side by side, stacked as tabs, or hidden and shown again fr
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/player.png" alt="The Player panel with vitals, locks, status build-up and stance"></td>
+    <td width="50%"><img src="docs/images/player.png" alt="The Player panel with vitals, locks, status build-up, stance and the rune editor"></td>
     <td width="50%"><img src="docs/images/hotkeys.png" alt="The HotKey panel with commands grouped by panel and their keys"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Player: vitals with locks, status build-up and stance</sub></td>
+    <td align="center"><sub>Player: vitals with locks, status build-up, stance and runes</sub></td>
     <td align="center"><sub>HotKey: one key per command, saved between sessions</sub></td>
   </tr>
 </table>
@@ -80,6 +81,8 @@ Panels can be docked side by side, stacked as tabs, or hidden and shown again fr
 **Requirements:** Windows x64 and the Visual C++ 2013 x64 redistributable ([Microsoft's download page](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)), which the built-in assembler needs. The .NET runtime is included in the exe.
 
 **Deleting items** asks first and cannot be undone. Unarmed and the empty armor pieces cannot be deleted, because the game needs them. Have your character loaded and no menu open, and back up your save before the first use.
+
+**Editing runes** keeps to what the game does itself. Runes stay between 0 and 999,999,999. Runes you give are added to the character's count of all runes ever gained, as runes gained in play are; runes you take are not, as with runes spent. **Undo** takes back the last change until the next loading screen. Before it writes anything, the editor compares the game's rune routine byte for byte with the one it was written for; after a game update that changes it, the buttons stay off. As a precaution, change runes before you open the level up screen or a shop, not while it is open.
 
 **Seamless Co-op items:** in `Resources/ItemCategories.txt`, remove the `//` in front of the Seamless Coop line and restart the tool. An **Inventory** category named "Seamless Coop" then lists the mod's items.
 
