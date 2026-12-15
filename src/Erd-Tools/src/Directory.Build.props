@@ -1,0 +1,16 @@
+<Project>
+  <!--
+    PropertyHook (a submodule) targets .NET Framework 4.6.1. Current Visual Studio and the GitHub Windows runners
+    no longer install the 4.6.1 targeting pack, so the build stopped with MSB3644. Microsoft's reference assemblies
+    package supplies them, on Windows and Linux alike, without changing the submodule.
+  -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'PropertyHook'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net461" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- Keep any Directory.Build.props further up -->
+  <PropertyGroup>
+    <ErdtParentBuildProps>$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)..'))</ErdtParentBuildProps>
+  </PropertyGroup>
+  <Import Project="$(ErdtParentBuildProps)" Condition="'$(ErdtParentBuildProps)' != ''" />
+</Project>

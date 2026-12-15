@@ -9,6 +9,8 @@ Changes made in this fork, newest first.
 
 * The boss list's builder reads the real position of entrance graces from the map files, which the check of the other dungeon bosses' graces now uses too.  
 
+* The GitHub Actions build works again. It had failed since the move to `windows-latest`, whose image has no .NET Framework 4.6.1 targeting pack for the PropertyHook submodule; the reference assemblies now come from NuGet.  
+
 ### 0.8.6.9
 * The Bosses panel lists the bosses in the order of progress through the game instead of by region: the base game first, ending with the Elden Beast, then Shadow of the Erdtree, ending with Promised Consort Radahn.  
 

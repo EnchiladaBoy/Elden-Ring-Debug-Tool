@@ -111,7 +111,8 @@ The output is a single self-contained exe in `src/Elden-Ring-Debug-Tool-WPF/bin/
 <summary>Notes for contributors</summary>
 
 * Erd-Tools, the hook library, lives in `src/Erd-Tools` as part of this repository, because Revamped changes it too. PropertyHook and SoulsFormats are submodules. Later changes to the original Erd-Tools can be merged with `git subtree pull --prefix=src/Erd-Tools https://github.com/Nordgaren/Erd-Tools.git main`.
-* Building on Linux works with the .NET SDK and `-p:EnableWindowsTargeting=true`, except for the `net461` PropertyHook project, which needs the .NET Framework reference assemblies.
+* The PropertyHook submodule targets .NET Framework 4.6.1, whose targeting pack current Visual Studio and GitHub's Windows runners no longer install. `src/Erd-Tools/src/Directory.Build.props` takes its reference assemblies from NuGet instead, without changing the submodule.
+* Building on Linux works with the .NET SDK and `-p:EnableWindowsTargeting=true`.
 * The assembly stubs in `src/Erd-Tools/src/Erd-Tools/Assembly` are assembled at run time. The assembler drops instructions from a listing that has comments and Unix line endings, so the tool strips comments and normalises line endings first (`ErdHook.PrepareAsm`). A checkout with either kind of line ending works.
 * The update check reads this repository's releases. Tag releases with the version number, for example `0.8.6.6`.
 
