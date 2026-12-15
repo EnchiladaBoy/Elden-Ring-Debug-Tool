@@ -30,7 +30,7 @@ Ancestor Spirit | GreatEnemy | 12080800 | 12021953 |  | Light the eight pillars 
 Dragonkin Soldier | GreatEnemy | 12020830 | 12021954 |  | The boss is across the river: a waygate at the top of a fallen pillar near this site of grace leads to it.
 
 [Caelid]
-Magma Wyrm | GreatEnemy | 32070800 | 32071951 | 50 |
+Magma Wyrm | GreatEnemy | 32070800 | 32071950 | 111 | The grace at the rear entrance is closer, but its door only opens once the tunnel has been cleared from this side.
 Crucible Knight and Misbegotten Warrior | GreatEnemy | 1051360800 | 1051361951 | 79 | Not there while the Radahn Festival is on.
 Commander O'Neil | GreatEnemy | 1049380800 | 1049381951 | 73 |
 Starscourge Radahn | Demigod | 1252380800 | 1051361950 |  | Only while the Radahn Festival is on: the waygate to the battlefield is on the shore behind the plaza.

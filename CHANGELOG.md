@@ -4,6 +4,11 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.7.0
+* Magma Wyrm (Gael Tunnel) lands at the Gael Tunnel grace at the front entrance. The rear entrance's grace is closer, but its door only opens once the tunnel has been cleared from the front, so the boss could not be reached from there.  
+
+* The boss list's builder reads the real position of entrance graces from the map files, which the check of the other dungeon bosses' graces now uses too.  
+
 ### 0.8.6.9
 * The Bosses panel lists the bosses in the order of progress through the game instead of by region: the base game first, ending with the Elden Beast, then Shadow of the Erdtree, ending with Promised Consort Radahn.  
 
