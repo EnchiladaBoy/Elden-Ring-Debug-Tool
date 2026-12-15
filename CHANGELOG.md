@@ -4,6 +4,13 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.6.9
+* The Bosses panel lists the bosses in the order of progress through the game instead of by region: the base game first, ending with the Elden Beast, then Shadow of the Erdtree, ending with Promised Consort Radahn.  
+
+* The order is the game's own measure: the scaling it gives the enemies of each place. Areas are sorted by the average scaling of their bosses, and the bosses of an area from the lowest scaling up, equal scaling by the runes they give. The Ashen Capital and Enir-Ilim, where each story ends, close their part.  
+
+* Areas that the game scales apart are listed apart: Moonlight Altar, Dragonbarrow, Mt. Gelmir, Nokron, Mohgwyn Palace, Lake of Rot, the Consecrated Snowfield, and in the DLC the Cerulean Coast, Jagged Peak, the Abyssal Woods, the Ancient Ruins of Rauh and Enir-Ilim.  
+
 ### 0.8.6.8
 Travel to bosses:
 

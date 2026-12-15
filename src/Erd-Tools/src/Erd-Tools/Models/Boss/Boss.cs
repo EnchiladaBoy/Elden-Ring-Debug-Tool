@@ -28,6 +28,8 @@ namespace Erd_Tools.Models
     {
         /// <summary>The name on the boss's health bar, in English.</summary>
         public string Name { get; }
+
+        /// <summary>The area of the game the boss is listed under, such as "Limgrave" or "Mt. Gelmir".</summary>
         public string Region { get; }
         public BossRank Rank { get; }
 
@@ -72,7 +74,8 @@ namespace Erd_Tools.Models
 
         /// <summary>
         /// Reads the list of bosses that is built into the tool. The bosses come back in the order of the list,
-        /// region by region, and are new objects on every call.
+        /// which is the order of progress through the game: area by area, by the scaling the game gives the
+        /// enemies of each place. They are new objects on every call.
         /// </summary>
         public static List<Boss> ReadAll()
         {

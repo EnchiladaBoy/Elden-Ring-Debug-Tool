@@ -19,7 +19,8 @@
             <TextBlock Style="{StaticResource TitleStyle}" Text="Bosses"/>
             <Separator Style="{StaticResource OrnamentSeparator}"/>
             <TextBlock Style="{StaticResource HintStyle}" TextAlignment="Center" Margin="0,0,0,6"
-                       Text="Travel takes you to the last site of grace before the boss, the way the map does."/>
+                       Text="Listed in the order of progress through the game. Travel takes you to the last site of grace before the boss."
+                       ToolTip="The order follows the scaling the game itself gives the enemies of each place: areas by the average of their bosses, and the bosses of an area from the lowest up. The Ashen Capital and Enir-Ilim close the base game and Shadow of the Erdtree."/>
         </StackPanel>
 
         <Grid Grid.Row="1" Margin="6,0,6,4">
