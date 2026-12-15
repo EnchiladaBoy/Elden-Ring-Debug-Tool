@@ -1,0 +1,4 @@
+//Goods with one pickup flag per copy in the world. When the panel gives the item it sets all of them.
+//Format: ItemID Flag Flag ... //Name
+10030 60400 60410 60420 60430 60440 60450 60460 60470 100250 //Memory Stone
+10040 60500 60510 60520 //Talisman Pouch

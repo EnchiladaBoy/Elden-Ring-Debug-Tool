@@ -32,13 +32,14 @@
 | **Inventory editing** | Change the quantity of a stack or delete items, for carried items and the storage box, through the game's own inventory functions. |
 | **Rune editor** | Give, take or set runes from the Player panel by the game's own rules: its limits, its count of all runes gained, and an undo. It checks the game's rune routine first and stays off if an update has changed it. |
 | **Travel to bosses** | A Bosses panel lists the 71 bosses the game itself ranks as a great enemy, a legend, a demigod or a god, in the order of progress through the game, and travels to the last site of grace before each one. It shows where you land, how far that is from the boss, and which bosses the character has defeated. |
+| **Unlock everything** | One press gives the character one of every item a player can get, fully upgraded, unlocks the sites of grace, the map and the gestures, and sets max runes. Quest items and story graces are left out, the saves are backed up first, and pressing again only gives what is missing. |
 | **Hotkeys that stay** | Bindings are saved between sessions, and keys are only taken from Windows while the game has the focus. |
 | **Sturdier** | An error no longer closes the tool: it is shown once and logged next to the exe. Plus fixes for the param editor, grace lists, locks, item creation, settings and more. |
 
 The full list is in the [change log](CHANGELOG.md).
 
 > [!NOTE]
-> So far Revamped has been tested outside the game: the interface under Wine, the inventory functions against a stand-in process laid out like the game's inventory, the rune editor against the game's own rune routine running in that stand-in, and the boss travel against the game's own list of graces there. Reports from real play are welcome.
+> So far Revamped has been tested outside the game: the interface under Wine, the inventory functions against a stand-in process laid out like the game's inventory, the rune editor against the game's own rune routine running in that stand-in, the boss travel against the game's own list of graces there, and the Unlock panel against a stand-in item routine with the game's own item tables. Reports from real play are welcome.
 
 ## Panels
 
@@ -50,6 +51,7 @@ The full list is in the [change log](CHANGELOG.md).
 | **Target** | The same information for the enemy you are locked on to, with locks. |
 | **Grace** | Warp to any site of grace, set your last grace, and unlock or lock graces one by one, per area or all at once. |
 | **Bosses** | Travel to the last site of grace before any of the game's 71 major bosses, listed in the order of progress through the game. Shows the grace, the distance from it to the boss, what to do where the way is more than a walk, and which bosses are defeated. |
+| **Unlock** | Give one of every item, fully upgraded, and unlock the sites of grace, the map and the gestures, with max runes. Each part can be ticked off. Backs the saves up first and lists what it leaves out and why. |
 | **Gestures** | Unlock or lock gestures. |
 | **HotKey** | Bind a single key to a command: save or reset a param, open the param capture folder, create the selected item, warp to your last grace, and the debug toggles. |
 | **Debug** | Open the map during combat, force the weather. |
@@ -76,6 +78,11 @@ Panels can be docked side by side, stacked as tabs, or hidden and shown again fr
 </p>
 <p align="center"><sub>Bosses: one Travel button per boss. Taken with a stand-in for the game that has four bosses marked as defeated.</sub></p>
 
+<p align="center">
+  <img src="docs/images/unlock.png" alt="The Unlock panel: tick boxes for the item groups and for graces, map, gestures and runes, the Unlock button, and the result of a run" width="820">
+</p>
+<p align="center"><sub>Unlock: after a run against the stand-in, with the game's own item lists.</sub></p>
+
 <p align="center"><img src="docs/images/divider.svg" alt="" width="420"></p>
 
 ## Getting started
@@ -92,6 +99,8 @@ Panels can be docked side by side, stacked as tabs, or hidden and shown again fr
 **Editing runes** keeps to what the game does itself. Runes stay between 0 and 999,999,999. Runes you give are added to the character's count of all runes ever gained, as runes gained in play are; runes you take are not, as with runes spent. **Undo** takes back the last change until the next loading screen. Before it writes anything, the editor compares the game's rune routine byte for byte with the one it was written for; after a game update that changes it, the buttons stay off. As a precaution, change runes before you open the level up screen or a shop, not while it is open.
 
 **Travelling to a boss** uses the game's own travel between sites of grace, as the Grace panel does. You land at the last grace before the boss, not in the boss room, and the line under the boss's name says which grace that is and how far it is from the boss. The list holds every boss whose defeat the game marks with "Great Enemy Felled", "Legend Felled", "Demigod Felled" or "God Slain". The bosses are listed in the order of progress through the game, by the scaling the game itself gives the enemies of each place: the base game first, then Shadow of the Erdtree, each ending where its story ends. Travel takes you to places your character may not have reached yet, which skips parts of the game and can break questlines, so do not use it during a boss fight or on a character you mean to take online.
+
+**Unlocking everything** changes the save for good once the game autosaves, so use it on a character you will not take online. The panel first copies the saves in `%APPDATA%\EldenRing` to a dated folder in `Save backups` next to the exe; to undo a run, quit the game and copy those files back. Weapons and shields come at +25 (somber weapons +10) with their standard affinity, spirit ashes at +10, and consumables and materials up to the most you can carry. Levelling up is left to the game: the panel sets 999,999,999 runes and gives the Golden Seeds, Sacred Tears and Scadutree Fragments, which you spend at a site of grace. It leaves out items that move an NPC's quest along, cut content, and the Ashen Capital and Fractured Marika graces; the **Not given** list under the result names each one and why. A full run with Shadow of the Erdtree gives about 2,600 different items. If the inventory fills up, the run stops with about ten free slots, says how many items are left, and gives the rest after you move items to the storage box and press **Unlock** again.
 
 **Seamless Co-op items:** in `Resources/ItemCategories.txt`, remove the `//` in front of the Seamless Coop line and restart the tool. An **Inventory** category named "Seamless Coop" then lists the mod's items.
 

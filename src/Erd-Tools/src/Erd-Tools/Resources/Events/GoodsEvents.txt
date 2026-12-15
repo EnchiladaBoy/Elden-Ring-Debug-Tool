@@ -154,12 +154,70 @@
 68010 9401 //Ancient Dragon Apostle's Cookbook [2]
 68030 9403 //Ancient Dragon Apostle's Cookbook [3]
 68020 9402 //Ancient Dragon Apostle's Cookbook [4]
-67840 9381 //Perfumer's Cookbook [1]
-67850 9382 //Perfumer's Cookbook [2]
+67840 9384 //Perfumer's Cookbook [1]
+67850 9385 //Perfumer's Cookbook [2]
 67860 9386 //Perfumer's Cookbook [3]
 67920 9392 //Perfumer's Cookbook [4]
 68200 9420 //Fevor's Cookbook [1]
-68220 9421 //Fevor's Cookbook [2]
-68210 9422 //Fevor's Cookbook [3]
+68210 9421 //Fevor's Cookbook [3]
+68220 9422 //Fevor's Cookbook [2]
 68400 9440 //Frenzied's Cookbook [1]
 68410 9441 //Frenzied's Cookbook [2]
+# Shadow of the Erdtree maps
+62080 2008600 //Map: Gravesite Plain
+62081 2008601 //Map: Scadu Altus
+62082 2008602 //Map: Southern Shore
+62083 2008603 //Map: Rauh Ruins
+62084 2008604 //Map: Abyss
+# Shadow of the Erdtree cookbooks
+68510 2009301 //Forager Brood Cookbook [6]
+68520 2009302 //Forager Brood Cookbook [1]
+68530 2009303 //Forager Brood Cookbook [2]
+68540 2009304 //Forager Brood Cookbook [3]
+68550 2009305 //Forager Brood Cookbook [4]
+68560 2009306 //Forager Brood Cookbook [5]
+68570 2009307 //Igon's Cookbook [2]
+68580 2009308 //Finger-Weaver's Cookbook [2]
+68590 2009309 //Greater Potentate's Cookbook [1]
+68600 2009310 //Greater Potentate's Cookbook [4]
+68610 2009311 //Greater Potentate's Cookbook [5]
+68620 2009312 //Greater Potentate's Cookbook [12]
+68630 2009313 //Greater Potentate's Cookbook [7]
+68640 2009314 //Greater Potentate's Cookbook [9]
+68650 2009315 //Greater Potentate's Cookbook [10]
+68660 2009316 //Greater Potentate's Cookbook [11]
+68670 2009317 //Mad Craftsman's Cookbook [2]
+68680 2009318 //Greater Potentate's Cookbook [8]
+68690 2009319 //Greater Potentate's Cookbook [3]
+68700 2009320 //Greater Potentate's Cookbook [13]
+68710 2009321 //Greater Potentate's Cookbook [14]
+68720 2009322 //Greater Potentate's Cookbook [6]
+68730 2009323 //Greater Potentate's Cookbook [2]
+68740 2009324 //Ancient Dragon Knight's Cookbook [1]
+68750 2009325 //Mad Craftsman's Cookbook [1]
+68760 2009326 //St. Trina Disciple's Cookbook [1]
+68770 2009327 //Fire Knight's Cookbook [1]
+68780 2009328 //Ancient Dragon Knight's Cookbook [2]
+68790 2009329 //Loyal Knight's Cookbook
+68800 2009330 //Battlefield Priest's Cookbook [1]
+68810 2009331 //Igon's Cookbook [1]
+68820 2009332 //Battlefield Priest's Cookbook [2]
+68830 2009333 //Forager Brood Cookbook [7]
+68840 2009334 //St. Trina Disciple's Cookbook [3]
+68850 2009335 //Grave Keeper's Cookbook [2]
+68860 2009336 //Antiquity Scholar's Cookbook [2]
+68870 2009337 //Tibia's Cookbook
+68880 2009338 //Mad Craftsman's Cookbook [3]
+68890 2009339 //Battlefield Priest's Cookbook [3]
+68900 2009340 //Fire Knight's Cookbook [2]
+68910 2009341 //Antiquity Scholar's Cookbook [1]
+68920 2009342 //Finger-Weaver's Cookbook [1]
+68930 2009343 //Battlefield Priest's Cookbook [4]
+68940 2009344 //Grave Keeper's Cookbook [1]
+68950 2009345 //St. Trina Disciple's Cookbook [2]
+# Spectral Steed Regalia
+60101 2009600 //Spectral Steed Regalia: Tree Sentinel
+60102 2009610 //Spectral Steed Regalia: Carian Silver
+60103 2009620 //Spectral Steed Regalia: Funereal Night
+# Recusant Finger
+60260 112 //Recusant Finger

@@ -1840,6 +1840,12 @@
     <EmbeddedResource Include="Assembly\SetItemQuantity.asm" />
     <None Remove="Models\Boss\Bosses.txt" />
     <EmbeddedResource Include="Models\Boss\Bosses.txt" />
+    <None Remove="Models\Unlock\Excluded.txt" />
+    <EmbeddedResource Include="Models\Unlock\Excluded.txt" />
+    <None Remove="Models\Unlock\DlcItems.txt" />
+    <EmbeddedResource Include="Models\Unlock\DlcItems.txt" />
+    <None Remove="Models\Unlock\ExtraFlags.txt" />
+    <EmbeddedResource Include="Models\Unlock\ExtraFlags.txt" />
   </ItemGroup>
 
   <ItemGroup>

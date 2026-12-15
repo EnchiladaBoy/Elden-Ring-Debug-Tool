@@ -24,6 +24,7 @@ using Erd_Tools.Models.Game;
 using Erd_Tools.Models.Msg;
 using Erd_Tools.Models.System;
 using Erd_Tools.Models.System.Dlc;
+using Erd_Tools.Models.Unlock;
 using Erd_Tools.Structs;
 using System.Runtime.InteropServices;
 using Architecture = Keystone.Architecture;
@@ -686,22 +687,13 @@ namespace Erd_Tools
 
             foreach (IEnumerable<ItemSpawnInfo> chunk in chunks)
             {
-                List<int> eventIDs = new();
-                int position = 0;
-                byte[] itemInfoBytes = new byte[(int)Offsets.ItemGiveStruct.ItemStructHeaderSize +
-                                                (chunk.Count() * (int)Offsets.ItemGiveStruct.ItemStructEntrySize)];
-                IntPtr itemInfo = GetPrefferedIntPtr(itemInfoBytes.Length);
-                int count = 0;
-                byte[] bytes;
+                List<(ItemSpawnInfo Item, int Quantity)> give = new();
                 foreach (ItemSpawnInfo item in chunk)
                 {
                     InventoryEntry? entry = inventory.FirstOrDefault(x =>
                         x.ItemID == item.ID + item.Infusion + item.Upgrade && x.Category == item.Category);
 
                     if (entry != null && entry.Quantity >= item.MaxQuantity) continue;
-
-                    bytes = BitConverter.GetBytes(item.ID + item.Infusion + item.Upgrade + (int)item.Category);
-                    Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.ID + position, bytes.Length);
 
                     // Top the stack up, never past what can be held.
                     int quantity = entry == null
@@ -710,50 +702,68 @@ namespace Erd_Tools
 
                     if (quantity <= 0) continue;
 
-                    bytes = BitConverter.GetBytes(quantity);
-                    Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Quantity + position,
-                        bytes.Length);
-
-                    bytes = BitConverter.GetBytes(item.Gem);
-                    Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Gem + position, bytes.Length);
-
-                    if (item.EventID != -1) eventIDs.Add(item.EventID);
-
-                    position += (int)Offsets.ItemGiveStruct.ItemStructEntrySize;
-                    count++;
+                    give.Add((item, quantity));
                 }
 
-                if (count == 0)
-                {
-                    // Nothing left to give in this chunk.
-                    Free(itemInfo);
-                    token.ThrowIfCancellationRequested();
-                    continue;
-                }
+                // Nothing left to give in this chunk when it is empty
+                if (give.Count > 0) GiveItemChunk(give);
 
-                bytes = BitConverter.GetBytes(count);
-                Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Count, bytes.Length);
+                token.ThrowIfCancellationRequested();
+            }
+        }
 
+        /// <summary>
+        /// The most items the game's routine takes in one call.
+        /// </summary>
+        private const int ItemGiveChunkSize = 10;
+
+        /// <summary>
+        /// Gives up to ten items with one call of the game's own routine, then sets the event flags of the items.
+        /// </summary>
+        private void GiveItemChunk(IReadOnlyList<(ItemSpawnInfo Item, int Quantity)> give)
+        {
+            if (give.Count == 0 || give.Count > ItemGiveChunkSize)
+                throw new ArgumentOutOfRangeException(nameof(give), $"The game gives 1 to {ItemGiveChunkSize} items at a time.");
+
+            byte[] itemInfoBytes = new byte[(int)Offsets.ItemGiveStruct.ItemStructHeaderSize +
+                                            (give.Count * (int)Offsets.ItemGiveStruct.ItemStructEntrySize)];
+            int position = 0;
+            byte[] bytes;
+            foreach ((ItemSpawnInfo item, int quantity) in give)
+            {
+                bytes = BitConverter.GetBytes(item.ID + item.Infusion + item.Upgrade + (int)item.Category);
+                Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.ID + position, bytes.Length);
+
+                bytes = BitConverter.GetBytes(quantity);
+                Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Quantity + position, bytes.Length);
+
+                bytes = BitConverter.GetBytes(item.Gem);
+                Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Gem + position, bytes.Length);
+
+                position += (int)Offsets.ItemGiveStruct.ItemStructEntrySize;
+            }
+
+            bytes = BitConverter.GetBytes(give.Count);
+            Array.Copy(bytes, 0x0, itemInfoBytes, (int)Offsets.ItemGiveStruct.Count, bytes.Length);
+
+            IntPtr itemInfo = GetPrefferedIntPtr(itemInfoBytes.Length);
+            try
+            {
                 PropertyHook.Kernel32.WriteBytes(Handle, itemInfo, itemInfoBytes);
 
                 string asmString = Util.GetEmbededResource("Assembly.ItemGib.asm");
                 string asm = string.Format(asmString, itemInfo.ToString("X2"), MapItemMan.Resolve(),
                     ItemGive.Resolve() + Offsets.ItemGiveOffset);
-                try
-                {
-                    AsmExecute(asm);
-                }
-                finally
-                {
-                    Free(itemInfo);
-                }
+                AsmExecute(asm);
+            }
+            finally
+            {
+                Free(itemInfo);
+            }
 
-                foreach (int eventID in eventIDs)
-                {
-                    SetEventFlag(eventID, true);
-                }
-
-                token.ThrowIfCancellationRequested();
+            foreach ((ItemSpawnInfo item, _) in give)
+            {
+                if (item.EventID != -1) SetEventFlag(item.EventID, true);
             }
         }
 
@@ -1799,6 +1809,182 @@ namespace Erd_Tools
 
             Warp(boss.Grace.EntityID);
             return true;
+        }
+
+        #endregion
+
+        #region Unlock
+
+        /// <summary>
+        /// True if the loaded game has the item: its row is in the game's table for its kind of item.
+        /// </summary>
+        public bool GameHasItem(Item item)
+        {
+            Param? param = item.ItemCategory switch
+            {
+                Category.Weapons => EquipParamWeapon,
+                Category.Protector => EquipParamProtector,
+                Category.Accessory => EquipParamAccessory,
+                Category.Goods => EquipParamGoods,
+                Category.Gem => EquipParamGem,
+                _ => null,
+            };
+            return param != null && param.OffsetDict.ContainsKey(item.ID);
+        }
+
+        /// <summary>
+        /// True if the game has Shadow of the Erdtree.
+        /// </summary>
+        public bool HasShadowOfTheErdtree => CSDlc.DlcAvailable(DlcName.ShadowOfTheErdtree);
+
+        /// <summary>
+        /// Everything the loaded character has: the normal and key items of the inventory and of the storage box.
+        /// </summary>
+        public List<HeldItem> GetHeldItems()
+        {
+            List<HeldItem> held = new();
+            void Add(EquipInventoryData inventory, bool storage)
+            {
+                foreach (InventoryEntry entry in inventory.GetNormalInventory().Concat(inventory.GetKeyInventory()))
+                    held.Add(new HeldItem(entry.Category, entry.ItemID, entry.Quantity, storage));
+            }
+
+            Add(PlayerGameData.Inventory, false);
+            Add(PlayerGameData.Storage, true);
+            return held;
+        }
+
+        /// <summary>
+        /// Works out what the Unlock panel would give the loaded character. Only reads.
+        /// </summary>
+        public UnlockPlan PlanUnlock(UnlockOptions options)
+        {
+            return UnlockPlan.Build(ItemCategory.All, GetHeldItems(), options, UnlockData.BuiltIn, GameHasItem);
+        }
+
+        /// <summary>
+        /// The free slots the Unlock panel leaves in each item list of the inventory. It stops before a list has
+        /// fewer, so that there is still room for what the player picks up.
+        /// </summary>
+        public const int UnlockFreeSlots = 10;
+
+        /// <summary>
+        /// How long the Unlock panel waits between two calls of the game's routine, in milliseconds, so that the
+        /// game has a moment for its pop-ups.
+        /// </summary>
+        public int UnlockChunkPause { get; set; } = 50;
+
+        /// <summary>How a run of <see cref="GiveUnlockItems"/> ended.</summary>
+        public enum UnlockStop
+        {
+            Done,
+            InventoryFull,
+            Cancelled,
+            NotLoaded,
+        }
+
+        /// <summary>What <see cref="GiveUnlockItems"/> did.</summary>
+        public record UnlockGiveResult(int Given, int Total, UnlockStop Stop);
+
+        /// <summary>
+        /// True if both item lists of the inventory have room for this many new entries and the free slots the
+        /// panel leaves. False if the lists cannot be read.
+        /// </summary>
+        public bool InventoryHasRoomFor(int count)
+        {
+            EquipInventoryData inventory = PlayerGameData.Inventory;
+            uint normalCap = inventory.NormalInventoryCap, normalUsed = inventory.NormalInventoryEntries;
+            uint keyCap = inventory.KeyInventoryCap, keyUsed = inventory.KeyInventoryEntries;
+
+            // Not an inventory: the game is loading, or the layout is not the one the tool knows
+            if (normalCap == 0 || keyCap == 0 || normalCap > 0x4000 || keyCap > 0x4000 || normalUsed > normalCap || keyUsed > keyCap)
+                return false;
+
+            return normalCap - normalUsed >= count + UnlockFreeSlots && keyCap - keyUsed >= count + UnlockFreeSlots;
+        }
+
+        /// <summary>
+        /// Gives the items of an Unlock plan, ten at a time with the game's own routine, and sets their event flags.
+        /// Stops between two calls when the token is cancelled, the character is unloaded or the inventory is
+        /// nearly full.
+        /// </summary>
+        /// <param name="extraFlags">Goods that set more than their own flag (all pickups of the item).</param>
+        /// <param name="progress">Called with the number of items given so far.</param>
+        public UnlockGiveResult GiveUnlockItems(IReadOnlyList<ItemSpawnInfo> items, IReadOnlyDictionary<int, int[]> extraFlags,
+            Action<int>? progress, CancellationToken token)
+        {
+            int given = 0;
+            foreach (ItemSpawnInfo[] chunk in items.Chunk(ItemGiveChunkSize))
+            {
+                if (token.IsCancellationRequested) return new UnlockGiveResult(given, items.Count, UnlockStop.Cancelled);
+                if (!Loaded) return new UnlockGiveResult(given, items.Count, UnlockStop.NotLoaded);
+                if (!InventoryHasRoomFor(chunk.Length)) return new UnlockGiveResult(given, items.Count, UnlockStop.InventoryFull);
+
+                GiveItemChunk(chunk.Select(i => (i, i.Quantity)).ToList());
+                foreach (ItemSpawnInfo item in chunk)
+                {
+                    if (item.Category != Category.Goods || !extraFlags.TryGetValue(item.ID, out int[]? flags)) continue;
+                    foreach (int flag in flags) CSFD4VirtualMemoryFlag.SetEventFlag(flag, true);
+                }
+
+                given += chunk.Length;
+                progress?.Invoke(given);
+                if (UnlockChunkPause > 0 && given < items.Count) Thread.Sleep(UnlockChunkPause);
+            }
+
+            return new UnlockGiveResult(given, items.Count, UnlockStop.Done);
+        }
+
+        /// <summary>
+        /// Unlocks the sites of grace of the running game, all but the ones the Unlock data leaves out, and those of
+        /// Shadow of the Erdtree only when the game has it. Returns how many were not unlocked before.
+        /// </summary>
+        public int UnlockGraces(bool hasDlc, CancellationToken token)
+        {
+            IReadOnlyDictionary<int, UnlockData.Exclusion> excluded = UnlockData.BuiltIn.ExcludedGraces;
+            int unlocked = 0;
+            HashSet<int> done = new();
+            foreach (Grace grace in GetContinents().SelectMany(c => c.Hubs).SelectMany(h => h.Graces))
+            {
+                token.ThrowIfCancellationRequested();
+                if (!done.Add(grace.EventFlagID) || excluded.ContainsKey(grace.EntityID)) continue;
+                if (grace.Dlc != DlcName.None && !hasDlc) continue;
+                if (CSFD4VirtualMemoryFlag.IsEventFlagFast(grace.EventFlagID)) continue;
+
+                CSFD4VirtualMemoryFlag.SetEventFlag(grace.EventFlagID, true);
+                unlocked++;
+            }
+
+            return unlocked;
+        }
+
+        /// <summary>
+        /// The sites of grace of the running game the Unlock panel leaves out, with the reason.
+        /// </summary>
+        public List<LeftOutItem> GracesLeftOut()
+        {
+            IReadOnlyDictionary<int, UnlockData.Exclusion> excluded = UnlockData.BuiltIn.ExcludedGraces;
+            return GetContinents().SelectMany(c => c.Hubs).SelectMany(h => h.Graces)
+                .Where(g => excluded.ContainsKey(g.EntityID))
+                .GroupBy(g => g.EntityID).Select(g => g.First())
+                .Select(g => new LeftOutItem($"{g.Name} ({g.Hub})", excluded[g.EntityID].Reason)).ToList();
+        }
+
+        /// <summary>
+        /// Turns on the gestures the game has, those of a DLC only when the game has it. Returns how many were
+        /// off before.
+        /// </summary>
+        public int UnlockGestures(IEnumerable<Gesture> gestures)
+        {
+            int unlocked = 0;
+            foreach (Gesture gesture in gestures)
+            {
+                if (gesture.Dlc != DlcName.None && !CSDlc.DlcAvailable(gesture.Dlc)) continue;
+                if (GestureGameData.CheckGesture(gesture.Id)) continue;
+                if (GestureGameData.SetGesture(gesture.Id, true)) unlocked++;
+            }
+
+            return unlocked;
         }
 
         #endregion

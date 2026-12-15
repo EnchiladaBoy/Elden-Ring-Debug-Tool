@@ -75,6 +75,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             _debugViewViewModel = new DebugViewViewModel();
             _graceViewViewModel = new GraceViewViewModel();
             _bossViewViewModel = new BossViewViewModel();
+            _unlockViewViewModel = new UnlockViewViewModel();
             _hotKeyViewViewModel = new HotKeyViewViewModel();
             _targetViewViewModel = new TargetViewViewModel();
             _gestureViewViewModel = new GestureViewViewModel();
@@ -88,6 +89,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             ViewModels.Add(InventoryViewViewModel);
             ViewModels.Add(GraceViewViewModel);
             ViewModels.Add(BossViewViewModel);
+            ViewModels.Add(UnlockViewViewModel);
             ViewModels.Add(DebugViewViewModel);
             ViewModels.Add(TargetViewViewModel);
             ViewModels.Add(HotKeyViewViewModel);
@@ -219,6 +221,13 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         {
             get => _bossViewViewModel;
             set => SetField(ref _bossViewViewModel, value);
+        }
+
+        private UnlockViewViewModel _unlockViewViewModel;
+        public UnlockViewViewModel UnlockViewViewModel
+        {
+            get => _unlockViewViewModel;
+            set => SetField(ref _unlockViewViewModel, value);
         }
 
         private GestureViewViewModel _gestureViewViewModel;
@@ -414,6 +423,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             TargetViewViewModel.InitViewModel(Hook);
             GraceViewViewModel.InitViewModel(Hook);
             BossViewViewModel.InitViewModel(Hook);
+            UnlockViewViewModel.InitViewModel(Hook, SettingsViewViewModel);
             GestureViewViewModel.InitViewModel(Hook);
             HotKeyViewViewModel.InitViewModel(this);
             MiscViewViewModel.InitViewModel(Hook);
@@ -437,6 +447,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             Run(InventoryViewViewModel.ResetViewModel);
             Run(PlayerViewViewModel.UnloadCharacter);
             Run(BossViewViewModel.ResetViewModel);
+            Run(UnlockViewViewModel.ResetViewModel);
             Run(TargetViewViewModel.ResetViewModel);
         }
 
@@ -464,6 +475,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             Run(DebugViewViewModel.UpdateViewModel);
             Run(GraceViewViewModel.UpdateViewModel);
             Run(BossViewViewModel.UpdateViewModel);
+            Run(UnlockViewViewModel.UpdateViewModel);
             Run(HotKeyViewViewModel.UpdateViewModel);
             Run(TargetViewViewModel.UpdateViewModel);
             Run(GestureViewViewModel.UpdateViewModel);

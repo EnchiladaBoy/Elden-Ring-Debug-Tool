@@ -45,6 +45,7 @@
                         <MenuItem Header="Target" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=Target, Mode=TwoWay}"/>
                         <MenuItem Header="Grace" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=Grace, Mode=TwoWay}"/>
                         <MenuItem Header="Bosses" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=Bosses, Mode=TwoWay}"/>
+                        <MenuItem Header="Unlock" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=Unlock, Mode=TwoWay}"/>
                         <MenuItem Header="Gestures" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=Gestures, Mode=TwoWay}"/>
                         <MenuItem Header="HotKey" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=HotKey, Mode=TwoWay}"/>
                         <MenuItem Header="Debug" IsCheckable="True" IsChecked="{Binding IsVisible, ElementName=Debug, Mode=TwoWay}"/>
@@ -111,6 +112,10 @@
 
                         <dock:LayoutAnchorable x:Name="Bosses" ContentId="Bosses" Title="Bosses" CanHide="True" CanClose="False" CanDockAsTabbedDocument="False">
                             <view:BossView DataContext="{Binding DataContext.BossViewViewModel, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType={x:Type Window}}}"/>
+                        </dock:LayoutAnchorable>
+
+                        <dock:LayoutAnchorable x:Name="Unlock" ContentId="Unlock" Title="Unlock" CanHide="True" CanClose="False" CanDockAsTabbedDocument="False">
+                            <view:UnlockView DataContext="{Binding DataContext.UnlockViewViewModel, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType={x:Type Window}}}"/>
                         </dock:LayoutAnchorable>
 
                         <dock:LayoutAnchorable x:Name="Gestures" ContentId="Gestures" Title="Gestures" CanHide="True" CanClose="False" CanDockAsTabbedDocument="False">

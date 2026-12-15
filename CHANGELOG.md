@@ -4,6 +4,27 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.8.0
+Unlock everything:
+
+* A new Unlock panel gives the loaded character one of everything a player can get and unlocks the world, in one press. Each part has its own tick box: weapons and shields, armor, talismans, sorceries and incantations, Ashes of War, spirit ashes, consumables and materials, key items with cookbooks and notes, sites of grace, the map, gestures and max runes.  
+
+* Weapons and shields come fully upgraded (+25, or +10 for somber weapons) with their standard affinity, and spirit ashes at +10. Consumables, materials and ammunition are topped up to the most a character can carry, which includes the Golden Seeds, Sacred Tears, Scadutree Fragments and Revered Spirit Ash to level the flasks and blessings at a site of grace. Stats are not changed: runes are set to 999,999,999 by the rune editor's rules, for levelling up in the game.  
+
+* Only what is missing is given. An item counts as held if it is carried or in the storage box, at any upgrade or affinity, so pressing Unlock again gives nothing twice.  
+
+* Giving a map fragment, cookbook, whetblade or similar item also sets the game flag that the item sets when it is picked up, so the map shows, recipes appear and affinities unlock. A Memory Stone or Talisman Pouch sets the flags of every copy in the world.  
+
+* Left out, each with its reason in a "Not given" list: items that move an NPC's quest along, unpowered Great Runes, items no drop, shop or event of this game version gives (cut content), the flasks (upgraded at a site of grace), the Ashen Capital and Fractured Marika sites of grace, which only story progress should unlock, Shadow of the Erdtree items, graces and gestures when the game does not have the DLC, and items other players cannot give you when "Spawn untradeable items" is off.  
+
+* Before anything changes, the panel copies the saves in `%APPDATA%\EldenRing` to a dated folder in `Save backups` next to the exe. If the copy fails, nothing is changed.  
+
+* Items are given ten at a time, with a progress bar and Cancel. The run stops cleanly when the inventory is nearly full, says how many items are left, and gives the rest after items have been moved to the storage box.  
+
+* `GoodsEvents.txt`: the pickup flags of Shadow of the Erdtree's map fragments, its 45 cookbooks, the Spectral Steed Regalia and the Recusant Finger were added, and the flags of Perfumer's Cookbook [1] and [2] and of Fevor's Cookbook [2] and [3] were corrected. Creating these items in the Inventory panel sets the right flags as well.  
+
+* Creating many items at once in the Inventory panel goes through the same routine as the Unlock panel, ten items per call of the game's item routine as before.  
+
 ### 0.8.7.0
 * Magma Wyrm (Gael Tunnel) lands at the Gael Tunnel grace at the front entrance. The rear entrance's grace is closer, but its door only opens once the tunnel has been cleared from the front, so the boss could not be reached from there.  
 

@@ -1,0 +1,152 @@
+//What the Unlock panel leaves out. Format: Kind;ID;Reason //Name
+//Kind is Weapon, Armor, Talisman, Goods, Gem or Grace (the ID of a grace is its entity ID in the map).
+//The Flasks and Gestures lists are left out as a whole: flasks are upgraded at a grace, gestures are unlocked directly.
+Weapon;3500000;Not in any item drop, shop or event of this game version (cut content) //Sword Lance
+Armor;610000;Not in any item drop, shop or event of this game version (cut content) //Ragged Hat
+Armor;610100;Not in any item drop, shop or event of this game version (cut content) //Ragged Armor
+Armor;610200;Not in any item drop, shop or event of this game version (cut content) //Ragged Gloves
+Armor;610300;Not in any item drop, shop or event of this game version (cut content) //Ragged Loincloth
+Armor;611000;Not in any item drop, shop or event of this game version (cut content) //Ragged Hat (Altered)
+Armor;611100;Not in any item drop, shop or event of this game version (cut content) //Ragged Armor (Altered)
+Armor;700000;Not in any item drop, shop or event of this game version (cut content) //Brave's Cord Circlet
+Armor;700100;Not in any item drop, shop or event of this game version (cut content) //Brave's Battlewear
+Armor;700200;Not in any item drop, shop or event of this game version (cut content) //Brave's Bracer
+Armor;700300;Not in any item drop, shop or event of this game version (cut content) //Brave's Legwraps
+Armor;701000;Not in any item drop, shop or event of this game version (cut content) //Brave's Leather Helm
+Armor;702000;Not in any item drop, shop or event of this game version (cut content) //Brave's Battlewear (Altered)
+Armor;920000;Not in any item drop, shop or event of this game version (cut content) //Grass Hair Ornament
+Talisman;6100;Not in any item drop, shop or event of this game version (cut content) //Entwining Umbilical Cord
+Goods;480;Not in any item drop, shop or event of this game version (cut content) //Roped Freezing Pot
+Goods;1220;Not in any item drop, shop or event of this game version (cut content) //Deathsbane Jerky
+Goods;1240;Quest item: Shabriri's quest //Shabriri Grape
+Goods;1350;Not in any item drop, shop or event of this game version (cut content) //Deathsbane White Jerky
+Goods;1570;Not in any item drop, shop or event of this game version (cut content) //Drawstring Freezing Grease
+Goods;2990;Not in any item drop, shop or event of this game version (cut content) //Lands Between Rune
+Goods;3300;Not in any item drop, shop or event of this game version (cut content) //Holy Water Grease
+Goods;2001202;Quest item: Moore's quest (the stew he asks for) //Scorpion Stew
+Goods;2002120;Quest item: Thiollier's quest //Iris of Grace
+Goods;2002130;Quest item: Thiollier's quest //Iris of Occultation
+Goods;2002140;Quest item: Thiollier's quest //Thiollier's Concoction
+Goods;107;Not in any item drop, shop or event of this game version (cut content) //Phantom Bloody Finger
+Goods;113;Not in any item drop, shop or event of this game version (cut content) //Phantom Bloody Finger
+Goods;114;Not in any item drop, shop or event of this game version (cut content) //Phantom Recusant Finger
+Goods;115;The game gives it to every character //Memory of Grace
+Goods;135;Not in any item drop, shop or event of this game version (cut content) //Phantom Great Rune
+Goods;2090;Quest item: Deathroot (Gurranq's quest) //Deathroot
+Goods;8102;Not in any item drop, shop or event of this game version (cut content) //Lucent Baldachin's Blessing
+Goods;8121;Quest item: Ranni's quest //Dark Moon Ring
+Goods;8126;Quest item: Varré's quest //Fingerprint Grape
+Goods;8127;Quest item: Volcano Manor quest //Letter from Volcano Manor
+Goods;8128;Quest item: Boc's and Nepheli's quests //Tonic of Forgetfulness
+Goods;8129;Quest item: Millicent's quest //Serpent's Amnion
+Goods;8130;Quest item: Rya's quest //Rya's Necklace
+Goods;8131;Quest item: Irina's quest //Irina's Letter
+Goods;8132;Quest item: Volcano Manor quest //Letter from Volcano Manor
+Goods;8133;Quest item: Volcano Manor quest //Red Letter
+Goods;8134;Quest item: Volcano Manor quest //Drawing-Room Key
+Goods;8136;Quest item: Rya's quest //Rya's Necklace
+Goods;8137;Quest item: Volcano Manor quest //Volcano Manor Invitation
+Goods;8142;Quest item: Seluvis's quest //Amber Starlight
+Goods;8143;Quest item: Seluvis's quest //Seluvis's Introduction
+Goods;8144;Quest item: Sellen's quest //Sellen's Primal Glintstone
+Goods;8146;Quest item: Seluvis's quest //Miniature Ranni
+Goods;8147;Quest item: Asimi's quest //Asimi, Silver Tear
+Goods;8148;Unpowered Great Rune: the restored one is given //Godrick's Great Rune (Unpowered)
+Goods;8149;Unpowered Great Rune: the restored one is given //Radahn's Great Rune (Unpowered)
+Goods;8150;Unpowered Great Rune: the restored one is given //Morgott's Great Rune (Unpowered)
+Goods;8151;Unpowered Great Rune: the restored one is given //Rykard's Great Rune (Unpowered)
+Goods;8152;Unpowered Great Rune: the restored one is given //Mohg's Great Rune (Unpowered)
+Goods;8153;Unpowered Great Rune: the restored one is given //Malenia's Great Rune (Unpowered)
+Goods;8154;Quest item: Varré's quest //Lord of Blood's Favor
+Goods;8155;Quest item: Varré's quest //Lord of Blood's Favor
+Goods;8156;Quest item: D's quest //Burial Crow's Letter
+Goods;8159;Quest item: Ranni's quest //Fingerslayer Blade
+Goods;8161;Quest item: Boc's quest //Sewing Needle
+Goods;8162;Quest item: Boc's quest //Gold Sewing Needle
+Goods;8164;Quest item: Seluvis's and Nepheli's quests //Seluvis's Potion
+Goods;8166;Quest item: Gowry's quest //Amber Draught
+Goods;8167;Quest item: Volcano Manor quest //Letter to Patches
+Goods;8168;Quest item: Tanith's quest //Dancer's Castanets
+Goods;8169;Quest item: Sellen's quest //Sellian Sealbreaker
+Goods;8171;Quest item: Fia's quest //Chrysalids' Memento
+Goods;8172;Quest item: Yura's quest //Black Knifeprint
+Goods;8173;Quest item: Volcano Manor quest //Letter to Bernahl
+Goods;8174;Quest item: Thops's quest (a second copy of the key) //Academy Glintstone Key
+Goods;8181;Quest item: D's quest //Burial Crow's Letter
+Goods;8182;Quest item: Fia's and Goldmask's quests //Mending Rune of Perfect Order
+Goods;8183;Quest item: Fia's quest //Mending Rune of the Death-Prince
+Goods;8184;Quest item: Ranni's quest //Mending Rune of the Fell Curse
+Goods;8187;Quest item: Seluvis's quest //Miniature Ranni
+Goods;8189;Quest item: Iji's quest //Iji's Confession
+Goods;8190;Quest item: Yura's quest //Knifeprint Clue
+Goods;8191;Quest item: Fia's quest //Cursemark of Death
+Goods;8192;Quest item: Asimi's quest //Asimi's Husk
+Goods;8193;Quest item: Millicent's quest //Seedbed Curse
+Goods;8194;Quest item: Gowry's quest //The Stormhawk King
+Goods;8195;Quest item: Asimi's quest //Asimi, Silver Chrysalid
+Goods;8196;Quest item: Millicent's quest //Unalloyed Gold Needle
+Goods;8198;Quest item: Varré's quest //Meeting Place Map
+Goods;8222;Quest item: Alexander's quest //Alexander's Innards
+Goods;8975;Quest item: Millicent's quest //Unalloyed Gold Needle
+Goods;8976;Quest item: Millicent's quest //Unalloyed Gold Needle
+Goods;8977;Quest item: Millicent's quest //Valkyrie's Prosthesis
+Goods;8978;Quest item: Gowry's quest //Sellia's Secret
+Goods;8980;Quest item: Kenneth Haight's and Nepheli's quests //Weathered Dagger
+Goods;2008003;Quest item: Igon's quest //Igon's Furled Finger
+Goods;2008007;Quest item: Ansbach's and Leda's quests //Cross Map
+Goods;2008008;Quest item: Freyja's quest //Hole-Laden Necklace
+Goods;2008011;Quest item: Igon's quest //Heart of Bayle
+Goods;2008012;Quest item: Ansbach's and Leda's quests //New Cross Map
+Goods;2008014;Quest item: Ansbach's quest //Secret Rite Scroll
+Goods;2008019;Quest item: Ansbach's quest //Black Syrup
+Goods;2008021;Quest item: Ansbach's quest //Messmer's Kindling
+Goods;2008023;Not in any item drop, shop or event of this game version (cut content) //Keep Wall Key
+Goods;8226;Not in any item drop, shop or event of this game version (cut content) //Note: The Preceptor's Secret
+Goods;8227;Not in any item drop, shop or event of this game version (cut content) //Weathered Map
+Goods;8706;Not in any item drop, shop or event of this game version (cut content) //Note: Great Coffins
+Goods;8750;Not in any item drop, shop or event of this game version (cut content) //Note: Hidden Cave
+Goods;8751;Not in any item drop, shop or event of this game version (cut content) //Note: Imp Shades
+Goods;8752;Not in any item drop, shop or event of this game version (cut content) //Note: Flask of Wondrous Physick
+Goods;8753;Not in any item drop, shop or event of this game version (cut content) //Note: Stonedigger Trolls
+Goods;8754;Not in any item drop, shop or event of this game version (cut content) //Note: Walking Mausoleum
+Goods;8755;Not in any item drop, shop or event of this game version (cut content) //Note: Unseen Assassins
+Goods;8756;Not in any item drop, shop or event of this game version (cut content) //Note: Great Coffins
+Goods;8757;Not in any item drop, shop or event of this game version (cut content) //Note: Flame Chariots
+Goods;8758;Not in any item drop, shop or event of this game version (cut content) //Note: Demi-human Mobs
+Goods;8759;Not in any item drop, shop or event of this game version (cut content) //Note: Land Squirts
+Goods;8760;Not in any item drop, shop or event of this game version (cut content) //Note: Gravity's Advantage
+Goods;8761;Not in any item drop, shop or event of this game version (cut content) //Note: Revenants
+Goods;8762;Not in any item drop, shop or event of this game version (cut content) //Note: Waypoint Ruins
+Goods;8763;Not in any item drop, shop or event of this game version (cut content) //Note: Gateway
+Goods;8765;Not in any item drop, shop or event of this game version (cut content) //Note: Frenzied Flame Village
+Goods;8767;Not in any item drop, shop or event of this game version (cut content) //Note: Below the Capital
+Goods;9130;Not in any item drop, shop or event of this game version (cut content) //About Fast Travel to Sites of Grace
+Goods;9131;Not in any item drop, shop or event of this game version (cut content) //About Strengthening Armaments
+Goods;9132;Not in any item drop, shop or event of this game version (cut content) //About Roundtable Hold
+Goods;9134;Not in any item drop, shop or event of this game version (cut content) //About Materials
+Goods;9136;Not in any item drop, shop or event of this game version (cut content) //About Adding Affinities
+Goods;9137;Not in any item drop, shop or event of this game version (cut content) //About Pouches
+Goods;9138;Not in any item drop, shop or event of this game version (cut content) //About Dodging
+Goods;9140;Not in any item drop, shop or event of this game version (cut content) //About Wielding Armaments
+Goods;9142;Not in any item drop, shop or event of this game version (cut content) //About the Cave of Knowledge
+Goods;9195;Not in any item drop, shop or event of this game version (cut content) //About Multiplayer
+Goods;2008015;Quest item: Freyja's quest //Letter for Freyja
+Goods;2008131;Not in any item drop, shop or event of this game version (cut content) //Note: Sealed Spiritsprings
+Goods;2009160;Not in any item drop, shop or event of this game version (cut content) //About the Scadutree Blessing
+Goods;2009161;Not in any item drop, shop or event of this game version (cut content) //About the Revered Spirit Ash Blessing
+Goods;9304;Not in any item drop, shop or event of this game version (cut content) //Fugitive Warrior's Recipe [5]
+Goods;9324;Not in any item drop, shop or event of this game version (cut content) //Armorer's Cookbook (5)
+Goods;9362;Not in any item drop, shop or event of this game version (cut content) //Missionary's Cookbook (3)
+Goods;9381;Not in any item drop, shop or event of this game version (cut content) //Perfumer's Cookbook (1)
+Goods;9382;Not in any item drop, shop or event of this game version (cut content) //Perfumer's Cookbook (2)
+Goods;9393;Not in any item drop, shop or event of this game version (cut content) //Perfumer's Cookbook (13)
+Goods;8860;Not in any item drop, shop or event of this game version (cut content) //Erdtree Prayerbook
+Goods;8861;Not in any item drop, shop or event of this game version (cut content) //Erdtree Codex
+Goods;8863;Not in any item drop, shop or event of this game version (cut content) //Golden Order Principles
+Grace;11051950;Story grace: being able to travel there early can break the Royal Capital //Elden Throne
+Grace;11051951;Story grace: being able to travel there early can break the Royal Capital //Erdtree Sanctuary
+Grace;11051952;Story grace: being able to travel there early can break the Royal Capital //East Capital Rampart
+Grace;11051953;Story grace: being able to travel there early can break the Royal Capital //Leyndell, Capital of Ash
+Grace;11051954;Story grace: being able to travel there early can break the Royal Capital //Queen's Bedchamber
+Grace;11051955;Story grace: being able to travel there early can break the Royal Capital //Divine Bridge
+Grace;19001950;Story grace: being able to travel there early can break the Royal Capital //Fractured Marika
