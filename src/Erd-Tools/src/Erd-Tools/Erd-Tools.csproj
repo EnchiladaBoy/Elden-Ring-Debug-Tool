@@ -1846,6 +1846,8 @@
     <EmbeddedResource Include="Models\Unlock\DlcItems.txt" />
     <None Remove="Models\Unlock\ExtraFlags.txt" />
     <EmbeddedResource Include="Models\Unlock\ExtraFlags.txt" />
+    <None Remove="Models\Unlock\NoteFlags.txt" />
+    <EmbeddedResource Include="Models\Unlock\NoteFlags.txt" />
   </ItemGroup>
 
   <ItemGroup>

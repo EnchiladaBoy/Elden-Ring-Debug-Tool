@@ -120,20 +120,9 @@ Goods;8762;Not in any item drop, shop or event of this game version (cut content
 Goods;8763;Not in any item drop, shop or event of this game version (cut content) //Note: Gateway
 Goods;8765;Not in any item drop, shop or event of this game version (cut content) //Note: Frenzied Flame Village
 Goods;8767;Not in any item drop, shop or event of this game version (cut content) //Note: Below the Capital
-Goods;9130;Not in any item drop, shop or event of this game version (cut content) //About Fast Travel to Sites of Grace
-Goods;9131;Not in any item drop, shop or event of this game version (cut content) //About Strengthening Armaments
-Goods;9132;Not in any item drop, shop or event of this game version (cut content) //About Roundtable Hold
-Goods;9134;Not in any item drop, shop or event of this game version (cut content) //About Materials
-Goods;9136;Not in any item drop, shop or event of this game version (cut content) //About Adding Affinities
-Goods;9137;Not in any item drop, shop or event of this game version (cut content) //About Pouches
-Goods;9138;Not in any item drop, shop or event of this game version (cut content) //About Dodging
-Goods;9140;Not in any item drop, shop or event of this game version (cut content) //About Wielding Armaments
-Goods;9142;Not in any item drop, shop or event of this game version (cut content) //About the Cave of Knowledge
 Goods;9195;Not in any item drop, shop or event of this game version (cut content) //About Multiplayer
 Goods;2008015;Quest item: Freyja's quest //Letter for Freyja
 Goods;2008131;Not in any item drop, shop or event of this game version (cut content) //Note: Sealed Spiritsprings
-Goods;2009160;Not in any item drop, shop or event of this game version (cut content) //About the Scadutree Blessing
-Goods;2009161;Not in any item drop, shop or event of this game version (cut content) //About the Revered Spirit Ash Blessing
 Goods;9304;Not in any item drop, shop or event of this game version (cut content) //Fugitive Warrior's Recipe [5]
 Goods;9324;Not in any item drop, shop or event of this game version (cut content) //Armorer's Cookbook (5)
 Goods;9362;Not in any item drop, shop or event of this game version (cut content) //Missionary's Cookbook (3)

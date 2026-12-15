@@ -4,6 +4,17 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.8.1
+* Fixed in the Unlock panel: during a run the game could say "Unable to acquire About Sorceries and Incantations. This would exceed the maximum able to be held in inventory and storage". The game's own event scripts give each tutorial note ("About ...") when its tutorial first comes up, and the items of a run bring tutorials up (a staff or seal brings up the one on sorceries), so the note came twice and the game refused the second.  
+
+* The panel now sets the flag with which those scripts mark a note as given just before it gives the note, and gives the notes before every other item, so the scripts do not give them again. It also sets that flag for notes the character already has, which repairs characters unlocked with 0.8.8.0. The flags of the 47 notes are read from the game's event scripts (`Models/Unlock/NoteFlags.txt`).  
+
+* Before each call of the game's item routine the panel reads the inventory and the storage box again and leaves out a single item the character has by then, in case the game gave it during the run. Such items count as "already there".  
+
+* Eleven tutorial notes were wrongly left out as cut content, among them About Materials, About Pouches and About Roundtable Hold. The game gives them through event scripts that take the item as a parameter, which the list of item sources did not read. They are given now.  
+
+* Reading what the character holds no longer looks up the item names, which keeps the extra check quick.  
+
 ### 0.8.8.0
 Unlock everything:
 

@@ -1,6 +1,7 @@
 ﻿using PropertyHook;
 using System;
 using System.Collections.Generic;
+using static Erd_Tools.Models.Item;
 
 namespace Erd_Tools.Models.Game
 {
@@ -101,13 +102,9 @@ namespace Erd_Tools.Models.Game
             IntPtr head = _inventory.Resolve();
             if (head == IntPtr.Zero) return inventory;
 
-            // The list can have gaps, so the items are not always in the first "entries" slots.
-            for (int i = 0; i < cap && inventory.Count < entries; i++)
+            foreach (int i in UsedSlots(bytes, entries))
             {
                 int offset = i * Offsets.InventoryEntrySize;
-                if (BitConverter.ToInt32(bytes, offset + (int)Offsets.InventoryEntry.ItemID) == -1) continue;
-                if (BitConverter.ToInt32(bytes, offset + (int)Offsets.InventoryEntry.GaItemHandle) == 0) continue;
-
                 byte[] entry = new byte[Offsets.InventoryEntrySize];
                 Array.Copy(bytes, offset, entry, 0, entry.Length);
 
@@ -115,6 +112,50 @@ namespace Erd_Tools.Models.Game
             }
 
             return inventory;
+        }
+
+        /// <summary>
+        /// The kind, number and quantity of every item in the list, from one read and without the names that
+        /// <see cref="GetInventoryList"/> looks up: for checks that run often. Slots of an unknown kind are left out.
+        /// </summary>
+        public List<(Category Category, int ItemId, int Quantity)> GetItemIds()
+        {
+            List<(Category, int, int)> items = new();
+            if (!Available) return items;
+
+            uint entries = Entries;
+            byte[] bytes = ReadRaw();
+            if (bytes.Length == 0 || entries > bytes.Length / Offsets.InventoryEntrySize) return items;
+
+            foreach (int i in UsedSlots(bytes, entries))
+            {
+                int offset = i * Offsets.InventoryEntrySize;
+                uint raw = BitConverter.ToUInt32(bytes, offset + (int)Offsets.InventoryEntry.ItemID);
+                Category category = (Category)(raw & 0xF0000000);
+                if (!Enum.IsDefined(category)) continue;
+
+                items.Add((category, (int)(raw & 0x0FFFFFFF), BitConverter.ToInt32(bytes, offset + (int)Offsets.InventoryEntry.Quantity)));
+            }
+
+            return items;
+        }
+
+        /// <summary>
+        /// The slots of a list read with <see cref="ReadRaw"/> that hold an item, at most <paramref name="entries"/>.
+        /// The list can have gaps, so the items are not always in the first "entries" slots.
+        /// </summary>
+        private static IEnumerable<int> UsedSlots(byte[] bytes, uint entries)
+        {
+            int cap = bytes.Length / Offsets.InventoryEntrySize, used = 0;
+            for (int i = 0; i < cap && used < entries; i++)
+            {
+                int offset = i * Offsets.InventoryEntrySize;
+                if (BitConverter.ToInt32(bytes, offset + (int)Offsets.InventoryEntry.ItemID) == -1) continue;
+                if (BitConverter.ToInt32(bytes, offset + (int)Offsets.InventoryEntry.GaItemHandle) == 0) continue;
+
+                used++;
+                yield return i;
+            }
         }
     }
 }

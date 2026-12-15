@@ -45,7 +45,11 @@ namespace Erd_Tools.Models.Unlock
     /// </summary>
     public class UnlockPlan
     {
-        /// <summary>The items to give, in the order of the groups.</summary>
+        /// <summary>
+        /// The items to give: first the goods with flags of their own (<see cref="UnlockData.ExtraFlags"/>), so that
+        /// a tutorial note is in place before an item of the run can bring up its tutorial, then the rest in the
+        /// order of the groups.
+        /// </summary>
         public List<ItemSpawnInfo> Items { get; } = new();
 
         /// <summary>The group each item of <see cref="Items"/> is in.</summary>
@@ -86,10 +90,23 @@ namespace Erd_Tools.Models.Unlock
             item.ItemCategory == Category.Goods && item.ID is >= 8600 and < 8650 or >= 2008600 and < 2008650;
 
         /// <summary>Arrows and bolts: weapons that stack.</summary>
-        public static bool IsAmmo(Item item) => item.ItemCategory == Category.Weapons && item.ID is >= 50000000 and < 54000000;
+        public static bool IsAmmo(Item item) => item.ItemCategory == Category.Weapons && IsAmmoId(item.ID);
+
+        private static bool IsAmmoId(int id) => id is >= 50000000 and < 54000000;
 
         /// <summary>The number of a weapon without its upgrade level and affinity.</summary>
         public static int WeaponBase(int id) => id / 10000 * 10000;
+
+        /// <summary>
+        /// What an item is held as: weapons by their base number, at any upgrade or affinity; anything else by its
+        /// number.
+        /// </summary>
+        public static (Category, int) HeldKey(Category category, int id) =>
+            (category, category == Category.Weapons ? WeaponBase(id) : id);
+
+        /// <summary>True if the item is given as a stack topped up to the limit, not as a single item.</summary>
+        public static bool Stacks(ItemSpawnInfo item) =>
+            item.Category == Category.Goods ? item.MaxQuantity > 1 : item.Category == Category.Weapons && IsAmmoId(item.ID);
 
         /// <summary>
         /// Works out the plan.
@@ -108,8 +125,7 @@ namespace Erd_Tools.Models.Unlock
             Dictionary<(Category, int), int> carried = new();
             foreach (HeldItem h in held)
             {
-                int id = h.Category == Category.Weapons ? WeaponBase(h.ItemId) : h.ItemId;
-                owned.Add((h.Category, id));
+                owned.Add(HeldKey(h.Category, h.ItemId));
                 if (h.InStorage) continue;
 
                 carried.TryGetValue((h.Category, h.ItemId), out int quantity);
@@ -156,7 +172,22 @@ namespace Erd_Tools.Models.Unlock
                 }
             }
 
+            plan.FlaggedFirst(data);
             return plan;
+        }
+
+        /// <summary>Moves the goods with flags of their own to the front, keeping the order otherwise.</summary>
+        private void FlaggedFirst(UnlockData data)
+        {
+            List<(ItemSpawnInfo Item, UnlockGroup Group)> all = Items.Zip(ItemGroups).ToList();
+            List<(ItemSpawnInfo Item, UnlockGroup Group)> ordered = all
+                .OrderBy(x => x.Item.Category == Category.Goods && data.ExtraFlags.ContainsKey(x.Item.ID) ? 0 : 1)
+                .ToList();
+
+            Items.Clear();
+            ItemGroups.Clear();
+            foreach ((ItemSpawnInfo item, UnlockGroup group) in ordered)
+                Add(item, group);
         }
 
         private string? LeaveOutReason(Item item, UnlockOptions options, UnlockData data, Func<Item, bool> exists)
@@ -183,8 +214,7 @@ namespace Erd_Tools.Models.Unlock
 
             if (!stacks)
             {
-                int id = item.ItemCategory == Category.Weapons ? WeaponBase(item.ID) : item.ID;
-                if (owned.Contains((item.ItemCategory, id)))
+                if (owned.Contains(HeldKey(item.ItemCategory, item.ID)))
                 {
                     AlreadyHeld++;
                     return;

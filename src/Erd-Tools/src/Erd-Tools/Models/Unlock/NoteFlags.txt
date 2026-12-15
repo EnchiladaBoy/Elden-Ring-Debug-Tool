@@ -1,0 +1,52 @@
+//Tutorial notes the game's event scripts give when a tutorial first comes up, and the flag they set to mark
+//the note as given. The scripts check it first: with it set they do not give the note a second time, which the
+//game would refuse ("Unable to acquire ... exceed the maximum"). The panel sets it just before it gives a note,
+//gives the notes before all other items, and sets it for the notes the character already has.
+//Format: ItemID Flag //Name
+9100 69000 //About Sites of Grace
+9101 69010 //About Sorceries and Incantations
+9102 69020 //About Bows
+9103 69030 //About Crouching
+9104 69040 //About Stance-Breaking
+9105 69050 //About Stakes of Marika
+9106 69060 //About Guard Counters
+9107 69070 //About the Map
+9108 69080 //About Guidance of Grace
+9109 69090 //About Horseback Riding
+9110 69100 //About Death
+9111 69110 //About Summoning Spirits
+9112 69120 //About Guarding
+9113 69130 //About Item Crafting
+9115 69150 //About Flask of Wondrous Physick
+9116 69160 //About Adding Skills
+9117 69170 //About Birdseye Telescopes
+9118 69180 //About Spiritspring Jumping
+9119 69190 //About Vanquishing Enemy Groups
+9120 69200 //About Teardrop Scarabs
+9121 69210 //About Summoning Other Players
+9122 69220 //About Cooperative Multiplayer
+9123 69230 //About Competitive Multiplayer
+9124 69240 //About Invasion Multiplayer
+9125 69250 //About Hunter Multiplayer
+9126 69260 //About Summoning Pools
+9127 69270 //About Monument Icon
+9128 69280 //About Requesting Help from Hunters
+9129 69290 //About Skills
+9130 69300 //About Fast Travel to Sites of Grace
+9131 69310 //About Strengthening Armaments
+9132 69320 //About Roundtable Hold
+9134 69340 //About Materials
+9135 69350 //About Containers
+9136 69360 //About Adding Affinities
+9137 69370 //About Pouches
+9138 69380 //About Dodging
+9140 69400 //About Wielding Armaments
+9141 69390 //About Great Runes
+9142 69420 //About the Cave of Knowledge
+9150 69450 //About Duels
+9151 69460 //About United Combat and Combat Ordeals
+9152 69470 //About Combat with Spirit Ashes
+9153 69480 //About Marika's Effigy at the Roundtable
+2009160 69500 //About the Scadutree Blessing
+2009161 69510 //About the Revered Spirit Ash Blessing
+2009162 69520 //About New Inventory Features

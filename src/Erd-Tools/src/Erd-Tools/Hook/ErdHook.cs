@@ -1845,8 +1845,8 @@ namespace Erd_Tools
             List<HeldItem> held = new();
             void Add(EquipInventoryData inventory, bool storage)
             {
-                foreach (InventoryEntry entry in inventory.GetNormalInventory().Concat(inventory.GetKeyInventory()))
-                    held.Add(new HeldItem(entry.Category, entry.ItemID, entry.Quantity, storage));
+                foreach ((Category category, int id, int quantity) in inventory.NormalItems.GetItemIds().Concat(inventory.KeyItems.GetItemIds()))
+                    held.Add(new HeldItem(category, id, quantity, storage));
             }
 
             Add(PlayerGameData.Inventory, false);
@@ -1884,7 +1884,14 @@ namespace Erd_Tools
         }
 
         /// <summary>What <see cref="GiveUnlockItems"/> did.</summary>
-        public record UnlockGiveResult(int Given, int Total, UnlockStop Stop);
+        /// <param name="Given">Items given.</param>
+        /// <param name="Skipped">Single items the character had by the time their turn came, because the game gave
+        /// them itself during the run (a tutorial note, for example).</param>
+        public record UnlockGiveResult(int Given, int Skipped, int Total, UnlockStop Stop)
+        {
+            /// <summary>Items dealt with, given or skipped.</summary>
+            public int Handled => Given + Skipped;
+        }
 
         /// <summary>
         /// True if both item lists of the inventory have room for this many new entries and the free slots the
@@ -1905,34 +1912,69 @@ namespace Erd_Tools
 
         /// <summary>
         /// Gives the items of an Unlock plan, ten at a time with the game's own routine, and sets their event flags.
-        /// Stops between two calls when the token is cancelled, the character is unloaded or the inventory is
-        /// nearly full.
+        /// Before each call it reads the inventory and the storage box again and leaves out a single item the
+        /// character has by now: the game gives some items itself, a tutorial note when an item of the run brings up
+        /// its tutorial, and refuses a second one. Stops between two calls when the token is cancelled, the
+        /// character is unloaded or the inventory is nearly full.
         /// </summary>
-        /// <param name="extraFlags">Goods that set more than their own flag (all pickups of the item).</param>
-        /// <param name="progress">Called with the number of items given so far.</param>
+        /// <param name="extraFlags">Goods and the flags set just before they are given (<see cref="UnlockData.ExtraFlags"/>).</param>
+        /// <param name="progress">Called with the number of items dealt with so far, given or skipped.</param>
         public UnlockGiveResult GiveUnlockItems(IReadOnlyList<ItemSpawnInfo> items, IReadOnlyDictionary<int, int[]> extraFlags,
             Action<int>? progress, CancellationToken token)
         {
-            int given = 0;
+            int given = 0, skipped = 0;
+            UnlockGiveResult Result(UnlockStop stop) => new(given, skipped, items.Count, stop);
+
             foreach (ItemSpawnInfo[] chunk in items.Chunk(ItemGiveChunkSize))
             {
-                if (token.IsCancellationRequested) return new UnlockGiveResult(given, items.Count, UnlockStop.Cancelled);
-                if (!Loaded) return new UnlockGiveResult(given, items.Count, UnlockStop.NotLoaded);
-                if (!InventoryHasRoomFor(chunk.Length)) return new UnlockGiveResult(given, items.Count, UnlockStop.InventoryFull);
+                if (token.IsCancellationRequested) return Result(UnlockStop.Cancelled);
+                if (!Loaded) return Result(UnlockStop.NotLoaded);
 
-                GiveItemChunk(chunk.Select(i => (i, i.Quantity)).ToList());
-                foreach (ItemSpawnInfo item in chunk)
+                HashSet<(Category, int)> held = GetHeldItems().Select(h => UnlockPlan.HeldKey(h.Category, h.ItemId)).ToHashSet();
+                List<ItemSpawnInfo> toGive = chunk
+                    .Where(i => UnlockPlan.Stacks(i) || !held.Contains(UnlockPlan.HeldKey(i.Category, i.ID)))
+                    .ToList();
+
+                if (!InventoryHasRoomFor(toGive.Count)) return Result(UnlockStop.InventoryFull);
+
+                // The flags first: a tutorial note's flag has to be set before anything can bring up its tutorial
+                foreach (ItemSpawnInfo item in toGive)
                 {
                     if (item.Category != Category.Goods || !extraFlags.TryGetValue(item.ID, out int[]? flags)) continue;
                     foreach (int flag in flags) CSFD4VirtualMemoryFlag.SetEventFlag(flag, true);
                 }
 
-                given += chunk.Length;
-                progress?.Invoke(given);
-                if (UnlockChunkPause > 0 && given < items.Count) Thread.Sleep(UnlockChunkPause);
+                if (toGive.Count > 0)
+                    GiveItemChunk(toGive.Select(i => (i, i.Quantity)).ToList());
+
+                given += toGive.Count;
+                skipped += chunk.Length - toGive.Count;
+                progress?.Invoke(given + skipped);
+                if (UnlockChunkPause > 0 && given + skipped < items.Count) Thread.Sleep(UnlockChunkPause);
             }
 
-            return new UnlockGiveResult(given, items.Count, UnlockStop.Done);
+            return Result(UnlockStop.Done);
+        }
+
+        /// <summary>
+        /// Sets the flag with which the game's scripts mark a tutorial note as given, for every note the character
+        /// has (carried or stored) whose flag is not set yet: notes given by an earlier version of the panel or by
+        /// other tools. Without it a tutorial that comes up later would make the game give the note again, and refuse
+        /// it. Returns how many flags were set.
+        /// </summary>
+        public int MarkHeldNotes(IReadOnlyDictionary<int, int> noteFlags)
+        {
+            HashSet<int> heldGoods = GetHeldItems().Where(h => h.Category == Category.Goods).Select(h => h.ItemId).ToHashSet();
+            int marked = 0;
+            foreach ((int note, int flag) in noteFlags)
+            {
+                if (!heldGoods.Contains(note) || CSFD4VirtualMemoryFlag.IsEventFlagFast(flag)) continue;
+
+                CSFD4VirtualMemoryFlag.SetEventFlag(flag, true);
+                marked++;
+            }
+
+            return marked;
         }
 
         /// <summary>

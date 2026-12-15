@@ -143,21 +143,27 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
                 ErdHook.UnlockGiveResult given = _hook.GiveUnlockItems(plan.Items, UnlockData.BuiltIn.ExtraFlags,
                     n => Report(100.0 * n / total, $"Giving items: {n:N0} of {total:N0}"), token);
 
-                string held = plan.AlreadyHeld == 0 ? "" : $" ({plan.AlreadyHeld:N0} already there)";
+                // Tutorial notes the character already had: mark them as given, as the game does when it gives one
+                if (request.Groups.Contains(UnlockGroup.KeyItems))
+                    _hook.MarkHeldNotes(UnlockData.BuiltIn.NoteFlags);
+
+                // Skipped: the game gave them itself during the run
+                int alreadyThere = plan.AlreadyHeld + given.Skipped;
+                string held = alreadyThere == 0 ? "" : $" ({alreadyThere:N0} already there)";
                 switch (given.Stop)
                 {
                     case ErdHook.UnlockStop.Done:
                         done.Insert(0, (given.Given == 1 ? "1 item" : $"{given.Given:N0} items") + held);
                         break;
                     case ErdHook.UnlockStop.InventoryFull:
-                        return Finish($"Stopped with the inventory nearly full: gave {given.Given:N0} of {total:N0} items. " +
+                        return Finish($"Stopped with the inventory nearly full: gave {given.Handled:N0} of {total:N0} items. " +
                                       "Move items to the storage box at a site of grace and press Unlock again for the rest.",
                             done, problems, backupFolder);
                     case ErdHook.UnlockStop.NotLoaded:
-                        return Finish($"Stopped: the character was unloaded after {given.Given:N0} of {total:N0} items.",
+                        return Finish($"Stopped: the character was unloaded after {given.Handled:N0} of {total:N0} items.",
                             done, problems, backupFolder);
                     case ErdHook.UnlockStop.Cancelled:
-                        return Finish($"Cancelled after {given.Given:N0} of {total:N0} items.", done, problems, backupFolder);
+                        return Finish($"Cancelled after {given.Handled:N0} of {total:N0} items.", done, problems, backupFolder);
                 }
             }
 

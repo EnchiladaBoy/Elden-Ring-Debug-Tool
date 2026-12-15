@@ -2,14 +2,15 @@
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
+using System.Linq;
 using static Erd_Tools.Models.Item;
 
 namespace Erd_Tools.Models.Unlock
 {
     /// <summary>
-    /// What the Unlock panel leaves out, which items come with Shadow of the Erdtree, and the items with more than
-    /// one pickup flag. The lists are built into the tool, made from the game's own data (see the files next to
-    /// this class).
+    /// What the Unlock panel leaves out, which items come with Shadow of the Erdtree, and the flags it sets with
+    /// some items. The lists are built into the tool, made from the game's own data (see the files next to this
+    /// class).
     /// </summary>
     public class UnlockData
     {
@@ -22,14 +23,28 @@ namespace Erd_Tools.Models.Unlock
         public Dictionary<(Category, int), Exclusion> ExcludedItems { get; } = new();
         public Dictionary<int, Exclusion> ExcludedGraces { get; } = new();
         public HashSet<(Category, int)> DlcItems { get; } = new();
+
+        /// <summary>
+        /// Goods and the flags the panel sets just before it gives them: every pickup flag of an item with one copy
+        /// per place in the world (Memory Stone, Talisman Pouch), and the flag of each tutorial note
+        /// (<see cref="NoteFlags"/>).
+        /// </summary>
         public Dictionary<int, int[]> ExtraFlags { get; } = new();
+
+        /// <summary>
+        /// Tutorial notes the game's scripts give when a tutorial first comes up, and the flag with which they mark
+        /// the note as given. With it set, a tutorial brought up later does not give the note a second time, which
+        /// the game would refuse.
+        /// </summary>
+        public Dictionary<int, int> NoteFlags { get; } = new();
 
         private const string ResourcePrefix = "Erd_Tools.Models.Unlock.";
 
         private static UnlockData? _builtIn;
 
         /// <summary>The lists built into the tool. Read once.</summary>
-        public static UnlockData BuiltIn => _builtIn ??= new UnlockData(Read("Excluded.txt"), Read("DlcItems.txt"), Read("ExtraFlags.txt"));
+        public static UnlockData BuiltIn => _builtIn ??=
+            new UnlockData(Read("Excluded.txt"), Read("DlcItems.txt"), Read("ExtraFlags.txt"), Read("NoteFlags.txt"));
 
         private static string Read(string name)
         {
@@ -41,7 +56,7 @@ namespace Erd_Tools.Models.Unlock
             return reader.ReadToEnd();
         }
 
-        public UnlockData(string excluded, string dlcItems, string extraFlags)
+        public UnlockData(string excluded, string dlcItems, string extraFlags, string noteFlags)
         {
             foreach ((string line, string comment) in Lines(excluded))
             {
@@ -74,6 +89,17 @@ namespace Erd_Tools.Models.Unlock
                 int[] flags = new int[parts.Length - 1];
                 for (int i = 1; i < parts.Length; i++) flags[i - 1] = ParseInt(parts[i]);
                 ExtraFlags[ParseInt(parts[0])] = flags;
+            }
+
+            foreach ((string line, _) in Lines(noteFlags))
+            {
+                string[] parts = line.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+                if (parts.Length != 2)
+                    throw new FormatException($"Unlock list NoteFlags.txt: \"{line}\" is not ItemID Flag.");
+
+                int note = ParseInt(parts[0]), flag = ParseInt(parts[1]);
+                NoteFlags[note] = flag;
+                ExtraFlags[note] = ExtraFlags.TryGetValue(note, out int[]? flags) ? flags.Append(flag).ToArray() : new[] { flag };
             }
         }
 
