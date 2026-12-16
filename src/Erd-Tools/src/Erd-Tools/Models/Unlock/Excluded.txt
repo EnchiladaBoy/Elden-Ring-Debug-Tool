@@ -1,39 +1,37 @@
 //What the Unlock panel leaves out. Format: Kind;ID;Reason //Name
 //Kind is Weapon, Armor, Talisman, Goods, Gem or Grace (the ID of a grace is its entity ID in the map).
 //The Flasks and Gestures lists are left out as a whole: flasks are upgraded at a grace, gestures are unlocked directly.
-Weapon;3500000;Not in any item drop, shop or event of this game version (cut content) //Sword Lance
-Armor;610000;Not in any item drop, shop or event of this game version (cut content) //Ragged Hat
-Armor;610100;Not in any item drop, shop or event of this game version (cut content) //Ragged Armor
-Armor;610200;Not in any item drop, shop or event of this game version (cut content) //Ragged Gloves
-Armor;610300;Not in any item drop, shop or event of this game version (cut content) //Ragged Loincloth
-Armor;611000;Not in any item drop, shop or event of this game version (cut content) //Ragged Hat (Altered)
-Armor;611100;Not in any item drop, shop or event of this game version (cut content) //Ragged Armor (Altered)
-Armor;700000;Not in any item drop, shop or event of this game version (cut content) //Brave's Cord Circlet
-Armor;700100;Not in any item drop, shop or event of this game version (cut content) //Brave's Battlewear
-Armor;700200;Not in any item drop, shop or event of this game version (cut content) //Brave's Bracer
-Armor;700300;Not in any item drop, shop or event of this game version (cut content) //Brave's Legwraps
-Armor;701000;Not in any item drop, shop or event of this game version (cut content) //Brave's Leather Helm
-Armor;702000;Not in any item drop, shop or event of this game version (cut content) //Brave's Battlewear (Altered)
-Armor;920000;Not in any item drop, shop or event of this game version (cut content) //Grass Hair Ornament
-Talisman;6100;Not in any item drop, shop or event of this game version (cut content) //Entwining Umbilical Cord
-Goods;480;Not in any item drop, shop or event of this game version (cut content) //Roped Freezing Pot
-Goods;1220;Not in any item drop, shop or event of this game version (cut content) //Deathsbane Jerky
+Armor;610000;Cut content: only NPCs wear or carry it, nothing in the game gives it to the player //Ragged Hat
+Armor;610100;Cut content: only NPCs wear or carry it, nothing in the game gives it to the player //Ragged Armor
+Armor;610200;Cut content: only NPCs wear or carry it, nothing in the game gives it to the player //Ragged Gloves
+Armor;610300;Cut content: only NPCs wear or carry it, nothing in the game gives it to the player //Ragged Loincloth
+Armor;611000;Cut content: only NPCs wear or carry it, nothing in the game gives it to the player //Ragged Hat (Altered)
+Armor;611100;Cut content: only NPCs wear or carry it, nothing in the game gives it to the player //Ragged Armor (Altered)
+Armor;700000;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Brave's Cord Circlet
+Armor;700100;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Brave's Battlewear
+Armor;700200;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Brave's Bracer
+Armor;700300;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Brave's Legwraps
+Armor;701000;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Brave's Leather Helm
+Armor;702000;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Brave's Battlewear (Altered)
+Armor;920000;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Grass Hair Ornament
+Talisman;6100;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Entwining Umbilical Cord
+Goods;480;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Roped Freezing Pot
+Goods;1220;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Deathsbane Jerky
 Goods;1240;Quest item: Shabriri's quest //Shabriri Grape
-Goods;1350;Not in any item drop, shop or event of this game version (cut content) //Deathsbane White Jerky
-Goods;1570;Not in any item drop, shop or event of this game version (cut content) //Drawstring Freezing Grease
-Goods;2990;Not in any item drop, shop or event of this game version (cut content) //Lands Between Rune
-Goods;3300;Not in any item drop, shop or event of this game version (cut content) //Holy Water Grease
+Goods;1350;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Deathsbane White Jerky
+Goods;1570;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Drawstring Freezing Grease
+Goods;3300;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Holy Water Grease
 Goods;2001202;Quest item: Moore's quest (the stew he asks for) //Scorpion Stew
 Goods;2002120;Quest item: Thiollier's quest //Iris of Grace
 Goods;2002130;Quest item: Thiollier's quest //Iris of Occultation
 Goods;2002140;Quest item: Thiollier's quest //Thiollier's Concoction
-Goods;107;Not in any item drop, shop or event of this game version (cut content) //Phantom Bloody Finger
-Goods;113;Not in any item drop, shop or event of this game version (cut content) //Phantom Bloody Finger
-Goods;114;Not in any item drop, shop or event of this game version (cut content) //Phantom Recusant Finger
+Goods;107;Multiplayer only: a phantom has it while in another player's world //Phantom Bloody Finger
+Goods;113;Multiplayer only: a phantom has it while in another player's world //Phantom Bloody Finger
+Goods;114;Multiplayer only: a phantom has it while in another player's world //Phantom Recusant Finger
 Goods;115;The game gives it to every character //Memory of Grace
-Goods;135;Not in any item drop, shop or event of this game version (cut content) //Phantom Great Rune
+Goods;135;Multiplayer only: a phantom has it while in another player's world //Phantom Great Rune
 Goods;2090;Quest item: Deathroot (Gurranq's quest) //Deathroot
-Goods;8102;Not in any item drop, shop or event of this game version (cut content) //Lucent Baldachin's Blessing
+Goods;8102;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Lucent Baldachin's Blessing
 Goods;8121;Quest item: Ranni's quest //Dark Moon Ring
 Goods;8126;Quest item: Varré's quest //Fingerprint Grape
 Goods;8127;Quest item: Volcano Manor quest //Letter from Volcano Manor
@@ -100,38 +98,38 @@ Goods;2008012;Quest item: Ansbach's and Leda's quests //New Cross Map
 Goods;2008014;Quest item: Ansbach's quest //Secret Rite Scroll
 Goods;2008019;Quest item: Ansbach's quest //Black Syrup
 Goods;2008021;Quest item: Ansbach's quest //Messmer's Kindling
-Goods;2008023;Not in any item drop, shop or event of this game version (cut content) //Keep Wall Key
-Goods;8226;Not in any item drop, shop or event of this game version (cut content) //Note: The Preceptor's Secret
-Goods;8227;Not in any item drop, shop or event of this game version (cut content) //Weathered Map
-Goods;8706;Not in any item drop, shop or event of this game version (cut content) //Note: Great Coffins
-Goods;8750;Not in any item drop, shop or event of this game version (cut content) //Note: Hidden Cave
-Goods;8751;Not in any item drop, shop or event of this game version (cut content) //Note: Imp Shades
-Goods;8752;Not in any item drop, shop or event of this game version (cut content) //Note: Flask of Wondrous Physick
-Goods;8753;Not in any item drop, shop or event of this game version (cut content) //Note: Stonedigger Trolls
-Goods;8754;Not in any item drop, shop or event of this game version (cut content) //Note: Walking Mausoleum
-Goods;8755;Not in any item drop, shop or event of this game version (cut content) //Note: Unseen Assassins
-Goods;8756;Not in any item drop, shop or event of this game version (cut content) //Note: Great Coffins
-Goods;8757;Not in any item drop, shop or event of this game version (cut content) //Note: Flame Chariots
-Goods;8758;Not in any item drop, shop or event of this game version (cut content) //Note: Demi-human Mobs
-Goods;8759;Not in any item drop, shop or event of this game version (cut content) //Note: Land Squirts
-Goods;8760;Not in any item drop, shop or event of this game version (cut content) //Note: Gravity's Advantage
-Goods;8761;Not in any item drop, shop or event of this game version (cut content) //Note: Revenants
-Goods;8762;Not in any item drop, shop or event of this game version (cut content) //Note: Waypoint Ruins
-Goods;8763;Not in any item drop, shop or event of this game version (cut content) //Note: Gateway
-Goods;8765;Not in any item drop, shop or event of this game version (cut content) //Note: Frenzied Flame Village
-Goods;8767;Not in any item drop, shop or event of this game version (cut content) //Note: Below the Capital
-Goods;9195;Not in any item drop, shop or event of this game version (cut content) //About Multiplayer
+Goods;2008023;Cut content: no item drop, shop, trade or event of this game version gives it //Keep Wall Key
+Goods;8226;Second ID of an item that is given: the game only hands out the other one //Note: The Preceptor's Secret
+Goods;8227;Second ID of an item that is given: the game only hands out the other one //Weathered Map
+Goods;8706;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Note: Great Coffins
+Goods;8750;Second ID of an item that is given: the game only hands out the other one //Note: Hidden Cave
+Goods;8751;Second ID of an item that is given: the game only hands out the other one //Note: Imp Shades
+Goods;8752;Second ID of an item that is given: the game only hands out the other one //Note: Flask of Wondrous Physick
+Goods;8753;Second ID of an item that is given: the game only hands out the other one //Note: Stonedigger Trolls
+Goods;8754;Second ID of an item that is given: the game only hands out the other one //Note: Walking Mausoleum
+Goods;8755;Second ID of an item that is given: the game only hands out the other one //Note: Unseen Assassins
+Goods;8756;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Note: Great Coffins
+Goods;8757;Second ID of an item that is given: the game only hands out the other one //Note: Flame Chariots
+Goods;8758;Second ID of an item that is given: the game only hands out the other one //Note: Demi-human Mobs
+Goods;8759;Second ID of an item that is given: the game only hands out the other one //Note: Land Squirts
+Goods;8760;Second ID of an item that is given: the game only hands out the other one //Note: Gravity's Advantage
+Goods;8761;Second ID of an item that is given: the game only hands out the other one //Note: Revenants
+Goods;8762;Second ID of an item that is given: the game only hands out the other one //Note: Waypoint Ruins
+Goods;8763;Second ID of an item that is given: the game only hands out the other one //Note: Gateway
+Goods;8765;Second ID of an item that is given: the game only hands out the other one //Note: Frenzied Flame Village
+Goods;8767;Second ID of an item that is given: the game only hands out the other one //Note: Below the Capital
+Goods;9195;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //About Multiplayer
 Goods;2008015;Quest item: Freyja's quest //Letter for Freyja
-Goods;2008131;Not in any item drop, shop or event of this game version (cut content) //Note: Sealed Spiritsprings
-Goods;9304;Not in any item drop, shop or event of this game version (cut content) //Fugitive Warrior's Recipe [5]
-Goods;9324;Not in any item drop, shop or event of this game version (cut content) //Armorer's Cookbook (5)
-Goods;9362;Not in any item drop, shop or event of this game version (cut content) //Missionary's Cookbook (3)
-Goods;9381;Not in any item drop, shop or event of this game version (cut content) //Perfumer's Cookbook (1)
-Goods;9382;Not in any item drop, shop or event of this game version (cut content) //Perfumer's Cookbook (2)
-Goods;9393;Not in any item drop, shop or event of this game version (cut content) //Perfumer's Cookbook (13)
-Goods;8860;Not in any item drop, shop or event of this game version (cut content) //Erdtree Prayerbook
-Goods;8861;Not in any item drop, shop or event of this game version (cut content) //Erdtree Codex
-Goods;8863;Not in any item drop, shop or event of this game version (cut content) //Golden Order Principles
+Goods;2008131;Second ID of an item that is given: the game only hands out the other one //Note: Sealed Spiritsprings
+Goods;9304;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Fugitive Warrior's Recipe [5]
+Goods;9324;Second ID of an item that is given: the game only hands out the other one //Armorer's Cookbook (5)
+Goods;9362;Second ID of an item that is given: the game only hands out the other one //Missionary's Cookbook (3)
+Goods;9381;Second ID of an item that is given: the game only hands out the other one //Perfumer's Cookbook (1)
+Goods;9382;Second ID of an item that is given: the game only hands out the other one //Perfumer's Cookbook (2)
+Goods;9393;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Perfumer's Cookbook (13)
+Goods;8860;Cut content: no item drop, shop, trade or event of this game version gives it //Erdtree Prayerbook
+Goods;8861;Cut content: no item drop, shop, trade or event of this game version gives it //Erdtree Codex
+Goods;8863;Cut content: the game's own text marks its name [ERROR], and nothing in the game gives it //Golden Order Principles
 Grace;11051950;Story grace: being able to travel there early can break the Royal Capital //Elden Throne
 Grace;11051951;Story grace: being able to travel there early can break the Royal Capital //Erdtree Sanctuary
 Grace;11051952;Story grace: being able to travel there early can break the Royal Capital //East Capital Rampart

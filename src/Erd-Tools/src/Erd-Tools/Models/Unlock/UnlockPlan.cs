@@ -31,6 +31,14 @@ namespace Erd_Tools.Models.Unlock
 
         /// <summary>The tool's "Spawn untradeable items" setting.</summary>
         public bool IncludeUntradeable { get; init; } = true;
+
+        /// <summary>
+        /// The panel's "Everything": also what is normally left out. Quest items, cut content, second IDs,
+        /// multiplayer-only items and untradeable items whatever the setting, the flasks, and the cut-content lists
+        /// (<see cref="ItemCategory.Hidden"/>). Still out: what the loaded game does not have, the empty form of a
+        /// flask, and the Seamless Coop mod's own items.
+        /// </summary>
+        public bool Everything { get; init; }
     }
 
     /// <summary>An item the character has, in the inventory or the storage box.</summary>
@@ -46,9 +54,20 @@ namespace Erd_Tools.Models.Unlock
     public class UnlockPlan
     {
         /// <summary>
+        /// The order the groups are given in. When the inventory fills up the run stops, so the items a player wants
+        /// most come first and the two biggest groups, weapons and armor, last: they are what is left to give when
+        /// the inventory is full, and they go in the storage box.
+        /// </summary>
+        public static readonly IReadOnlyList<UnlockGroup> GiveOrder = new[]
+        {
+            UnlockGroup.KeyItems, UnlockGroup.Map, UnlockGroup.Magic, UnlockGroup.Talismans, UnlockGroup.SpiritAshes,
+            UnlockGroup.AshesOfWar, UnlockGroup.Consumables, UnlockGroup.Weapons, UnlockGroup.Armor,
+        };
+
+        /// <summary>
         /// The items to give: first the goods with flags of their own (<see cref="UnlockData.ExtraFlags"/>), so that
-        /// a tutorial note is in place before an item of the run can bring up its tutorial, then the rest in the
-        /// order of the groups.
+        /// a tutorial note is in place before an item of the run can bring up its tutorial, then the rest group by
+        /// group in <see cref="GiveOrder"/>.
         /// </summary>
         public List<ItemSpawnInfo> Items { get; } = new();
 
@@ -65,6 +84,9 @@ namespace Erd_Tools.Models.Unlock
         public const string ReasonUntradeable = "Untradeable: turn on \"Spawn untradeable items\" in Settings to include it";
         public const string ReasonNotInGame = "Not in the loaded game's data";
         public const string ReasonFlask = "Flask: upgrade the flasks at a site of grace with Golden Seeds and Sacred Tears";
+        public const string ReasonFlaskEmpty = "Empty flask: the game turns a flask into it when the flask is used up, and back when it refills";
+        public const string ReasonFlaskHeld = "Flask: the character has this flask, full or empty; a second form of it is not given";
+        public const string ReasonSeamless = "An item of the Seamless Coop mod, not of the game";
 
         private static readonly Regex AshLevelRx = new(@"\s*\+\s*\d+$", RegexOptions.CultureInvariant);
 
@@ -75,8 +97,8 @@ namespace Erd_Tools.Models.Unlock
         public static UnlockGroup? GroupOf(ItemCategory category) => category.Name switch
         {
             "Melee Weapons" or "Ranged Weapons" or "Shields" or "Spell Tools" or "Ammo" => UnlockGroup.Weapons,
-            "Armor" => UnlockGroup.Armor,
-            "Talismans" => UnlockGroup.Talismans,
+            "Armor" or "Cut Content Armor" => UnlockGroup.Armor,
+            "Talismans" or "Cut Content Talismans" => UnlockGroup.Talismans,
             "Magic" => UnlockGroup.Magic,
             "Gems" => UnlockGroup.AshesOfWar,
             "Ashes" => UnlockGroup.SpiritAshes,
@@ -138,9 +160,16 @@ namespace Erd_Tools.Models.Unlock
                 UnlockGroup? listGroup = GroupOf(category);
                 if (category.Name == "Flasks")
                 {
-                    foreach (Item item in category.Items)
-                        if (options.Groups.Contains(UnlockGroup.Consumables))
-                            plan.LeftOut.Add(new LeftOutItem(item.Name, ReasonFlask));
+                    if (!options.Groups.Contains(UnlockGroup.Consumables)) continue;
+                    if (options.Everything) plan.AddFlasks(category, owned, options, data, exists, seen);
+                    else foreach (Item item in category.Items) plan.LeftOut.Add(new LeftOutItem(item.Name, ReasonFlask));
+                    continue;
+                }
+
+                if (category.Name == "Seamless Coop")
+                {
+                    if (options.Everything && options.Groups.Contains(UnlockGroup.KeyItems))
+                        foreach (Item item in category.Items) plan.LeftOut.Add(new LeftOutItem(item.Name, ReasonSeamless));
                     continue;
                 }
 
@@ -172,16 +201,32 @@ namespace Erd_Tools.Models.Unlock
                 }
             }
 
-            plan.FlaggedFirst(data);
+            plan.PutInGiveOrder(data);
             return plan;
         }
 
-        /// <summary>Moves the goods with flags of their own to the front, keeping the order otherwise.</summary>
-        private void FlaggedFirst(UnlockData data)
+        /// <summary>
+        /// How many items of each group are left to give once the first <paramref name="handled"/> items are dealt
+        /// with, in the order they come.
+        /// </summary>
+        public List<(UnlockGroup Group, int Count)> Remaining(int handled) =>
+            Remaining(Enumerable.Range(handled, Math.Max(Items.Count - handled, 0)));
+
+        /// <summary>How many of these items (positions in <see cref="Items"/>) each group has, in give order.</summary>
+        public List<(UnlockGroup Group, int Count)> Remaining(IEnumerable<int> positions) =>
+            positions.Select(i => ItemGroups[i]).GroupBy(g => g).OrderBy(g => Array.IndexOf((UnlockGroup[])GiveOrder, g.Key))
+                .Select(g => (g.Key, g.Count())).ToList();
+
+        /// <summary>
+        /// Moves the goods with flags of their own to the front, then sorts the rest by <see cref="GiveOrder"/>,
+        /// keeping the order of the lists within a group.
+        /// </summary>
+        private void PutInGiveOrder(UnlockData data)
         {
             List<(ItemSpawnInfo Item, UnlockGroup Group)> all = Items.Zip(ItemGroups).ToList();
             List<(ItemSpawnInfo Item, UnlockGroup Group)> ordered = all
                 .OrderBy(x => x.Item.Category == Category.Goods && data.ExtraFlags.ContainsKey(x.Item.ID) ? 0 : 1)
+                .ThenBy(x => Array.IndexOf((UnlockGroup[])GiveOrder, x.Group))
                 .ToList();
 
             Items.Clear();
@@ -192,7 +237,7 @@ namespace Erd_Tools.Models.Unlock
 
         private string? LeaveOutReason(Item item, UnlockOptions options, UnlockData data, Func<Item, bool> exists)
         {
-            if (data.ExcludedItems.TryGetValue((item.ItemCategory, item.ID), out UnlockData.Exclusion? exclusion))
+            if (!options.Everything && data.ExcludedItems.TryGetValue((item.ItemCategory, item.ID), out UnlockData.Exclusion? exclusion))
                 return exclusion.Reason;
 
             if (!options.HasDlc && data.DlcItems.Contains((item.ItemCategory, item.ID)))
@@ -201,7 +246,7 @@ namespace Erd_Tools.Models.Unlock
             if (!exists(item))
                 return ReasonNotInGame;
 
-            if (!options.IncludeUntradeable && !item.CanAquireFromOtherPlayers)
+            if (!options.Everything && !options.IncludeUntradeable && !item.CanAquireFromOtherPlayers)
                 return ReasonUntradeable;
 
             return null;
@@ -235,6 +280,37 @@ namespace Erd_Tools.Models.Unlock
             // A pickup flag is only for the first one
             int eventId = owned.Contains((item.ItemCategory, item.ID)) ? -1 : item.EventID;
             Add(new ItemSpawnInfo(item.ID, item.ItemCategory, max - quantity, max, 0, 0, -1, eventId), group);
+        }
+
+        /// <summary>
+        /// "Everything": each flask at each level, full, as many as the game lets one hold. The empty forms are
+        /// left out, and so is a flask the character has in either form: the game swaps a flask between its two
+        /// forms itself, so the character never holds both.
+        /// </summary>
+        private void AddFlasks(ItemCategory category, HashSet<(Category, int)> owned, UnlockOptions options, UnlockData data,
+            Func<Item, bool> exists, HashSet<(Category, int)> seen)
+        {
+            foreach (IGrouping<string, Item> flask in category.Items.Where(i => i.ID >= 0 && seen.Add((i.ItemCategory, i.ID)))
+                         .GroupBy(i => i.Name.Replace(" (Empty)", "")))
+            {
+                List<Item> forms = flask.ToList();
+                bool held = forms.Any(i => owned.Contains((i.ItemCategory, i.ID)));
+                foreach (Item item in forms)
+                {
+                    bool empty = item.Name.EndsWith("(Empty)");
+                    if (held && owned.Contains((item.ItemCategory, item.ID))) { AlreadyHeld++; continue; }
+
+                    string? reason = held ? ReasonFlaskHeld : empty ? ReasonFlaskEmpty : LeaveOutReason(item, options, data, exists);
+                    if (reason != null)
+                    {
+                        LeftOut.Add(new LeftOutItem(item.Name, reason));
+                        continue;
+                    }
+
+                    int max = Math.Max(1, (int)item.MaxQuantity);
+                    Add(new ItemSpawnInfo(item.ID, item.ItemCategory, max, max, 0, 0, -1, item.EventID), UnlockGroup.Consumables);
+                }
+            }
         }
 
         /// <summary>

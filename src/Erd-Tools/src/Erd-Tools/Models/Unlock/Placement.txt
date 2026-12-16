@@ -1,0 +1,562 @@
+//Where the game keeps an item of the tool's lists, when it is not the plain inventory and the storage box.
+//KeyList: goods of the type "key item" (EquipParamGoods goodsType 1), kept in the key-item list.
+//NotStorable: kept in the inventory, and the storage box does not take it (isDeposit off).
+//Format: Kind;ID;KeyList or NotStorable //Name
+Goods;10030;KeyList //Memory Stone
+Goods;10040;KeyList //Talisman Pouch
+Goods;10060;KeyList //Dragon Heart
+Goods;10070;KeyList //Lost Ashes of War
+Goods;150;NotStorable //Furlcalling Finger Remedy
+Goods;1240;KeyList //Shabriri Grape
+Goods;2130;KeyList //Celestial Dew
+Goods;3360;NotStorable //Baldachin's Blessing
+Goods;9500;NotStorable //Cracked Pot
+Goods;9501;NotStorable //Ritual Pot
+Goods;9510;NotStorable //Perfume Bottle
+Goods;10080;KeyList //Great Rune of the Unborn
+Goods;2002100;NotStorable //Ancient Dragon's Blessing
+Goods;2009500;NotStorable //Hefty Cracked Pot
+Goods;100;NotStorable //Tarnished's Furled Finger
+Goods;101;NotStorable //Duelist's Furled Finger
+Goods;102;NotStorable //Bloody Finger
+Goods;103;NotStorable //Finger Severer
+Goods;104;NotStorable //White Cipher Ring
+Goods;105;NotStorable //Blue Cipher Ring
+Goods;106;NotStorable //Tarnished's Wizened Finger
+Goods;107;NotStorable //Phantom Bloody Finger
+Goods;108;NotStorable //Taunter's Tongue
+Goods;109;NotStorable //Small Golden Effigy
+Goods;110;NotStorable //Small Red Effigy
+Goods;111;NotStorable //Festering Bloody Finger
+Goods;112;NotStorable //Recusant Finger
+Goods;113;NotStorable //Phantom Bloody Finger
+Goods;114;NotStorable //Phantom Recusant Finger
+Goods;115;NotStorable //Memory of Grace
+Goods;130;NotStorable //Spectral Steed Whistle
+Goods;135;NotStorable //Phantom Great Rune
+Goods;191;NotStorable //Godrick's Great Rune
+Goods;192;NotStorable //Radahn's Great Rune
+Goods;193;NotStorable //Morgott's Great Rune
+Goods;194;NotStorable //Rykard's Great Rune
+Goods;195;NotStorable //Mohg's Great Rune
+Goods;196;NotStorable //Malenia's Great Rune
+Goods;2090;KeyList //Deathroot
+Goods;8000;KeyList //Stonesword Key
+Goods;8010;KeyList //Rusty Key
+Goods;8102;KeyList //Lucent Baldachin's Blessing
+Goods;8105;KeyList //Dectus Medallion (Left)
+Goods;8106;KeyList //Dectus Medallion (Right)
+Goods;8107;KeyList //Rold Medallion
+Goods;8109;KeyList //Academy Glintstone Key
+Goods;8111;KeyList //Carian Inverted Statue
+Goods;8121;KeyList //Dark Moon Ring
+Goods;8126;KeyList //Fingerprint Grape
+Goods;8127;NotStorable //Letter from Volcano Manor
+Goods;8128;KeyList //Tonic of Forgetfulness
+Goods;8129;KeyList //Serpent's Amnion
+Goods;8130;KeyList //Rya's Necklace
+Goods;8131;KeyList //Irina's Letter
+Goods;8132;NotStorable //Letter from Volcano Manor
+Goods;8133;NotStorable //Red Letter
+Goods;8134;KeyList //Drawing-Room Key
+Goods;8136;KeyList //Rya's Necklace
+Goods;8137;NotStorable //Volcano Manor Invitation
+Goods;8142;KeyList //Amber Starlight
+Goods;8143;KeyList //Seluvis's Introduction
+Goods;8144;KeyList //Sellen's Primal Glintstone
+Goods;8146;KeyList //Miniature Ranni
+Goods;8147;KeyList //Asimi, Silver Tear
+Goods;8148;KeyList //Godrick's Great Rune (Unpowered)
+Goods;8149;KeyList //Radahn's Great Rune (Unpowered)
+Goods;8150;KeyList //Morgott's Great Rune (Unpowered)
+Goods;8151;KeyList //Rykard's Great Rune (Unpowered)
+Goods;8152;KeyList //Mohg's Great Rune (Unpowered)
+Goods;8153;KeyList //Malenia's Great Rune (Unpowered)
+Goods;8154;KeyList //Lord of Blood's Favor
+Goods;8155;KeyList //Lord of Blood's Favor
+Goods;8156;KeyList //Burial Crow's Letter
+Goods;8158;KeyList //Spirit Calling Bell
+Goods;8159;KeyList //Fingerslayer Blade
+Goods;8161;KeyList //Sewing Needle
+Goods;8162;KeyList //Gold Sewing Needle
+Goods;8163;KeyList //Tailoring Tools
+Goods;8164;KeyList //Seluvis's Potion
+Goods;8166;KeyList //Amber Draught
+Goods;8167;NotStorable //Letter to Patches
+Goods;8168;KeyList //Dancer's Castanets
+Goods;8169;KeyList //Sellian Sealbreaker
+Goods;8171;KeyList //Chrysalids' Memento
+Goods;8172;KeyList //Black Knifeprint
+Goods;8173;NotStorable //Letter to Bernahl
+Goods;8174;KeyList //Academy Glintstone Key
+Goods;8175;KeyList //Haligtree Secret Medallion (Left)
+Goods;8176;KeyList //Haligtree Secret Medallion (Right)
+Goods;8181;NotStorable //Burial Crow's Letter
+Goods;8182;KeyList //Mending Rune of Perfect Order
+Goods;8183;KeyList //Mending Rune of the Death-Prince
+Goods;8184;KeyList //Mending Rune of the Fell Curse
+Goods;8185;KeyList //Larval Tear
+Goods;8186;KeyList //Imbued Sword Key
+Goods;8187;KeyList //Miniature Ranni
+Goods;8188;KeyList //Golden Tailoring Tools
+Goods;8189;KeyList //Iji's Confession
+Goods;8190;NotStorable //Knifeprint Clue
+Goods;8191;KeyList //Cursemark of Death
+Goods;8192;KeyList //Asimi's Husk
+Goods;8193;KeyList //Seedbed Curse
+Goods;8194;KeyList //The Stormhawk King
+Goods;8195;KeyList //Asimi, Silver Chrysalid
+Goods;8196;KeyList //Unalloyed Gold Needle
+Goods;8197;KeyList //Sewer-Gaol Key
+Goods;8198;NotStorable //Meeting Place Map
+Goods;8199;KeyList //Discarded Palace Key
+Goods;8222;KeyList //Alexander's Innards
+Goods;8500;KeyList //Crafting Kit
+Goods;8590;KeyList //Whetstone Knife
+Goods;8970;KeyList //Iron Whetblade
+Goods;8971;KeyList //Red-Hot Whetblade
+Goods;8972;KeyList //Sanctified Whetblade
+Goods;8973;KeyList //Glintstone Whetblade
+Goods;8974;KeyList //Black Whetblade
+Goods;8975;KeyList //Unalloyed Gold Needle
+Goods;8976;KeyList //Unalloyed Gold Needle
+Goods;8977;KeyList //Valkyrie's Prosthesis
+Goods;8978;NotStorable //Sellia's Secret
+Goods;8979;KeyList //Beast Eye
+Goods;8980;KeyList //Weathered Dagger
+Goods;2008003;KeyList //Igon's Furled Finger
+Goods;2008004;KeyList //Well Depths Key
+Goods;2008005;KeyList //Gaol Upper Level Key
+Goods;2008006;KeyList //Gaol Lower Level Key
+Goods;2008007;NotStorable //Cross Map
+Goods;2008008;KeyList //Hole-Laden Necklace
+Goods;2008011;KeyList //Heart of Bayle
+Goods;2008012;NotStorable //New Cross Map
+Goods;2008013;KeyList //Storeroom Key
+Goods;2008014;KeyList //Secret Rite Scroll
+Goods;2008019;KeyList //Black Syrup
+Goods;2008021;KeyList //Messmer's Kindling
+Goods;2008023;KeyList //Keep Wall Key
+Goods;2008033;KeyList //Larval Tear
+Goods;2008036;KeyList //Prayer Room Key
+Goods;2009600;KeyList //Spectral Steed Regalia: Tree Sentinel
+Goods;2009610;KeyList //Spectral Steed Regalia: Carian Silver
+Goods;2009620;KeyList //Spectral Steed Regalia: Funereal Night
+Goods;11000;NotStorable //Crimsonspill Crystal Tear
+Goods;11001;NotStorable //Greenspill Crystal Tear
+Goods;11002;NotStorable //Crimson Crystal Tear
+Goods;11003;NotStorable //Crimson Crystal Tear
+Goods;11004;NotStorable //Cerulean Crystal Tear
+Goods;11005;NotStorable //Cerulean Crystal Tear
+Goods;11006;NotStorable //Speckled Hardtear
+Goods;11007;NotStorable //Crimson Bubbletear
+Goods;11008;NotStorable //Opaline Bubbletear
+Goods;11009;NotStorable //Crimsonburst Crystal Tear
+Goods;11010;NotStorable //Greenburst Crystal Tear
+Goods;11011;NotStorable //Opaline Hardtear
+Goods;11012;NotStorable //Winged Crystal Tear
+Goods;11013;NotStorable //Thorny Cracked Tear
+Goods;11014;NotStorable //Spiked Cracked Tear
+Goods;11015;NotStorable //Windy Crystal Tear
+Goods;11016;NotStorable //Ruptured Crystal Tear
+Goods;11017;NotStorable //Ruptured Crystal Tear
+Goods;11018;NotStorable //Leaden Hardtear
+Goods;11019;NotStorable //Twiggy Cracked Tear
+Goods;11020;NotStorable //Crimsonwhorl Bubbletear
+Goods;11021;NotStorable //Strength-knot Crystal Tear
+Goods;11022;NotStorable //Dexterity-knot Crystal Tear
+Goods;11023;NotStorable //Intelligence-knot Crystal Tear
+Goods;11024;NotStorable //Faith-knot Crystal Tear
+Goods;11025;NotStorable //Cerulean Hidden Tear
+Goods;11026;NotStorable //Stonebarb Cracked Tear
+Goods;11027;NotStorable //Purifying Crystal Tear
+Goods;11028;NotStorable //Flame-Shrouding Cracked Tear
+Goods;11029;NotStorable //Magic-Shrouding Cracked Tear
+Goods;11030;NotStorable //Lightning-Shrouding Cracked Tear
+Goods;11031;NotStorable //Holy-Shrouding Cracked Tear
+Goods;2011000;NotStorable //Viridian Hidden Tear
+Goods;2011010;NotStorable //Crimsonburst Dried Tear
+Goods;2011020;NotStorable //Crimson-Sapping Cracked Tear
+Goods;2011030;NotStorable //Cerulean-Sapping Cracked Tear
+Goods;2011040;NotStorable //Oil-Soaked Tear
+Goods;2011050;NotStorable //Bloodsucking Cracked Tear
+Goods;2011060;NotStorable //Glovewort Crystal Tear
+Goods;2011070;NotStorable //Deflecting Hardtear
+Goods;250;NotStorable //Flask of Wondrous Physick (Empty)
+Goods;251;NotStorable //Flask of Wondrous Physick
+Goods;1000;NotStorable //Flask of Crimson Tears (Empty)
+Goods;1001;NotStorable //Flask of Crimson Tears
+Goods;1002;NotStorable //Flask of Crimson Tears +1 (Empty)
+Goods;1003;NotStorable //Flask of Crimson Tears +1
+Goods;1004;NotStorable //Flask of Crimson Tears +2 (Empty)
+Goods;1005;NotStorable //Flask of Crimson Tears +2
+Goods;1006;NotStorable //Flask of Crimson Tears +3 (Empty)
+Goods;1007;NotStorable //Flask of Crimson Tears +3
+Goods;1008;NotStorable //Flask of Crimson Tears +4 (Empty)
+Goods;1009;NotStorable //Flask of Crimson Tears +4
+Goods;1010;NotStorable //Flask of Crimson Tears +5 (Empty)
+Goods;1011;NotStorable //Flask of Crimson Tears +5
+Goods;1012;NotStorable //Flask of Crimson Tears +6 (Empty)
+Goods;1013;NotStorable //Flask of Crimson Tears +6
+Goods;1014;NotStorable //Flask of Crimson Tears +7 (Empty)
+Goods;1015;NotStorable //Flask of Crimson Tears +7
+Goods;1016;NotStorable //Flask of Crimson Tears +8 (Empty)
+Goods;1017;NotStorable //Flask of Crimson Tears +8
+Goods;1018;NotStorable //Flask of Crimson Tears +9 (Empty)
+Goods;1019;NotStorable //Flask of Crimson Tears +9
+Goods;1020;NotStorable //Flask of Crimson Tears +10 (Empty)
+Goods;1021;NotStorable //Flask of Crimson Tears +10
+Goods;1022;NotStorable //Flask of Crimson Tears +11 (Empty)
+Goods;1023;NotStorable //Flask of Crimson Tears +11
+Goods;1024;NotStorable //Flask of Crimson Tears +12 (Empty)
+Goods;1025;NotStorable //Flask of Crimson Tears +12
+Goods;1050;NotStorable //Flask of Cerulean Tears (Empty)
+Goods;1051;NotStorable //Flask of Cerulean Tears
+Goods;1052;NotStorable //Flask of Cerulean Tears +1 (Empty)
+Goods;1053;NotStorable //Flask of Cerulean Tears +1
+Goods;1054;NotStorable //Flask of Cerulean Tears +2 (Empty)
+Goods;1055;NotStorable //Flask of Cerulean Tears +2
+Goods;1056;NotStorable //Flask of Cerulean Tears +3 (Empty)
+Goods;1057;NotStorable //Flask of Cerulean Tears +3
+Goods;1058;NotStorable //Flask of Cerulean Tears +4 (Empty)
+Goods;1059;NotStorable //Flask of Cerulean Tears +4
+Goods;1060;NotStorable //Flask of Cerulean Tears +5 (Empty)
+Goods;1061;NotStorable //Flask of Cerulean Tears +5
+Goods;1062;NotStorable //Flask of Cerulean Tears +6 (Empty)
+Goods;1063;NotStorable //Flask of Cerulean Tears +6
+Goods;1064;NotStorable //Flask of Cerulean Tears +7 (Empty)
+Goods;1065;NotStorable //Flask of Cerulean Tears +7
+Goods;1066;NotStorable //Flask of Cerulean Tears +8 (Empty)
+Goods;1067;NotStorable //Flask of Cerulean Tears +8
+Goods;1068;NotStorable //Flask of Cerulean Tears +9 (Empty)
+Goods;1069;NotStorable //Flask of Cerulean Tears +9
+Goods;1070;NotStorable //Flask of Cerulean Tears +10 (Empty)
+Goods;1071;NotStorable //Flask of Cerulean Tears +10
+Goods;1072;NotStorable //Flask of Cerulean Tears +11 (Empty)
+Goods;1073;NotStorable //Flask of Cerulean Tears +11
+Goods;1074;NotStorable //Flask of Cerulean Tears +12 (Empty)
+Goods;1075;NotStorable //Flask of Cerulean Tears +12
+Goods;8200;NotStorable //"Homing Instinct" Painting
+Goods;8201;NotStorable //"Resurrection" Painting
+Goods;8202;NotStorable //"Champion's Song" Painting
+Goods;8203;NotStorable //"Sorcerer" Painting
+Goods;8204;NotStorable //"Prophecy" Painting
+Goods;8205;NotStorable //"Flightless Bird" Painting
+Goods;8206;NotStorable //"Redmane" Painting
+Goods;8221;NotStorable //Zorayas's Letter
+Goods;8223;NotStorable //Rogier's Letter
+Goods;8224;NotStorable //Note: The Preceptor's Secret
+Goods;8225;NotStorable //Weathered Map
+Goods;8226;NotStorable //Note: The Preceptor's Secret
+Goods;8227;NotStorable //Weathered Map
+Goods;8600;KeyList //Map: Limgrave, West
+Goods;8601;KeyList //Map: Weeping Peninsula
+Goods;8602;KeyList //Map: Limgrave, East
+Goods;8603;KeyList //Map: Liurnia, East
+Goods;8604;KeyList //Map: Liurnia, North
+Goods;8605;KeyList //Map: Liurnia, West
+Goods;8606;KeyList //Map: Altus Plateau
+Goods;8607;KeyList //Map: Leyndell, Royal Capital
+Goods;8608;KeyList //Map: Mt. Gelmir
+Goods;8609;KeyList //Map: Caelid
+Goods;8610;KeyList //Map: Dragonbarrow
+Goods;8611;KeyList //Map: Mountaintops of the Giants, West
+Goods;8612;KeyList //Map: Mountaintops of the Giants, East
+Goods;8613;KeyList //Map: Ainsel River
+Goods;8614;KeyList //Map: Lake of Rot
+Goods;8615;KeyList //Map: Siofra River
+Goods;8616;KeyList //Map: Mohgwyn Palace
+Goods;8617;KeyList //Map: Deeproot Depths
+Goods;8618;KeyList //Map: Consecrated Snowfield
+Goods;8660;NotStorable //Mirage Riddle
+Goods;8700;NotStorable //Note: Hidden Cave
+Goods;8701;NotStorable //Note: Imp Shades
+Goods;8702;NotStorable //Note: Flask of Wondrous Physick
+Goods;8703;NotStorable //Note: Stonedigger Trolls
+Goods;8704;NotStorable //Note: Walking Mausoleum
+Goods;8705;NotStorable //Note: Unseen Assassins
+Goods;8706;NotStorable //Note: Great Coffins
+Goods;8707;NotStorable //Note: Flame Chariots
+Goods;8708;NotStorable //Note: Demi-human Mobs
+Goods;8709;NotStorable //Note: Land Squirts
+Goods;8710;NotStorable //Note: Gravity's Advantage
+Goods;8711;NotStorable //Note: Revenants
+Goods;8712;NotStorable //Note: Waypoint Ruins
+Goods;8713;NotStorable //Note: Gateway
+Goods;8714;NotStorable //Note: Miquella's Needle
+Goods;8715;NotStorable //Note: Frenzied Flame Village
+Goods;8716;NotStorable //Note: The Lord of Frenzied Flame
+Goods;8717;NotStorable //Note: Below the Capital
+Goods;8750;NotStorable //Note: Hidden Cave
+Goods;8751;NotStorable //Note: Imp Shades
+Goods;8752;NotStorable //Note: Flask of Wondrous Physick
+Goods;8753;NotStorable //Note: Stonedigger Trolls
+Goods;8754;NotStorable //Note: Walking Mausoleum
+Goods;8755;NotStorable //Note: Unseen Assassins
+Goods;8756;NotStorable //Note: Great Coffins
+Goods;8757;NotStorable //Note: Flame Chariots
+Goods;8758;NotStorable //Note: Demi-human Mobs
+Goods;8759;NotStorable //Note: Land Squirts
+Goods;8760;NotStorable //Note: Gravity's Advantage
+Goods;8761;NotStorable //Note: Revenants
+Goods;8762;NotStorable //Note: Waypoint Ruins
+Goods;8763;NotStorable //Note: Gateway
+Goods;8765;NotStorable //Note: Frenzied Flame Village
+Goods;8767;NotStorable //Note: Below the Capital
+Goods;9100;NotStorable //About Sites of Grace
+Goods;9101;NotStorable //About Sorceries and Incantations
+Goods;9102;NotStorable //About Bows
+Goods;9103;NotStorable //About Crouching
+Goods;9104;NotStorable //About Stance-Breaking
+Goods;9105;NotStorable //About Stakes of Marika
+Goods;9106;NotStorable //About Guard Counters
+Goods;9107;NotStorable //About the Map
+Goods;9108;NotStorable //About Guidance of Grace
+Goods;9109;NotStorable //About Horseback Riding
+Goods;9110;NotStorable //About Death
+Goods;9111;NotStorable //About Summoning Spirits
+Goods;9112;NotStorable //About Guarding
+Goods;9113;NotStorable //About Item Crafting
+Goods;9115;NotStorable //About Flask of Wondrous Physick
+Goods;9116;NotStorable //About Adding Skills
+Goods;9117;NotStorable //About Birdseye Telescopes
+Goods;9118;NotStorable //About Spiritspring Jumping
+Goods;9119;NotStorable //About Vanquishing Enemy Groups
+Goods;9120;NotStorable //About Teardrop Scarabs
+Goods;9121;NotStorable //About Summoning Other Players
+Goods;9122;NotStorable //About Cooperative Multiplayer
+Goods;9123;NotStorable //About Competitive Multiplayer
+Goods;9124;NotStorable //About Invasion Multiplayer
+Goods;9125;NotStorable //About Hunter Multiplayer
+Goods;9126;NotStorable //About Summoning Pools
+Goods;9127;NotStorable //About Monument Icon
+Goods;9128;NotStorable //About Requesting Help from Hunters
+Goods;9129;NotStorable //About Skills
+Goods;9130;NotStorable //About Fast Travel to Sites of Grace
+Goods;9131;NotStorable //About Strengthening Armaments
+Goods;9132;NotStorable //About Roundtable Hold
+Goods;9134;NotStorable //About Materials
+Goods;9135;NotStorable //About Containers
+Goods;9136;NotStorable //About Adding Affinities
+Goods;9137;NotStorable //About Pouches
+Goods;9138;NotStorable //About Dodging
+Goods;9140;NotStorable //About Wielding Armaments
+Goods;9141;NotStorable //About Great Runes
+Goods;9142;NotStorable //About the Cave of Knowledge
+Goods;9150;NotStorable //About Duels
+Goods;9151;NotStorable //About United Combat and Combat Ordeals
+Goods;9152;NotStorable //About Combat with Spirit Ashes
+Goods;9153;NotStorable //About Marika's Effigy at the Roundtable
+Goods;9195;NotStorable //About Multiplayer
+Goods;2008015;KeyList //Letter for Freyja
+Goods;2008016;NotStorable //Ruins Map
+Goods;2008017;NotStorable //Ruins Map (2nd)
+Goods;2008018;NotStorable //Ruins Map (3rd)
+Goods;2008025;NotStorable //Furnace Keeper's Note
+Goods;2008027;NotStorable //Castle Cross Message
+Goods;2008028;NotStorable //Ancient Ruins Cross Message
+Goods;2008029;NotStorable //Monk's Missive
+Goods;2008030;NotStorable //Storehouse Cross Message
+Goods;2008031;NotStorable //Note: Sealed Spiritsprings
+Goods;2008032;NotStorable //Torn Diary Page
+Goods;2008034;NotStorable //Message from Leda
+Goods;2008037;NotStorable //Tower of Shadow Message
+Goods;2008131;NotStorable //Note: Sealed Spiritsprings
+Goods;2008200;NotStorable //"Incursion" Painting
+Goods;2008201;NotStorable //"The Sacred Tower" Painting
+Goods;2008202;NotStorable //"Domain of Dragons" Painting
+Goods;2008600;KeyList //Map: Gravesite Plain
+Goods;2008601;KeyList //Map: Scadu Altus
+Goods;2008602;KeyList //Map: Southern Shore
+Goods;2008603;KeyList //Map: Rauh Ruins
+Goods;2008604;KeyList //Map: Abyss
+Goods;2009160;NotStorable //About the Scadutree Blessing
+Goods;2009161;NotStorable //About the Revered Spirit Ash Blessing
+Goods;2009162;NotStorable //About New Inventory Features
+Goods;9300;KeyList //Nomadic Warrior's Cookbook [1]
+Goods;9301;KeyList //Nomadic Warrior's Cookbook [3]
+Goods;9302;KeyList //Nomadic Warrior's Cookbook [6]
+Goods;9303;KeyList //Nomadic Warrior's Cookbook [10]
+Goods;9304;KeyList //Fugitive Warrior's Recipe [5]
+Goods;9305;KeyList //Nomadic Warrior's Cookbook [7]
+Goods;9306;KeyList //Nomadic Warrior's Cookbook [12]
+Goods;9307;KeyList //Nomadic Warrior's Cookbook [19]
+Goods;9308;KeyList //Nomadic Warrior's Cookbook [13]
+Goods;9309;KeyList //Nomadic Warrior's Cookbook [23]
+Goods;9310;KeyList //Nomadic Warrior's Cookbook [17]
+Goods;9311;KeyList //Nomadic Warrior's Cookbook [2]
+Goods;9312;KeyList //Nomadic Warrior's Cookbook [21]
+Goods;9313;KeyList //Missionary's Cookbook [6]
+Goods;9320;KeyList //Armorer's Cookbook [1]
+Goods;9321;KeyList //Armorer's Cookbook [2]
+Goods;9322;KeyList //Nomadic Warrior's Cookbook [11]
+Goods;9323;KeyList //Nomadic Warrior's Cookbook [20]
+Goods;9324;KeyList //Armorer's Cookbook (5)
+Goods;9325;KeyList //Armorer's Cookbook [7]
+Goods;9326;KeyList //Armorer's Cookbook [4]
+Goods;9327;KeyList //Nomadic Warrior's Cookbook [18]
+Goods;9328;KeyList //Armorer's Cookbook [3]
+Goods;9329;KeyList //Nomadic Warrior's Cookbook [16]
+Goods;9330;KeyList //Armorer's Cookbook [6]
+Goods;9331;KeyList //Armorer's Cookbook [5]
+Goods;9340;KeyList //Glintstone Craftsman's Cookbook [4]
+Goods;9341;KeyList //Glintstone Craftsman's Cookbook [1]
+Goods;9342;KeyList //Glintstone Craftsman's Cookbook [5]
+Goods;9343;KeyList //Nomadic Warrior's Cookbook [9]
+Goods;9344;KeyList //Glintstone Craftsman's Cookbook [8]
+Goods;9345;KeyList //Glintstone Craftsman's Cookbook [2]
+Goods;9346;KeyList //Glintstone Craftsman's Cookbook [6]
+Goods;9347;KeyList //Glintstone Craftsman's Cookbook [7]
+Goods;9348;KeyList //Glintstone Craftsman's Cookbook [3]
+Goods;9360;KeyList //Missionary's Cookbook [2]
+Goods;9361;KeyList //Missionary's Cookbook [1]
+Goods;9362;KeyList //Missionary's Cookbook (3)
+Goods;9363;KeyList //Missionary's Cookbook [5]
+Goods;9364;KeyList //Missionary's Cookbook [4]
+Goods;9365;KeyList //Missionary's Cookbook [3]
+Goods;9380;KeyList //Nomadic Warrior's Cookbook [4]
+Goods;9381;KeyList //Perfumer's Cookbook (1)
+Goods;9382;KeyList //Perfumer's Cookbook (2)
+Goods;9383;KeyList //Nomadic Warrior's Cookbook [5]
+Goods;9384;KeyList //Perfumer's Cookbook [1]
+Goods;9385;KeyList //Perfumer's Cookbook [2]
+Goods;9386;KeyList //Perfumer's Cookbook [3]
+Goods;9387;KeyList //Nomadic Warrior's Cookbook [14]
+Goods;9388;KeyList //Nomadic Warrior's Cookbook [8]
+Goods;9389;KeyList //Nomadic Warrior's Cookbook [22]
+Goods;9390;KeyList //Nomadic Warrior's Cookbook [15]
+Goods;9391;KeyList //Nomadic Warrior's Cookbook [24]
+Goods;9392;KeyList //Perfumer's Cookbook [4]
+Goods;9393;KeyList //Perfumer's Cookbook (13)
+Goods;9400;KeyList //Ancient Dragon Apostle's Cookbook [1]
+Goods;9401;KeyList //Ancient Dragon Apostle's Cookbook [2]
+Goods;9402;KeyList //Ancient Dragon Apostle's Cookbook [4]
+Goods;9403;KeyList //Ancient Dragon Apostle's Cookbook [3]
+Goods;9420;KeyList //Fevor's Cookbook [1]
+Goods;9421;KeyList //Fevor's Cookbook [3]
+Goods;9422;KeyList //Fevor's Cookbook [2]
+Goods;9423;KeyList //Missionary's Cookbook [7]
+Goods;9440;KeyList //Frenzied's Cookbook [1]
+Goods;9441;KeyList //Frenzied's Cookbook [2]
+Goods;2009301;KeyList //Forager Brood Cookbook [6]
+Goods;2009302;KeyList //Forager Brood Cookbook [1]
+Goods;2009303;KeyList //Forager Brood Cookbook [2]
+Goods;2009304;KeyList //Forager Brood Cookbook [3]
+Goods;2009305;KeyList //Forager Brood Cookbook [4]
+Goods;2009306;KeyList //Forager Brood Cookbook [5]
+Goods;2009307;KeyList //Igon's Cookbook [2]
+Goods;2009308;KeyList //Finger-Weaver's Cookbook [2]
+Goods;2009309;KeyList //Greater Potentate's Cookbook [1]
+Goods;2009310;KeyList //Greater Potentate's Cookbook [4]
+Goods;2009311;KeyList //Greater Potentate's Cookbook [5]
+Goods;2009312;KeyList //Greater Potentate's Cookbook [12]
+Goods;2009313;KeyList //Greater Potentate's Cookbook [7]
+Goods;2009314;KeyList //Greater Potentate's Cookbook [9]
+Goods;2009315;KeyList //Greater Potentate's Cookbook [10]
+Goods;2009316;KeyList //Greater Potentate's Cookbook [11]
+Goods;2009317;KeyList //Mad Craftsman's Cookbook [2]
+Goods;2009318;KeyList //Greater Potentate's Cookbook [8]
+Goods;2009319;KeyList //Greater Potentate's Cookbook [3]
+Goods;2009320;KeyList //Greater Potentate's Cookbook [13]
+Goods;2009321;KeyList //Greater Potentate's Cookbook [14]
+Goods;2009322;KeyList //Greater Potentate's Cookbook [6]
+Goods;2009323;KeyList //Greater Potentate's Cookbook [2]
+Goods;2009324;KeyList //Ancient Dragon Knight's Cookbook [1]
+Goods;2009325;KeyList //Mad Craftsman's Cookbook [1]
+Goods;2009326;KeyList //St. Trina Disciple's Cookbook [1]
+Goods;2009327;KeyList //Fire Knight's Cookbook [1]
+Goods;2009328;KeyList //Ancient Dragon Knight's Cookbook [2]
+Goods;2009329;KeyList //Loyal Knight's Cookbook
+Goods;2009330;KeyList //Battlefield Priest's Cookbook [1]
+Goods;2009331;KeyList //Igon's Cookbook [1]
+Goods;2009332;KeyList //Battlefield Priest's Cookbook [2]
+Goods;2009333;KeyList //Forager Brood Cookbook [7]
+Goods;2009334;KeyList //St. Trina Disciple's Cookbook [3]
+Goods;2009335;KeyList //Grave Keeper's Cookbook [2]
+Goods;2009336;KeyList //Antiquity Scholar's Cookbook [2]
+Goods;2009337;KeyList //Tibia's Cookbook
+Goods;2009338;KeyList //Mad Craftsman's Cookbook [3]
+Goods;2009339;KeyList //Battlefield Priest's Cookbook [3]
+Goods;2009340;KeyList //Fire Knight's Cookbook [2]
+Goods;2009341;KeyList //Antiquity Scholar's Cookbook [1]
+Goods;2009342;KeyList //Finger-Weaver's Cookbook [1]
+Goods;2009343;KeyList //Battlefield Priest's Cookbook [4]
+Goods;2009344;KeyList //Grave Keeper's Cookbook [1]
+Goods;2009345;KeyList //St. Trina Disciple's Cookbook [2]
+Goods;8850;KeyList //Conspectus Scroll
+Goods;8851;KeyList //Royal House Scroll
+Goods;8855;KeyList //Fire Monks' Prayerbook
+Goods;8856;KeyList //Giant's Prayerbook
+Goods;8857;KeyList //Godskin Prayerbook
+Goods;8858;KeyList //Two Fingers' Prayerbook
+Goods;8859;KeyList //Assassin's Prayerbook
+Goods;8860;KeyList //Erdtree Prayerbook
+Goods;8861;KeyList //Erdtree Codex
+Goods;8862;KeyList //Golden Order Principia
+Goods;8863;KeyList //Golden Order Principles
+Goods;8864;KeyList //Dragon Cult Prayerbook
+Goods;8865;KeyList //Ancient Dragon Prayerbook
+Goods;8866;KeyList //Academy Scroll
+Goods;8910;KeyList //Pidia's Bell Bearing
+Goods;8911;KeyList //Seluvis's Bell Bearing
+Goods;8912;KeyList //Patches' Bell Bearing
+Goods;8913;KeyList //Sellen's Bell Bearing
+Goods;8915;KeyList //D's Bell Bearing
+Goods;8916;KeyList //Bernahl's Bell Bearing
+Goods;8917;KeyList //Miriel's Bell Bearing
+Goods;8918;KeyList //Gostoc's Bell Bearing
+Goods;8919;KeyList //Thops's Bell Bearing
+Goods;8920;KeyList //Kalé's Bell Bearing
+Goods;8921;KeyList //Nomadic Merchant's Bell Bearing [1]
+Goods;8922;KeyList //Nomadic Merchant's Bell Bearing [2]
+Goods;8923;KeyList //Nomadic Merchant's Bell Bearing [3]
+Goods;8924;KeyList //Nomadic Merchant's Bell Bearing [4]
+Goods;8925;KeyList //Nomadic Merchant's Bell Bearing [5]
+Goods;8926;KeyList //Isolated Merchant's Bell Bearing [1]
+Goods;8927;KeyList //Isolated Merchant's Bell Bearing [2]
+Goods;8928;KeyList //Nomadic Merchant's Bell Bearing [6]
+Goods;8929;KeyList //Hermit Merchant's Bell Bearing [1]
+Goods;8930;KeyList //Nomadic Merchant's Bell Bearing [7]
+Goods;8931;KeyList //Nomadic Merchant's Bell Bearing [8]
+Goods;8932;KeyList //Nomadic Merchant's Bell Bearing [9]
+Goods;8933;KeyList //Nomadic Merchant's Bell Bearing [10]
+Goods;8934;KeyList //Nomadic Merchant's Bell Bearing [11]
+Goods;8935;KeyList //Isolated Merchant's Bell Bearing [3]
+Goods;8936;KeyList //Hermit Merchant's Bell Bearing [2]
+Goods;8937;KeyList //Abandoned Merchant's Bell Bearing
+Goods;8938;KeyList //Hermit Merchant's Bell Bearing [3]
+Goods;8939;KeyList //Imprisoned Merchant's Bell Bearing
+Goods;8940;KeyList //Iji's Bell Bearing
+Goods;8941;KeyList //Rogier's Bell Bearing
+Goods;8942;KeyList //Blackguard's Bell Bearing
+Goods;8943;KeyList //Corhyn's Bell Bearing
+Goods;8944;KeyList //Gowry's Bell Bearing
+Goods;8945;KeyList //Bone Peddler's Bell Bearing
+Goods;8946;KeyList //Meat Peddler's Bell Bearing
+Goods;8947;KeyList //Medicine Peddler's Bell Bearing
+Goods;8948;KeyList //Gravity Stone Peddler's Bell Bearing
+Goods;8951;KeyList //Smithing-Stone Miner's Bell Bearing [1]
+Goods;8952;KeyList //Smithing-Stone Miner's Bell Bearing [2]
+Goods;8953;KeyList //Smithing-Stone Miner's Bell Bearing [3]
+Goods;8954;KeyList //Smithing-Stone Miner's Bell Bearing [4]
+Goods;8955;KeyList //Somberstone Miner's Bell Bearing [1]
+Goods;8956;KeyList //Somberstone Miner's Bell Bearing [2]
+Goods;8957;KeyList //Somberstone Miner's Bell Bearing [3]
+Goods;8958;KeyList //Somberstone Miner's Bell Bearing [4]
+Goods;8959;KeyList //Somberstone Miner's Bell Bearing [5]
+Goods;8960;KeyList //Glovewort Picker's Bell Bearing [1]
+Goods;8961;KeyList //Glovewort Picker's Bell Bearing [2]
+Goods;8962;KeyList //Glovewort Picker's Bell Bearing [3]
+Goods;8963;KeyList //Ghost-Glovewort Picker's Bell Bearing [1]
+Goods;8964;KeyList //Ghost-Glovewort Picker's Bell Bearing [2]
+Goods;8965;KeyList //Ghost-Glovewort Picker's Bell Bearing [3]
+Goods;2008900;KeyList //Moore's Bell Bearing
+Goods;2008901;KeyList //Ymir's Bell Bearing
+Goods;2008902;KeyList //Herbalist's Bell Bearing
+Goods;2008903;KeyList //Mushroom-Seller's Bell Bearing [1]
+Goods;2008904;KeyList //Mushroom-Seller's Bell Bearing [2]
+Goods;2008905;KeyList //Greasemonger's Bell Bearing
+Goods;2008906;KeyList //Moldmonger's Bell Bearing
+Goods;2008907;KeyList //Igon's Bell Bearing
+Goods;2008908;KeyList //Spellmachinist's Bell Bearing
+Goods;2008909;KeyList //String-Seller's Bell Bearing

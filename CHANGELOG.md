@@ -4,6 +4,32 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.8.4
+* Unlock panel: **Everything**, off by default, with a warning that shows while it is ticked. It also gives what the panel normally leaves out: quest items, cut content (and the tool's hidden cut-content lists, `Items/CutContent`), unused second IDs, multiplayer-only items, the Unpowered Great Runes, and untradeable items whatever the "Spawn untradeable items" setting. It also gives every flask at every level, full, and unlocks the story sites of grace (Ashen Capital, Fractured Marika).  
+
+* Flasks: the empty forms are left out, as the game swaps a flask between its full and empty forms itself, and so is a flask the character already has, in either form; the character's own flask is not touched. Seamless Coop's own items stay out, listed as the mod's. With Shadow of the Erdtree, Everything gives about 160 more items than a normal run.  
+
+* The warning names the risks: quest items can move NPC quests on or break them; how the game deals with several flasks of a kind is untested; online, holding items no player can get can get the account flagged; travelling to a story grace early can break the Royal Capital. It adds a line when "Back up my saves first" is off.  
+
+* `Models/Unlock/Placement.txt` now covers the flasks (the storage box does not take them).  
+
+### 0.8.8.3
+* Unlock panel: "When the inventory is full, put the rest in the storage box", ticked by default. When the inventory reaches its limit, the panel fills the last free slots with weapons and armor and gives the rest, which the game puts in the storage box. At the end it gives those weapons and armor a second time, to the box, and removes their copies from the inventory, so the inventory keeps its free slots: the game needs them for quest items the box does not take, such as the Volcano Manor letters and the Cross Map.  
+
+* The first batch meant for the storage box is checked. If nothing arrived there, the panel takes back what it put in the last free slots and stops, saying so.  
+
+* Items the storage box does not take (notes, cookbooks, crystal tears, pots and the like) wait for room in the inventory; the result names them. Goods kept in the key-item list are given while that list has room. The run stops before the storage box is full. The result says how many items went to the box. `Models/Unlock/Placement.txt`, made from the game's params, lists the goods kept in the key-item list and the items the box does not take.  
+
+### 0.8.8.2
+* Fixed in the Unlock panel: spells were missing after a run. The spells were the last group given, so when the inventory filled up the run stopped before them; in a test where about 400 inventory slots were taken by things the panel does not give (other affinities, second copies), the run ran out with 144 items to go, all of them spells. The panel now gives key items, maps, spells, talismans, spirit ashes, Ashes of War, consumables and materials, weapons, and armor last, so what waits for room is armor, the largest group and one that goes in the storage box. All 213 spells the game gives are in the list.  
+
+* When a run stops with the inventory nearly full, the result now says what is still to give, such as "Still to give: 144 pieces of armor".  
+
+* Fixed in the Unlock panel: the "Not given" list put 57 items under "cut content", and many of them are obtainable.
+  * The Sword Lance, which Enia trades for the Remembrance of the Wild Boar Rider, and the Lands Between Rune, a starting keepsake, were left out. The list of item sources did not read shop entries that sell a weapon with a set Ash of War (the remembrance trade) or the keepsakes. Both are given now; no other item lacked a source.  
+  * 22 entries are a second ID that carries the name of an item the panel gives: the shops sell Note: Hidden Cave as 8700 and only show the name of 8750, and four cookbooks have an unused copy. They are now listed as "Second ID of an item that is given".  
+  * The rest have a reason that says what is known: the game's own text marks the name [ERROR] (19, such as the Brave's set and Deathsbane Jerky), only NPCs wear it (the Ragged set), multiplayer only (the Phantom fingers and Phantom Great Rune), or nothing in the game gives it (Keep Wall Key, Erdtree Prayerbook, Erdtree Codex).  
+
 ### 0.8.8.1
 * Fixed in the Unlock panel: during a run the game could say "Unable to acquire About Sorceries and Incantations. This would exceed the maximum able to be held in inventory and storage". The game's own event scripts give each tutorial note ("About ...") when its tutorial first comes up, and the items of a run bring tutorials up (a staff or seal brings up the one on sorceries), so the note came twice and the game refused the second.  
 

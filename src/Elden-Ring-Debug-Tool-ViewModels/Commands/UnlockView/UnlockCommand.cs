@@ -28,7 +28,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
         }
 
         /// <summary>What one run is asked to do, read on the thread of the panel.</summary>
-        private record Request(HashSet<UnlockGroup> Groups, bool Graces, bool Gestures, bool Runes, bool Backup, bool IncludeUntradeable);
+        private record Request(HashSet<UnlockGroup> Groups, bool Graces, bool Gestures, bool Runes, bool Backup, bool IncludeUntradeable,
+            bool SendRestToStorage, bool Everything);
 
         public override async Task ExecuteAsync(object? parameter)
         {
@@ -42,7 +43,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
             }
 
             Request request = new(_vm.SelectedGroups(), _vm.Graces, _vm.Gestures, _vm.Runes, _vm.BackupSaves,
-                _vm.SettingsViewViewModel?.SpawnUntradeable ?? true);
+                _vm.SettingsViewViewModel?.SpawnUntradeable ?? true, _vm.SendRestToStorage, _vm.Everything);
 
             CancellationTokenSource cts = new();
             _vm.Cts = cts;
@@ -115,9 +116,9 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
             if (request.Graces && !token.IsCancellationRequested)
             {
                 Report(0, "Sites of grace");
-                int graces = _hook.UnlockGraces(dlc, token);
+                int graces = _hook.UnlockGraces(dlc, token, request.Everything);
                 done.Add(graces == 1 ? "1 site of grace" : $"{graces:N0} sites of grace");
-                leftOut.AddRange(_hook.GracesLeftOut());
+                leftOut.AddRange(_hook.GracesLeftOut(request.Everything));
             }
 
             if (request.Gestures && !token.IsCancellationRequested)
@@ -135,13 +136,15 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
                     Groups = request.Groups,
                     HasDlc = dlc,
                     IncludeUntradeable = request.IncludeUntradeable,
+                    Everything = request.Everything,
                 });
                 leftOut.AddRange(plan.LeftOut);
 
                 int total = plan.Items.Count;
                 Report(0, total == 0 ? "" : $"Giving items: 0 of {total:N0}");
                 ErdHook.UnlockGiveResult given = _hook.GiveUnlockItems(plan.Items, UnlockData.BuiltIn.ExtraFlags,
-                    n => Report(100.0 * n / total, $"Giving items: {n:N0} of {total:N0}"), token);
+                    n => Report(100.0 * n / total, $"Giving items: {n:N0} of {total:N0}"), token,
+                    request.SendRestToStorage ? ErdHook.UnlockStorage.From(UnlockData.BuiltIn) : null);
 
                 // Tutorial notes the character already had: mark them as given, as the game does when it gives one
                 if (request.Groups.Contains(UnlockGroup.KeyItems))
@@ -149,14 +152,40 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
 
                 // Skipped: the game gave them itself during the run
                 int alreadyThere = plan.AlreadyHeld + given.Skipped;
-                string held = alreadyThere == 0 ? "" : $" ({alreadyThere:N0} already there)";
+                List<string> notes = new();
+                if (alreadyThere > 0) notes.Add($"{alreadyThere:N0} already there");
+                if (given.InStorage > 0) notes.Add($"{given.InStorage:N0} went to the storage box");
+                string held = notes.Count == 0 ? "" : $" ({string.Join("; ", notes)})";
+                string stillToGive = DescribeRemaining(plan, given.NotGiven);
+
+                // When the rest went to the storage box, the inventory should have its free slots again
+                if (given.FreeSlotsLeft is int free && free < ErdHook.UnlockFreeSlots)
+                    problems.Add($"the inventory has {(free <= 0 ? "no free slot" : free == 1 ? "only 1 free slot" : $"only {free} free slots")} left: " +
+                                 "move a few items to the storage box, so that the game has room for quest items such as letters");
+
                 switch (given.Stop)
                 {
+                    case ErdHook.UnlockStop.Done when given.Waiting > 0:
+                        done.Insert(0, (given.Given == 1 ? "1 item" : $"{given.Given:N0} items") + held);
+                        return Finish($"Done, except for items that wait for room in the inventory, as the storage box does not take them: {stillToGive}. " +
+                                      "Move items to the storage box at a site of grace and press Unlock again for them.",
+                            done, problems, backupFolder);
                     case ErdHook.UnlockStop.Done:
                         done.Insert(0, (given.Given == 1 ? "1 item" : $"{given.Given:N0} items") + held);
                         break;
                     case ErdHook.UnlockStop.InventoryFull:
-                        return Finish($"Stopped with the inventory nearly full: gave {given.Handled:N0} of {total:N0} items. " +
+                        return Finish($"Stopped with the inventory nearly full: gave {given.Given:N0} of {total:N0} items{held}. " +
+                                      $"Still to give: {stillToGive}. " +
+                                      "Move items to the storage box at a site of grace and press Unlock again for the rest.",
+                            done, problems, backupFolder);
+                    case ErdHook.UnlockStop.StorageFull:
+                        return Finish($"Stopped with the inventory full and the storage box nearly full: gave {given.Given:N0} of {total:N0} items{held}. " +
+                                      $"Still to give: {stillToGive}. Make room and press Unlock again for the rest.",
+                            done, problems, backupFolder);
+                    case ErdHook.UnlockStop.StorageRefused:
+                        return Finish($"Stopped with the inventory nearly full: gave {given.Given:N0} of {total:N0} items{held}. " +
+                                      "The game did not put the rest in the storage box, so the panel took back what it had put in the last free slots. " +
+                                      $"Still to give: {stillToGive}. " +
                                       "Move items to the storage box at a site of grace and press Unlock again for the rest.",
                             done, problems, backupFolder);
                     case ErdHook.UnlockStop.NotLoaded:
@@ -196,6 +225,29 @@ namespace Elden_Ring_Debug_Tool_ViewModels.Commands
                 OnCanExecuteChanged();
             }
         }
+
+        /// <summary>What a run that stopped after <paramref name="handled"/> items has left to give, group by group.</summary>
+        public static string DescribeRemaining(UnlockPlan plan, int handled) => Describe(plan.Remaining(handled));
+
+        /// <summary>These items of a plan (positions in its list), group by group.</summary>
+        public static string DescribeRemaining(UnlockPlan plan, IEnumerable<int> positions) => Describe(plan.Remaining(positions));
+
+        private static string Describe(IEnumerable<(UnlockGroup Group, int Count)> groups) =>
+            string.Join(", ", groups.Select(r => $"{r.Count:N0} {GroupNoun(r.Group, r.Count)}"));
+
+        private static string GroupNoun(UnlockGroup group, int count) => group switch
+        {
+            UnlockGroup.Weapons => count == 1 ? "weapon or shield" : "weapons and shields",
+            UnlockGroup.Armor => count == 1 ? "piece of armor" : "pieces of armor",
+            UnlockGroup.Talismans => count == 1 ? "talisman" : "talismans",
+            UnlockGroup.Magic => count == 1 ? "sorcery or incantation" : "sorceries and incantations",
+            UnlockGroup.AshesOfWar => count == 1 ? "Ash of War" : "Ashes of War",
+            UnlockGroup.SpiritAshes => count == 1 ? "spirit ash" : "spirit ashes",
+            UnlockGroup.Consumables => count == 1 ? "consumable or material" : "consumables and materials",
+            UnlockGroup.KeyItems => count == 1 ? "key item, cookbook or note" : "key items, cookbooks and notes",
+            UnlockGroup.Map => count == 1 ? "map" : "maps",
+            _ => "items",
+        };
     }
 
     /// <summary>

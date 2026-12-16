@@ -26,6 +26,7 @@
 
             <Border Grid.Row="1" Margin="6,0,6,6" BorderBrush="{StaticResource LineBrush}" BorderThickness="1"
                     Background="{StaticResource InkBrush}" Padding="12,8" IsEnabled="{Binding NotRunning}">
+                <StackPanel>
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*"/>
@@ -61,8 +62,44 @@
                                    FontSize="{StaticResource SubtitleFontSize}" Margin="0,14,0,4"/>
                         <CheckBox Content="Back up my saves first" IsChecked="{Binding BackupSaves}" Margin="0,3"
                                   ToolTip="Copies the save files from %APPDATA%\EldenRing to the &quot;Save backups&quot; folder next to the tool. To go back, quit the game and copy them back."/>
+                        <CheckBox IsChecked="{Binding SendRestToStorage}" Margin="0,3"
+                                  ToolTip="When the inventory is full, the game puts what follows in the storage box. Items the box does not take, such as notes, cookbooks and crystal tears, wait for room. The panel keeps a few inventory slots free for quest items.">
+                            <TextBlock Text="When the inventory is full, put the rest in the storage box" TextWrapping="Wrap"/>
+                        </CheckBox>
                     </StackPanel>
                 </Grid>
+
+                <Border BorderBrush="{StaticResource LineBrush}" BorderThickness="0,1,0,0" Margin="0,10,0,0" Padding="0,8,0,0">
+                    <StackPanel>
+                        <CheckBox IsChecked="{Binding Everything}" Margin="0,3"
+                                  ToolTip="Also gives what the panel normally leaves out. Read the warning that shows when it is ticked.">
+                            <TextBlock TextWrapping="Wrap" Foreground="{StaticResource BadBrush}"
+                                       Text="Everything: also quest items, flasks, cut content and the story sites of grace"/>
+                        </CheckBox>
+                        <Border Visibility="{Binding Everything, Converter={StaticResource BoolToVisibilityConverter}}"
+                                BorderBrush="{StaticResource BadBrush}" BorderThickness="1" Background="#2A7A2A20"
+                                Padding="10,6" Margin="0,6,0,2">
+                            <StackPanel>
+                                <TextBlock Text="Warning" Foreground="{StaticResource BadBrush}" FontFamily="{StaticResource TitleFont}"
+                                           FontSize="{StaticResource SubtitleFontSize}" Margin="0,0,0,4"/>
+                                <TextBlock TextWrapping="Wrap" Margin="0,2"
+                                           Text="Quest items can move NPC quests on, skip steps or break them: the Volcano Manor letters, Seluvis's potions, and items of Ranni's, Millicent's and other quests."/>
+                                <TextBlock TextWrapping="Wrap" Margin="0,2"
+                                           Text="Flasks: each flask at each level, full. The game then has several flasks of a kind; how resting, upgrading and allocating flasks deal with that is untested."/>
+                                <TextBlock TextWrapping="Wrap" Margin="0,2"
+                                           Text="Cut content, multiplayer-only items and unused second IDs: no player can get these. Online, holding them can get the account flagged. Play offline."/>
+                                <TextBlock TextWrapping="Wrap" Margin="0,2"
+                                           Text="Story sites of grace: the Ashen Capital and Fractured Marika. Travelling to one before the story takes you there can break the Royal Capital."/>
+                                <TextBlock TextWrapping="Wrap" Margin="0,2"
+                                           Text="Items other players can't give you are included, whatever the setting."/>
+                                <TextBlock TextWrapping="Wrap" Margin="0,4,0,0" FontWeight="SemiBold" Foreground="{StaticResource BadBrush}"
+                                           Visibility="{Binding EverythingWithoutBackup, Converter={StaticResource BoolToVisibilityConverter}}"
+                                           Text="&quot;Back up my saves first&quot; is off: there will be no way back."/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Border>
+                </StackPanel>
             </Border>
 
             <TextBlock Grid.Row="2" Margin="8,0,8,6" Style="{StaticResource HintStyle}" TextWrapping="Wrap"

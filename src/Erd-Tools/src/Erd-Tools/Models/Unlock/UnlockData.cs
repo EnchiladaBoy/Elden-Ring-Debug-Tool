@@ -38,13 +38,19 @@ namespace Erd_Tools.Models.Unlock
         /// </summary>
         public Dictionary<int, int> NoteFlags { get; } = new();
 
+        /// <summary>Goods the game keeps in the key-item list (goods of the type "key item").</summary>
+        public HashSet<int> KeyListGoods { get; } = new();
+
+        /// <summary>Items kept in the inventory that the storage box does not take.</summary>
+        public HashSet<(Category, int)> NotStorable { get; } = new();
+
         private const string ResourcePrefix = "Erd_Tools.Models.Unlock.";
 
         private static UnlockData? _builtIn;
 
         /// <summary>The lists built into the tool. Read once.</summary>
         public static UnlockData BuiltIn => _builtIn ??=
-            new UnlockData(Read("Excluded.txt"), Read("DlcItems.txt"), Read("ExtraFlags.txt"), Read("NoteFlags.txt"));
+            new UnlockData(Read("Excluded.txt"), Read("DlcItems.txt"), Read("ExtraFlags.txt"), Read("NoteFlags.txt"), Read("Placement.txt"));
 
         private static string Read(string name)
         {
@@ -56,7 +62,7 @@ namespace Erd_Tools.Models.Unlock
             return reader.ReadToEnd();
         }
 
-        public UnlockData(string excluded, string dlcItems, string extraFlags, string noteFlags)
+        public UnlockData(string excluded, string dlcItems, string extraFlags, string noteFlags, string placement = "")
         {
             foreach ((string line, string comment) in Lines(excluded))
             {
@@ -100,6 +106,18 @@ namespace Erd_Tools.Models.Unlock
                 int note = ParseInt(parts[0]), flag = ParseInt(parts[1]);
                 NoteFlags[note] = flag;
                 ExtraFlags[note] = ExtraFlags.TryGetValue(note, out int[]? flags) ? flags.Append(flag).ToArray() : new[] { flag };
+            }
+
+            foreach ((string line, _) in Lines(placement))
+            {
+                string[] parts = line.Split(';');
+                if (parts.Length != 3 || parts[2].Trim() is not ("KeyList" or "NotStorable"))
+                    throw new FormatException($"Unlock list Placement.txt: \"{line}\" is not Kind;ID;KeyList or NotStorable.");
+
+                Category category = KindToCategory(parts[0].Trim());
+                int id = ParseInt(parts[1]);
+                if (parts[2].Trim() == "KeyList" && category == Category.Goods) KeyListGoods.Add(id);
+                else NotStorable.Add((category, id));
             }
         }
 

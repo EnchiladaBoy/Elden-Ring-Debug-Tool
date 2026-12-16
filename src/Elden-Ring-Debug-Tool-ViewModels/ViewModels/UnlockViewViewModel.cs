@@ -91,7 +91,9 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         /// <summary>The line under the button when nothing has run yet.</summary>
         public string Hint => Running ? "" : Loaded ? "" : "Load a character to unlock.";
 
-        public string UntradeableNote => SettingsViewViewModel?.SpawnUntradeable ?? true
+        public string UntradeableNote => Everything
+            ? "Items other players can't give you are included: \"Everything\" is ticked."
+            : SettingsViewViewModel?.SpawnUntradeable ?? true
             ? "Items other players can't give you are included (\"Spawn untradeable items\" is on in Settings)."
             : "Items other players can't give you are left out: \"Spawn untradeable items\" is off in Settings.";
 
@@ -134,7 +136,34 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         public bool Runes { get => _runes; set => SetField(ref _runes, value); }
 
         private bool _backupSaves = true;
-        public bool BackupSaves { get => _backupSaves; set => SetField(ref _backupSaves, value); }
+        public bool BackupSaves
+        {
+            get => _backupSaves;
+            set { if (SetField(ref _backupSaves, value)) OnPropertyChanged(nameof(EverythingWithoutBackup)); }
+        }
+
+        private bool _everything;
+        /// <summary>
+        /// Also what the panel normally leaves out: quest items, flasks, cut content, multiplayer-only items, the story
+        /// sites of grace. Off by default; the panel shows a warning while it is ticked.
+        /// </summary>
+        public bool Everything
+        {
+            get => _everything;
+            set
+            {
+                if (!SetField(ref _everything, value)) return;
+                OnPropertyChanged(nameof(UntradeableNote));
+                OnPropertyChanged(nameof(EverythingWithoutBackup));
+            }
+        }
+
+        /// <summary>True while "Everything" is ticked and the backup is not: the warning says so.</summary>
+        public bool EverythingWithoutBackup => Everything && !BackupSaves;
+
+        private bool _sendRestToStorage = true;
+        /// <summary>When the inventory is full, have the game put the rest in the storage box.</summary>
+        public bool SendRestToStorage { get => _sendRestToStorage; set => SetField(ref _sendRestToStorage, value); }
 
         internal HashSet<UnlockGroup> SelectedGroups()
         {

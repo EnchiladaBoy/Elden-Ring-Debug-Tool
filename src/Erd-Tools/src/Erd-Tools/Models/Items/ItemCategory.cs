@@ -17,6 +17,19 @@ namespace Erd_Tools.Models
         public bool ShowID;
         public static List<ItemCategory> All = new();
 
+        /// <summary>
+        /// The lists the tool has but does not show (commented out in ItemCategories.txt): cut content and the items
+        /// of the Seamless Coop mod. Only the Unlock panel's "Everything" uses them.
+        /// </summary>
+        public static List<ItemCategory> Hidden = new();
+
+        private static readonly (string Name, Category Category, string Path)[] HiddenLists =
+        {
+            ("Cut Content Armor", Category.Protector, "Items/CutContent/Armor.txt"),
+            ("Cut Content Talismans", Category.Accessory, "Items/CutContent/Talismans.txt"),
+            ("Seamless Coop", Category.Goods, "Items/Goods/SeamlessCoop.txt"),
+        };
+
         private static Regex CategoryEntryRx = new(@"^(?<category>\S+) (?<show>\S+) (?<path>\S+) (?<name>.+)$", RegexOptions.CultureInvariant);
 
         private ItemCategory(string name, Category category, string[] itemList, bool showIDs)
@@ -69,6 +82,10 @@ namespace Erd_Tools.Models
                 string path = itemEntry.Groups["path"].Value;
                 All.Add(new(name, category, Util.GetListResource($"Resources/{path}"), show));
             };
+
+            Hidden = new();
+            foreach ((string name, Category category, string path) in HiddenLists)
+                Hidden.Add(new(name, category, Util.GetListResource($"Resources/{path}"), false));
         }
 
         public override string ToString()

@@ -500,7 +500,7 @@ namespace Erd_Tools
         {
             List<Task> tasks = new();
 
-            foreach (ItemCategory category in ItemCategory.All)
+            foreach (ItemCategory category in ItemCategory.All.Concat(ItemCategory.Hidden))
             {
                 tasks.Add(Task.Run(() => SetupItems(category)));
             }
@@ -1859,7 +1859,8 @@ namespace Erd_Tools
         /// </summary>
         public UnlockPlan PlanUnlock(UnlockOptions options)
         {
-            return UnlockPlan.Build(ItemCategory.All, GetHeldItems(), options, UnlockData.BuiltIn, GameHasItem);
+            IEnumerable<ItemCategory> lists = options.Everything ? ItemCategory.All.Concat(ItemCategory.Hidden) : ItemCategory.All;
+            return UnlockPlan.Build(lists, GetHeldItems(), options, UnlockData.BuiltIn, GameHasItem);
         }
 
         /// <summary>
@@ -1881,16 +1882,46 @@ namespace Erd_Tools
             InventoryFull,
             Cancelled,
             NotLoaded,
+            /// <summary>The inventory was full and the storage box nearly so.</summary>
+            StorageFull,
+            /// <summary>The inventory was full and the game did not put the items in the storage box.</summary>
+            StorageRefused,
+        }
+
+        /// <summary>
+        /// Lets <see cref="GiveUnlockItems"/> go on once the inventory is full, with the game putting the rest in the
+        /// storage box: which items the box does not take, and which goods the game keeps in the key-item list
+        /// (<see cref="UnlockData.NotStorable"/>, <see cref="UnlockData.KeyListGoods"/>).
+        /// </summary>
+        public record UnlockStorage(IReadOnlySet<(Category, int)> NotStorable, IReadOnlySet<int> KeyListGoods)
+        {
+            public static UnlockStorage From(UnlockData data) => new(data.NotStorable, data.KeyListGoods);
         }
 
         /// <summary>What <see cref="GiveUnlockItems"/> did.</summary>
-        /// <param name="Given">Items given.</param>
+        /// <param name="Given">Items given, in the inventory or the storage box.</param>
         /// <param name="Skipped">Single items the character had by the time their turn came, because the game gave
         /// them itself during the run (a tutorial note, for example).</param>
         public record UnlockGiveResult(int Given, int Skipped, int Total, UnlockStop Stop)
         {
-            /// <summary>Items dealt with, given or skipped.</summary>
-            public int Handled => Given + Skipped;
+            /// <summary>Of <see cref="Given"/>, the items the game put in the storage box.</summary>
+            public int InStorage { get; init; }
+
+            /// <summary>The positions in the list of the items not given, in order. By default all after the
+            /// given and skipped ones.</summary>
+            public IReadOnlyList<int> NotGiven { get; init; } = Array.Empty<int>();
+
+            /// <summary>
+            /// Of <see cref="NotGiven"/>, the items left out while the rest went to the storage box: the box does
+            /// not take them, the key-item list had no room, or the game did not take them.
+            /// </summary>
+            public int Waiting { get; init; }
+
+            /// <summary>Free slots in the inventory at the end, when the rest went to the storage box.</summary>
+            public int? FreeSlotsLeft { get; init; }
+
+            /// <summary>Items dealt with: given, skipped, or left to wait for room.</summary>
+            public int Handled => Total - NotGiven.Count + Waiting;
         }
 
         /// <summary>
@@ -1914,17 +1945,26 @@ namespace Erd_Tools
         /// Gives the items of an Unlock plan, ten at a time with the game's own routine, and sets their event flags.
         /// Before each call it reads the inventory and the storage box again and leaves out a single item the
         /// character has by now: the game gives some items itself, a tutorial note when an item of the run brings up
-        /// its tutorial, and refuses a second one. Stops between two calls when the token is cancelled, the
-        /// character is unloaded or the inventory is nearly full.
+        /// its tutorial, and refuses a second one. Stops between two calls when the token is cancelled or the
+        /// character is unloaded.
+        /// <para>
+        /// When the inventory is nearly full it stops, unless <paramref name="storage"/> is given: then it goes on
+        /// with <see cref="GiveRestToStorage"/>, which has the game put the rest in the storage box and keeps the free
+        /// slots of the inventory.
+        /// </para>
         /// </summary>
         /// <param name="extraFlags">Goods and the flags set just before they are given (<see cref="UnlockData.ExtraFlags"/>).</param>
-        /// <param name="progress">Called with the number of items dealt with so far, given or skipped.</param>
+        /// <param name="progress">Called with the number of items dealt with so far.</param>
         public UnlockGiveResult GiveUnlockItems(IReadOnlyList<ItemSpawnInfo> items, IReadOnlyDictionary<int, int[]> extraFlags,
-            Action<int>? progress, CancellationToken token)
+            Action<int>? progress, CancellationToken token, UnlockStorage? storage = null)
         {
             int given = 0, skipped = 0;
-            UnlockGiveResult Result(UnlockStop stop) => new(given, skipped, items.Count, stop);
+            UnlockGiveResult Result(UnlockStop stop) => new(given, skipped, items.Count, stop)
+            {
+                NotGiven = Enumerable.Range(given + skipped, items.Count - given - skipped).ToList(),
+            };
 
+            int from = 0;
             foreach (ItemSpawnInfo[] chunk in items.Chunk(ItemGiveChunkSize))
             {
                 if (token.IsCancellationRequested) return Result(UnlockStop.Cancelled);
@@ -1935,25 +1975,207 @@ namespace Erd_Tools
                     .Where(i => UnlockPlan.Stacks(i) || !held.Contains(UnlockPlan.HeldKey(i.Category, i.ID)))
                     .ToList();
 
-                if (!InventoryHasRoomFor(toGive.Count)) return Result(UnlockStop.InventoryFull);
-
-                // The flags first: a tutorial note's flag has to be set before anything can bring up its tutorial
-                foreach (ItemSpawnInfo item in toGive)
+                if (!InventoryHasRoomFor(toGive.Count))
                 {
-                    if (item.Category != Category.Goods || !extraFlags.TryGetValue(item.ID, out int[]? flags)) continue;
-                    foreach (int flag in flags) CSFD4VirtualMemoryFlag.SetEventFlag(flag, true);
+                    if (storage == null) return Result(UnlockStop.InventoryFull);
+                    return GiveRestToStorage(items, from, given, skipped, extraFlags, storage, progress, token);
                 }
 
-                if (toGive.Count > 0)
-                    GiveItemChunk(toGive.Select(i => (i, i.Quantity)).ToList());
-
+                GiveWithFlags(toGive, extraFlags);
                 given += toGive.Count;
                 skipped += chunk.Length - toGive.Count;
+                from += chunk.Length;
                 progress?.Invoke(given + skipped);
                 if (UnlockChunkPause > 0 && given + skipped < items.Count) Thread.Sleep(UnlockChunkPause);
             }
 
             return Result(UnlockStop.Done);
+        }
+
+        /// <summary>Gives up to ten items with the game's routine, their extra flags set first.</summary>
+        private void GiveWithFlags(IReadOnlyList<ItemSpawnInfo> toGive, IReadOnlyDictionary<int, int[]> extraFlags)
+        {
+            if (toGive.Count == 0) return;
+
+            // The flags first: a tutorial note's flag has to be set before anything can bring up its tutorial
+            foreach (ItemSpawnInfo item in toGive)
+            {
+                if (item.Category != Category.Goods || !extraFlags.TryGetValue(item.ID, out int[]? flags)) continue;
+                foreach (int flag in flags) CSFD4VirtualMemoryFlag.SetEventFlag(flag, true);
+            }
+
+            GiveItemChunk(toGive.Select(i => (i, i.Quantity)).ToList());
+        }
+
+        /// <summary>
+        /// The rest of an Unlock run once the inventory is nearly full. The game puts an item in the storage box
+        /// when the inventory is full, so this fills the last free slots with weapons and armor first, then gives
+        /// the rest, which goes to the box. Goods the game keeps in the key-item list go there while it has room;
+        /// items the box does not take wait for room in the inventory. At the end it gives the weapons and armor of
+        /// the last slots a second time, to the box, and removes their copies from the inventory, so the inventory
+        /// has its free slots again: the game needs them for quest items the box does not take, such as letters.
+        /// The first call that should reach the box is checked: if nothing arrived there, the weapons and armor of
+        /// the last slots are removed again and the run stops.
+        /// </summary>
+        private UnlockGiveResult GiveRestToStorage(IReadOnlyList<ItemSpawnInfo> items, int from, int given, int skipped,
+            IReadOnlyDictionary<int, int[]> extraFlags, UnlockStorage storage, Action<int>? progress, CancellationToken token)
+        {
+            int inStorage = 0;
+            List<int> waiting = new();
+            HashSet<int> handled = new();
+            EquipInventoryData inventory = PlayerGameData.Inventory;
+            EquipInventoryData box = PlayerGameData.Storage;
+
+            UnlockGiveResult Result(UnlockStop stop, int? freeSlots)
+            {
+                List<int> notGiven = Enumerable.Range(from, items.Count - from).Where(i => !handled.Contains(i)).Concat(waiting).OrderBy(i => i).ToList();
+                return new UnlockGiveResult(given, skipped, items.Count, stop)
+                {
+                    InStorage = inStorage, NotGiven = notGiven, Waiting = waiting.Count, FreeSlotsLeft = freeSlots,
+                };
+            }
+
+            int FreeSlots() => (int)inventory.NormalInventoryCap - (int)inventory.NormalInventoryEntries;
+            (Category, int) Key(ItemSpawnInfo i) => UnlockPlan.HeldKey(i.Category, i.ID);
+            bool KeyList(ItemSpawnInfo i) => i.Category == Category.Goods && storage.KeyListGoods.Contains(i.ID);
+            bool Storable(ItemSpawnInfo i) => !storage.NotStorable.Contains((i.Category, i.ID));
+
+            // How much of each item the character has, all together and in the storage box
+            (Dictionary<(Category, int), int> All, Dictionary<(Category, int), int> Box) Amounts()
+            {
+                Dictionary<(Category, int), int> all = new(), inBox = new();
+                foreach (HeldItem h in GetHeldItems())
+                {
+                    (Category, int) k = UnlockPlan.HeldKey(h.Category, h.ItemId);
+                    all[k] = all.GetValueOrDefault(k) + Math.Max(h.Quantity, 1);
+                    if (h.InStorage) inBox[k] = inBox.GetValueOrDefault(k) + Math.Max(h.Quantity, 1);
+                }
+                return (all, inBox);
+            }
+
+            // Removes from the inventory the copy of each of these weapons and armor; with checkBox, only those with
+            // a copy in the storage box. Returns how many were removed.
+            int RemoveFromInventory(IEnumerable<ItemSpawnInfo> which, bool checkBox)
+            {
+                HashSet<(Category, int)> inBox = checkBox ? Amounts().Box.Keys.ToHashSet() : new();
+                int removed = 0;
+                foreach (ItemSpawnInfo item in which)
+                {
+                    if (checkBox && !inBox.Contains(Key(item))) continue;
+                    InventoryEntry? entry = inventory.GetNormalInventory()
+                        .FirstOrDefault(e => !e.IsEmpty && UnlockPlan.HeldKey(e.Category, e.ItemID) == Key(item));
+                    if (entry != null && RemoveInventoryItem(entry) == InventoryEditResult.Success) removed++;
+                }
+                return removed;
+            }
+
+            // What is left, without the single items the character has by now
+            HashSet<(Category, int)> heldNow = GetHeldItems().Select(h => UnlockPlan.HeldKey(h.Category, h.ItemId)).ToHashSet();
+            List<int> rest = new();
+            for (int i = from; i < items.Count; i++)
+            {
+                if (!UnlockPlan.Stacks(items[i]) && heldNow.Contains(Key(items[i]))) { skipped++; handled.Add(i); }
+                else rest.Add(i);
+            }
+
+            // 1. The last free slots: weapons and armor, of which the game takes a second copy
+            int free = FreeSlots();
+            List<int> margin = rest
+                .Where(i => items[i].Category is Category.Weapons or Category.Protector && !UnlockPlan.Stacks(items[i]) && Storable(items[i]))
+                .Take(Math.Max(free, 0)).ToList();
+            if (!CanRemoveInventoryItems || free < 0 || free > 2 * ItemGiveChunkSize + UnlockFreeSlots || margin.Count < free ||
+                (int)box.NormalInventoryCap - (int)box.NormalInventoryEntries < margin.Count + UnlockFreeSlots)
+                return Result(UnlockStop.InventoryFull, null);
+
+            foreach (int[] part in margin.Chunk(ItemGiveChunkSize))
+            {
+                GiveWithFlags(part.Select(i => items[i]).ToList(), extraFlags);
+                given += part.Length;
+                foreach (int i in part) handled.Add(i);
+            }
+            progress?.Invoke(given + skipped);
+
+            // Undoes step 1: the slots it filled are free again, its items not given
+            UnlockGiveResult Undo(UnlockStop stop)
+            {
+                RemoveFromInventory(margin.Select(i => items[i]), false);
+                given -= margin.Count;
+                foreach (int i in margin) handled.Remove(i);
+                return Result(stop, FreeSlots());
+            }
+
+            if (FreeSlots() != 0) return Undo(UnlockStop.InventoryFull);
+
+            // 2. The rest, ten at a time
+            UnlockStop stop = UnlockStop.Done;
+            bool reachedBox = false;
+            List<int> queue = rest.Where(i => !margin.Contains(i)).ToList();
+            for (int q = 0; q < queue.Count;)
+            {
+                if (token.IsCancellationRequested) { stop = UnlockStop.Cancelled; break; }
+                if (!Loaded) { stop = UnlockStop.NotLoaded; break; }
+
+                // The next ten that can be given: what the storage box does not take waits, and so do key-list goods
+                // when that list has no room
+                int keyFree = (int)inventory.KeyInventoryCap - (int)inventory.KeyInventoryEntries - UnlockFreeSlots;
+                List<int> batch = new();
+                while (q < queue.Count && batch.Count < ItemGiveChunkSize)
+                {
+                    int i = queue[q++];
+                    ItemSpawnInfo item = items[i];
+                    if (KeyList(item) ? keyFree-- <= 0 : !Storable(item)) { waiting.Add(i); handled.Add(i); continue; }
+                    batch.Add(i);
+                }
+                if (batch.Count == 0) continue;
+
+                int toBox = batch.Count(i => !KeyList(items[i]));
+                // Room in the box for this batch, the second copies of step 3 and a few free slots; else the batch
+                // and what follows stay to give
+                if ((int)box.NormalInventoryCap - (int)box.NormalInventoryEntries < toBox + margin.Count + UnlockFreeSlots)
+                {
+                    stop = UnlockStop.StorageFull;
+                    break;
+                }
+
+                (Dictionary<(Category, int), int> allBefore, Dictionary<(Category, int), int> boxBefore) = Amounts();
+                List<ItemSpawnInfo> give = batch.Where(i => UnlockPlan.Stacks(items[i]) || !allBefore.ContainsKey(Key(items[i]))).Select(i => items[i]).ToList();
+                skipped += batch.Count - give.Count;
+                GiveWithFlags(give, extraFlags);
+                (Dictionary<(Category, int), int> allAfter, Dictionary<(Category, int), int> boxAfter) = Amounts();
+
+                int arrivedInBox = 0;
+                foreach (int i in batch)
+                {
+                    handled.Add(i);
+                    ItemSpawnInfo item = items[i];
+                    if (!give.Contains(item)) continue;
+                    (Category, int) k = Key(item);
+                    if (allAfter.GetValueOrDefault(k) <= allBefore.GetValueOrDefault(k)) { waiting.Add(i); continue; }   // not taken
+                    given++;
+                    if (boxAfter.GetValueOrDefault(k) > boxBefore.GetValueOrDefault(k)) { inStorage++; arrivedInBox++; }
+                }
+
+                // The first call meant for the storage box tells whether the game puts items there
+                if (!reachedBox && toBox > 0)
+                {
+                    if (arrivedInBox == 0) return Undo(UnlockStop.StorageRefused);
+                    reachedBox = true;
+                }
+
+                progress?.Invoke(given + skipped + waiting.Count);
+                if (UnlockChunkPause > 0) Thread.Sleep(UnlockChunkPause);
+            }
+
+            // 3. The free slots back: the weapons and armor of the last slots a second time, to the storage box, and
+            // their copies in the inventory removed
+            if (Loaded)
+            {
+                foreach (int[] part in margin.Chunk(ItemGiveChunkSize))
+                    GiveItemChunk(part.Select(i => (items[i], items[i].Quantity)).ToList());
+                inStorage += RemoveFromInventory(margin.Select(i => items[i]), true);
+            }
+
+            return Result(stop, Loaded ? FreeSlots() : null);
         }
 
         /// <summary>
@@ -1978,12 +2200,14 @@ namespace Erd_Tools
         }
 
         /// <summary>
-        /// Unlocks the sites of grace of the running game, all but the ones the Unlock data leaves out, and those of
-        /// Shadow of the Erdtree only when the game has it. Returns how many were not unlocked before.
+        /// Unlocks the sites of grace of the running game, all but the ones the Unlock data leaves out (with
+        /// <paramref name="everything"/>, those too), and those of Shadow of the Erdtree only when the game has it.
+        /// Returns how many were not unlocked before.
         /// </summary>
-        public int UnlockGraces(bool hasDlc, CancellationToken token)
+        public int UnlockGraces(bool hasDlc, CancellationToken token, bool everything = false)
         {
-            IReadOnlyDictionary<int, UnlockData.Exclusion> excluded = UnlockData.BuiltIn.ExcludedGraces;
+            IReadOnlyDictionary<int, UnlockData.Exclusion> excluded = everything
+                ? new Dictionary<int, UnlockData.Exclusion>() : UnlockData.BuiltIn.ExcludedGraces;
             int unlocked = 0;
             HashSet<int> done = new();
             foreach (Grace grace in GetContinents().SelectMany(c => c.Hubs).SelectMany(h => h.Graces))
@@ -2003,8 +2227,9 @@ namespace Erd_Tools
         /// <summary>
         /// The sites of grace of the running game the Unlock panel leaves out, with the reason.
         /// </summary>
-        public List<LeftOutItem> GracesLeftOut()
+        public List<LeftOutItem> GracesLeftOut(bool everything = false)
         {
+            if (everything) return new();
             IReadOnlyDictionary<int, UnlockData.Exclusion> excluded = UnlockData.BuiltIn.ExcludedGraces;
             return GetContinents().SelectMany(c => c.Hubs).SelectMany(h => h.Graces)
                 .Where(g => excluded.ContainsKey(g.EntityID))
