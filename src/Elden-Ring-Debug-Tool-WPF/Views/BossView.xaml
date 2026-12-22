@@ -19,7 +19,7 @@
             <TextBlock Style="{StaticResource TitleStyle}" Text="Bosses"/>
             <Separator Style="{StaticResource OrnamentSeparator}"/>
             <TextBlock Style="{StaticResource HintStyle}" TextAlignment="Center" Margin="0,0,0,6"
-                       Text="Listed in the order of progress through the game. Travel takes you to the last site of grace before the boss."
+                       Text="Listed in the order of progress through the game. Travel takes you to the last site of grace before the boss, Stake to the Stake of Marika at the boss."
                        ToolTip="The order follows the scaling the game itself gives the enemies of each place: areas by the average of their bosses, and the bosses of an area from the lowest up. The Ashen Capital and Enir-Ilim close the base game and Shadow of the Erdtree."/>
         </StackPanel>
 
@@ -31,7 +31,7 @@
             <Grid>
                 <wpfTool:AutoSelectTextBox AutoSelectBehavior="OnFocus" TextAlignment="Center"
                                            Text="{Binding BossFilter, UpdateSourceTrigger=PropertyChanged}"/>
-                <TextBlock Text="Search bosses, areas and sites of grace" Style="{StaticResource WatermarkStyle}"
+                <TextBlock Text="Search bosses, areas and sites of grace, or &quot;stake&quot;" Style="{StaticResource WatermarkStyle}"
                            Visibility="{Binding BossFilter, Converter={StaticResource StringToVisibilityConverter}}"/>
             </Grid>
             <CheckBox Grid.Column="1" Content="Hide defeated" Margin="12,0,2,0" VerticalAlignment="Center"
@@ -71,6 +71,8 @@
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="92"/>
                                 <ColumnDefinition Width="Auto"/>
+                                <!-- Kept for every boss, with or without a Stake button, so that the Travel buttons line up -->
+                                <ColumnDefinition Width="72"/>
                             </Grid.ColumnDefinitions>
                             <StackPanel Margin="10,5,6,6">
                                 <StackPanel Orientation="Horizontal">
@@ -86,14 +88,27 @@
                                 <TextBlock Text="{Binding Note}" Foreground="{StaticResource GoldDimBrush}" Margin="0,2,0,0"
                                            FontSize="{StaticResource SmallFontSize}" TextWrapping="Wrap" LineHeight="15"
                                            Visibility="{Binding HasNote, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                                <TextBlock Text="{Binding StakeLine}" Foreground="{StaticResource TextDimBrush}" Margin="0,2,0,0"
+                                           FontSize="{StaticResource SmallFontSize}" TextWrapping="Wrap"
+                                           Visibility="{Binding HasStake, Converter={StaticResource BoolToVisibilityConverter}}"
+                                           ToolTip="The distance is a straight line from where the stake puts you to where the boss stands, from the game's own data"/>
+                                <TextBlock Text="{Binding StakeNote}" Foreground="{StaticResource GoldDimBrush}" Margin="0,2,0,0"
+                                           FontSize="{StaticResource SmallFontSize}" TextWrapping="Wrap" LineHeight="15"
+                                           Visibility="{Binding HasStakeNote, Converter={StaticResource BoolToVisibilityConverter}}"/>
                             </StackPanel>
                             <TextBlock Grid.Column="1" Text="{Binding RankName}" ToolTip="{Binding RankToolTip}"
                                        Foreground="{StaticResource GoldDimBrush}" FontFamily="{StaticResource TitleFont}"
                                        VerticalAlignment="Center" HorizontalAlignment="Center"/>
-                            <Button Grid.Column="2" Content="Travel" Width="70" Margin="4,2,8,2" VerticalAlignment="Center"
+                            <Button Grid.Column="2" Content="Travel" Width="70" Margin="4,2,6,2" VerticalAlignment="Center"
                                     Command="{Binding DataContext.WarpToBossCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=UserControl}}"
                                     CommandParameter="{Binding}"
                                     ToolTip="Travel to the last site of grace before this boss"/>
+                            <Button Grid.Column="3" Content="Stake" Width="64" Margin="0,2,8,2" VerticalAlignment="Center"
+                                    HorizontalAlignment="Left"
+                                    Command="{Binding DataContext.WarpToBossStakeCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=UserControl}}"
+                                    CommandParameter="{Binding}"
+                                    Visibility="{Binding HasStake, Converter={StaticResource BoolToVisibilityConverter}}"
+                                    ToolTip="{Binding StakeToolTip}" ToolTipService.ShowOnDisabled="True"/>
                         </Grid>
                         <DataTemplate.Triggers>
                             <Trigger Property="ItemsControl.AlternationIndex" Value="1">

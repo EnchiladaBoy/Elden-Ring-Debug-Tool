@@ -4,6 +4,13 @@
 # Rank, defeat flag and distance come from the game's own data (regulation 1.17.3). The distance is a
 # straight line and is left empty where the boss is reached through a waygate, a coffin or the like.
 # The grace is the last one on the way to the boss, never one that stands in a boss room, except where a note says so.
+# A line that starts with + belongs to the boss above it and gives the Stake of Marika of that boss's arena:
+#   + stake | the stake (entity ID) | metres from where the stake puts the player to the boss | note
+# A boss has a stake here if the game revives the player at one there: by the maps' own data (their RetryPoint events),
+# the boss stands within the stake's distance or inside its area. Most bosses have none, as the last grace is close by.
+# Jori's stake is picked by hand: it stands 74 m from the boss, but the maps give it neither a distance nor an area.
+# The distance is left empty where the boss is in another map than the stake. The note of a stake is shown under the
+# stake's line, after the boss's own note, which describes the way from the grace.
 # The order is the order of progress through the game, by the game's own measure: the scaling it gives the enemies of
 # each place (NpcParam.spEffectID3 of the boss). Areas are sorted by the average scaling of their bosses, and the bosses
 # of an area by their scaling, then by the runes they give. The two areas that end a story, the Ashen Capital and
@@ -14,12 +21,15 @@ Leonine Misbegotten | GreatEnemy | 1043300800 | 1043311952 | 144 |
 Margit, the Fell Omen | GreatEnemy | 10000850 | 10001952 | 59 |
 Godrick the Grafted | Demigod | 10000800 | 10001957 | 57 |
 Flying Dragon Agheel | GreatEnemy | 1043360800 | 1043371950 | 234 |
++ stake | 1043361941 | 71 |
 
 [Ainsel River]
 Dragonkin Soldier of Nokstella | GreatEnemy | 12010800 | 12011953 | 243 |
++ stake | 12011940 | 53 |
 
 [Liurnia of the Lakes]
 Royal Knight Loretta | GreatEnemy | 1035500800 | 1035501950 | 198 |
++ stake | 1035501940 | 64 |
 Red Wolf of Radagon | GreatEnemy | 14000850 | 14001953 | 45 |
 Magma Wyrm Makar | GreatEnemy | 39200800 | 39201952 | 100 |
 Rennala, Queen of the Full Moon | Legend | 14000800 | 14001951 | 240 |
@@ -27,28 +37,36 @@ Glintstone Dragon Smarag | GreatEnemy | 1034450800 | 1034441950 | 127 |
 
 [Siofra River]
 Ancestor Spirit | GreatEnemy | 12080800 | 12021953 |  | Light the eight pillars in Siofra River, then touch the remains at the top of the great stairs.
++ stake | 12081940 | 135 | The stake stands in the Ancestor Spirit's own realm, on the far side of the remains.
 Dragonkin Soldier | GreatEnemy | 12020830 | 12021954 |  | The boss is across the river: a waygate at the top of a fallen pillar near this site of grace leads to it.
++ stake | 12021942 | 122 |
 
 [Caelid]
 Magma Wyrm | GreatEnemy | 32070800 | 32071950 | 111 | The grace at the rear entrance is closer, but its door only opens once the tunnel has been cleared from this side.
 Crucible Knight and Misbegotten Warrior | GreatEnemy | 1051360800 | 1051361951 | 79 | Not there while the Radahn Festival is on.
 Commander O'Neil | GreatEnemy | 1049380800 | 1049381951 | 73 |
 Starscourge Radahn | Demigod | 1252380800 | 1051361950 |  | Only while the Radahn Festival is on: the waygate to the battlefield is on the shore behind the plaza.
++ stake | 1051361940 | 383 | Radahn is only there while the Radahn Festival is on.
 Decaying Ekzykes | GreatEnemy | 1048370800 | 1048371950 | 109 |
 
 [Nokron, Eternal City]
 Mimic Tear | GreatEnemy | 12020850 | 12071951 | 301 |
 Regal Ancestor Spirit | Legend | 12090800 | 12021956 |  | Light the six braziers in Nokron, then touch the remains at the top of the stairs.
++ stake | 12091940 | 129 | The stake stands in the Regal Ancestor Spirit's own realm, on the far side of the remains.
 Valiant Gargoyles | GreatEnemy | 12020800 | 12021957 | 184 |
++ stake | 12021941 | 143 |
 
 [Altus Plateau]
 Erdtree Burial Watchdog | GreatEnemy | 30070800 | 30071950 | 101 |
 Elemer of the Briar | GreatEnemy | 1039540800 | 1039541951 | 35 |
++ stake | 1039541940 | 52 |
 Godefroy the Grafted | GreatEnemy | 1039500800 | 1038501952 | 236 |
++ stake | 1039501940 | 74 |
 Ancient Dragon Lansseax | GreatEnemy | 1041520800 | 1041521951 | 145 |
 
 [Mt. Gelmir]
 Magma Wyrm | GreatEnemy | 1035530800 | 1035531950 | 201 |
++ stake | 1035531940 | 89 |
 Godskin Noble | GreatEnemy | 16000850 | 16001953 | 160 |
 Rykard, Lord of Blasphemy | Demigod | 16000800 | 16001960 | 107 |
 
@@ -59,12 +77,15 @@ Crucible Knight Siluria | GreatEnemy | 12020390 | 12031954 | 214 |
 
 [Leyndell, Royal Capital]
 Godfrey, First Elden Lord | GreatEnemy | 11000850 | 11001955 | 158 |
++ stake | 11001940 | 38 |
 Morgott, the Omen King | Demigod | 11000800 | 11001957 | 195 |
 Mohg, the Omen | GreatEnemy | 35000800 | 35001952 | 144 |
 
 [Lake of Rot]
 Astel, Naturalborn of the Void | Legend | 12040800 | 12011958 |  | Lie down in the coffin at the far end of the cloister.
++ stake | 12041940 | 142 | The stake stands on the far side of the coffin.
 Dragonkin Soldier | GreatEnemy | 12010850 | 12011956 | 254 |
++ stake | 12011941 | 61 |
 
 [Mountaintops of the Giants]
 Commander Niall | GreatEnemy | 1051570800 | 1051571952 | 97 |
@@ -88,6 +109,7 @@ Great Wyrm Theodorix | GreatEnemy | 1050560800 | 1049551950 | 409 |
 
 [Mohgwyn Palace]
 Mohg, Lord of Blood | Demigod | 12050800 | 12051953 | 103 |
++ stake | 12051941 | 99 |
 
 [Miquella's Haligtree]
 Loretta, Knight of the Haligtree | GreatEnemy | 15000850 | 15001958 | 182 |
@@ -95,6 +117,7 @@ Malenia, Blade of Miquella | Demigod | 15000800 | 15001954 | 136 |
 
 [Leyndell, Ashen Capital]
 Sir Gideon Ofnir, the All-Knowing | GreatEnemy | 11050850 | 11051953 | 268 |
++ stake | 11051941 | 22 |
 Godfrey, First Elden Lord / Hoarah Loux, Warrior | Legend | 11050800 | 11051954 | 151 |
 Radagon of the Golden Order / Elden Beast | God | 19000800 | 11051950 |  | Through the Erdtree's doorway behind the throne. The grace stands in Godfrey's arena, so go once he is defeated.
 
@@ -114,15 +137,18 @@ Scadutree Avatar | Legend | 2050480800 | 21001959 |  |
 Commander Gaius | Legend | 2049480800 | 2049481951 | 72 |
 Messmer the Impaler | Demigod | 21010800 | 21011954 | 47 |
 Metyr, Mother of Fingers | Legend | 25000800 | 2051451950 |  | Part of Count Ymir's questline: take the ladder under his throne down to the hanging bell.
++ stake | 2051461940 |  | The stake stands below the cathedral, 50 m under its site of grace. Metyr is reached from the hanging bell, as part of Count Ymir's questline.
 
 [Abyssal Woods]
 Jori, Elder Inquisitor | GreatEnemy | 2052430800 | 40021950 |  | At the far end of the catacombs.
++ stake | 40021940 | 74 | Deep in the catacombs. The game's maps give this stake no area to revive in, so the game may not offer it after a death.
 Midra, Lord of Frenzied Flame | Legend | 28000800 | 28001953 | 37 |
 
 [Jagged Peak]
 Jagged Peak Drake | GreatEnemy | 2049410800 | 43011951 |  | Leave the tunnel and follow the path: the drake lies in the field below the cliff.
 Jagged Peak Drake | GreatEnemy | 2052400800 | 2052401950 | 189 |
 Ancient Dragon Senessax | GreatEnemy | 2054390850 | 2053391950 | 319 |
++ stake | 2054391940 | 107 |
 Bayle the Dread | Legend | 2054390800 | 2054391950 | 101 |
 
 [Ancient Ruins of Rauh]

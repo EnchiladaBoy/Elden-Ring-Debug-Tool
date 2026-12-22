@@ -671,6 +671,15 @@
         public const string CSLuaEventManagerAoB = "48 83 3D ? ? ? ? 00 48 8B F9 0F 84 ? ? ? ? 48";
         public const string LuaWarp_01AoB = "C3 ? ? ? ? ? ? 57 48 83 EC ? 48 8B FA 44";
 
+        /// <summary>
+        /// The start of the routine the game's event scripts warp the player with: bool (byte area, byte block,
+        /// byte region, byte index, uint* entity ID of the point to arrive at). It makes the map's ID from the four
+        /// numbers, stores it and the entity ID in GameMan and asks for the warp. The calls it makes are left open.
+        /// </summary>
+        public const string WarpToPointAoB =
+            "48 83 EC 48 48 C7 44 24 28 FE FF FF FF E8 ? ? ? ? 48 8D 4C 24 20 48 89 4C 24 30 89 44 24 20 "
+            + "48 8D 54 24 20 48 8D 4C 24 24 E8 ? ? ? ? 48 8B 4C 24 70 E8";
+
         public const string GetChrInsFromHandle = "48 83 EC 28 E8 17 FF FF FF 48 85 C0 74 08 48 8B 00 48 83 C4 28 C3";
 
         public const string ChrDebug = "48 8B 05 ?? ?? ?? ?? 41 83 FF 02 ?? ?? 48 85 C0";

@@ -47,6 +47,48 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
             ? $"Lands at {Place}  ·  {metres:N0} m from the boss"
             : $"Lands at {Place}";
 
+        /// <summary>Whether the boss's arena has a Stake of Marika, and so whether the boss has a Stake button.</summary>
+        public bool HasStake => Boss.HasStake;
+
+        /// <summary>The stake and how far it is from the boss, for the line under the grace's. Empty without a stake.</summary>
+        public string StakeLine
+        {
+            get
+            {
+                if (!Boss.HasStake)
+                    return "";
+
+                return Boss.StakeDistance is int metres
+                    ? $"Stake of Marika  ·  {metres:N0} m from the boss"
+                    : "Stake of Marika";
+            }
+        }
+
+        /// <summary>What there is to know about arriving at the stake instead of at the grace.</summary>
+        public string StakeNote => Boss.StakeNote;
+
+        public bool HasStakeNote => Boss.StakeNote.Length > 0;
+
+        private bool _stakeTravelFound = true;
+
+        /// <summary>
+        /// False once a game is running in which the tool did not find the routine the travel to a stake is made
+        /// with: the Stake button is then off, and its tooltip says why.
+        /// </summary>
+        public bool StakeTravelFound
+        {
+            get => _stakeTravelFound;
+            set
+            {
+                if (SetField(ref _stakeTravelFound, value))
+                    OnPropertyChanged(nameof(StakeToolTip));
+            }
+        }
+
+        public string StakeToolTip => StakeTravelFound
+            ? "Travel to the Stake of Marika at this boss: to where the game puts you when you revive there"
+            : "Not available: the tool did not find the game routine this needs in the running version of the game";
+
         private bool _defeated;
 
         /// <summary>Whether the loaded character has defeated the boss. False while no character is loaded.</summary>
@@ -63,7 +105,7 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
 
         /// <summary>
         /// Whether the boss matches what was typed in the search box: part of its name, its region, its rank,
-        /// or the grace or area the tool lands at.
+        /// or the grace or area the tool lands at. "Stake" finds the bosses that have a Stake of Marika.
         /// </summary>
         public bool Matches(string search)
         {
@@ -73,12 +115,15 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels.SubViewModels
             foreach (string word in search.Split(' ', StringSplitOptions.RemoveEmptyEntries))
             {
                 if (!Contains(Name, word) && !Contains(Region, word) && !Contains(RankName, word)
-                    && !Contains(GraceName, word) && !Contains(Area, word))
+                    && !Contains(GraceName, word) && !Contains(Area, word)
+                    && !(Boss.HasStake && Contains(StakeName, word)))
                     return false;
             }
 
             return true;
         }
+
+        private const string StakeName = "Stake of Marika";
 
         private static bool Contains(string text, string word)
         {

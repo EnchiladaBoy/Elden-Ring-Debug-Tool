@@ -13,7 +13,8 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
 {
     /// <summary>
     /// The boss panel: every major boss of the game, with a button that travels to the last site of grace
-    /// before it. The travel is the grace panel's: the game's own travel between graces.
+    /// before it. The travel is the grace panel's: the game's own travel between graces. A boss whose arena has
+    /// a Stake of Marika has a second button, which travels to that stake.
     /// </summary>
     [Description("Boss View")]
     public class BossViewViewModel : ViewModelBase
@@ -21,12 +22,14 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
         public ObservableCollection<BossViewModel> Bosses { get; } = new();
         public ICollectionView BossCollectionView { get; }
         public ICommand WarpToBossCommand { get; }
+        public ICommand WarpToBossStakeCommand { get; }
 
         internal ErdHook Hook { get; set; }
 
         public BossViewViewModel()
         {
             WarpToBossCommand = new WarpToBossCommand(this);
+            WarpToBossStakeCommand = new WarpToBossCommand(this, true);
 
             // One view over the list for as long as the tool runs. The list is filled again every time the
             // game is started, the grouping and the filter are set here once.
@@ -55,14 +58,27 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
                 bosses = new List<Boss>();
             }
 
+            bool stakeTravelFound;
+            try
+            {
+                stakeTravelFound = Hook.CanWarpToStake;
+            }
+            catch (Exception ex)
+            {
+                ErrorLog.Write(ex);
+                stakeTravelFound = false;
+            }
+
             // The list is bound to the view, so it is only touched on its thread
             System.Windows.Application.Current?.Dispatcher.Invoke(() =>
             {
                 Bosses.Clear();
                 foreach (Boss boss in bosses)
                 {
-                    Bosses.Add(new BossViewModel(boss));
+                    Bosses.Add(new BossViewModel(boss) { StakeTravelFound = stakeTravelFound });
                 }
+
+                StakeTravelFound = stakeTravelFound;
 
                 Status = "";
                 _ticksToRead = 0;
@@ -259,11 +275,34 @@ namespace Elden_Ring_Debug_Tool_ViewModels.ViewModels
             private set => SetField(ref _status, value);
         }
 
-        internal void ShowTravel(BossViewModel boss, bool travelling)
+        /// <summary>
+        /// Says what a click did. toStake: it was the Stake button, the travel to the boss's Stake of Marika.
+        /// </summary>
+        internal void ShowTravel(BossViewModel boss, bool travelling, bool toStake)
         {
+            if (toStake)
+            {
+                Status = travelling
+                    ? $"Travelling to the Stake of Marika at {boss.Name}."
+                    : $"Nothing done: the game could not be asked to travel to the Stake of Marika at {boss.Name}.";
+                return;
+            }
+
             Status = travelling
                 ? $"Travelling to {boss.Place}, for {boss.Name}."
                 : $"Nothing done: the game does not list the site of grace for {boss.Name}.";
+        }
+
+        private bool _stakeTravelFound = true;
+
+        /// <summary>
+        /// False once a game is running in which the tool did not find the routine the travel to a stake is made
+        /// with. The Stake buttons are then off.
+        /// </summary>
+        public bool StakeTravelFound
+        {
+            get => _stakeTravelFound;
+            private set => SetField(ref _stakeTravelFound, value);
         }
 
         private bool _hideDlc = true;

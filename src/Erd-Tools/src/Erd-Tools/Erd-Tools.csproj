@@ -1830,6 +1830,8 @@
     <EmbeddedResource Include="Assembly\IsEventFlag.asm" />
     <EmbeddedResource Include="Assembly\SetEventFlag.asm" />
     <EmbeddedResource Include="Assembly\Warp.asm" />
+    <None Remove="Assembly\WarpToPoint.asm" />
+    <EmbeddedResource Include="Assembly\WarpToPoint.asm" />
     <None Remove="Assembly\GetChrInsByHandle.asm" />
     <EmbeddedResource Include="Assembly\GetChrInsByHandle.asm" />
     <None Remove="Assembly\LevelUp.asm" />

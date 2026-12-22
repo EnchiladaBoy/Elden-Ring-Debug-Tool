@@ -78,6 +78,7 @@ namespace Erd_Tools
         public PHPointer WorldAreaWeather { get; set; }
         public PHPointer CSLuaEventManager { get; set; }
         public PHPointer LuaWarp_01AoB { get; set; }
+        public PHPointer WarpToPointAoB { get; set; }
         public PHPointer Crash { get; set; }
         public PHPointer GetChrInsFromHandle { get; set; }
         public PHPointer ChrDebug { get; set; }
@@ -170,6 +171,7 @@ namespace Erd_Tools
             CSLuaEventManager = RegisterRelativeAOB(Offsets.CSLuaEventManagerAoB, Offsets.RelativePtrAddressOffset,
                 Offsets.LargeRelativePtrInstructionSize);
             LuaWarp_01AoB = RegisterAbsoluteAOB(Offsets.LuaWarp_01AoB);
+            WarpToPointAoB = RegisterAbsoluteAOB(Offsets.WarpToPointAoB);
 
             GetChrInsFromHandle = RegisterAbsoluteAOB(Offsets.GetChrInsFromHandle);
 
@@ -1808,6 +1810,50 @@ namespace Erd_Tools
                 return false;
 
             Warp(boss.Grace.EntityID);
+            return true;
+        }
+
+        /// <summary>
+        /// Whether the running game has the routine the travel to a Stake of Marika is made with. False while no
+        /// game is hooked, and for a version of the game in which the routine is not found.
+        /// </summary>
+        public bool CanWarpToStake => Hooked && WarpToPointAoB.Resolve() != IntPtr.Zero;
+
+        /// <summary>
+        /// Warps the player to a point of a map, with the routine the game's own event scripts warp the player
+        /// with. The game looks the entity ID up in the map once it is loaded: first among the regions that are
+        /// points to arrive at, then, less <see cref="Boss.ArrivalOffset"/> and plus
+        /// <see cref="Boss.SpawnPointOffset"/>, among the points of sites of grace and Stakes of Marika. Unlike the
+        /// travel to a grace, this plays no animation and leaves the character's last grace as it is.
+        /// </summary>
+        public void WarpToPoint(MapName map, int entityId)
+        {
+            IntPtr routine = WarpToPointAoB.Resolve();
+            if (routine == IntPtr.Zero)
+                throw new InvalidOperationException("The game's routine for a warp to a point of a map was not found.");
+
+            string asmString = Util.GetEmbededResource("Assembly.WarpToPoint.asm");
+            string asm = string.Format(asmString, map.Area, map.Block, map.Region, map.Index, entityId,
+                routine.ToInt64());
+            AsmExecute(asm);
+        }
+
+        /// <summary>
+        /// Travels to the Stake of Marika of the boss's arena: to the point where the game puts a player who
+        /// revives at that stake. As after the travel to the grace, the character's last grace is then the last
+        /// one before the boss. Returns false, and does nothing, for a boss without a stake, for a boss that has
+        /// no grace in the running game's list, and when the game's routine was not found.
+        /// </summary>
+        public bool WarpToBossStake(Boss boss)
+        {
+            if (boss.Grace == null || boss.Grace.EntityID != boss.GraceEntityID)
+                return false;
+
+            if (boss.StakeEntityID is not int stake || boss.StakeMap is not MapName map || !CanWarpToStake)
+                return false;
+
+            WarpToPoint(map, stake + Boss.ArrivalOffset);
+            LastGrace = boss.Grace.EntityID + Boss.ArrivalOffset;
             return true;
         }
 

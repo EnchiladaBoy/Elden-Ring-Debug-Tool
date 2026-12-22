@@ -4,6 +4,30 @@
 
 Changes made in this fork, newest first.
 
+### 0.8.8.6
+* Bosses panel: the travel to a Stake of Marika is a button of its own. Each of the 19 bosses that have a stake has a **Stake** button next to Travel, and a line under the grace's that gives the stake's distance from the boss, with the stake's note where it has one. Travel goes to the grace for every boss, as before 0.8.8.5.  
+
+* The "Land at the Stake of Marika" tick box of 0.8.8.5 and its setting are gone, and with them the "No Stake of Marika" lines: a boss without a stake has no Stake button. A boss's own note, about the way from the grace, is always shown.  
+
+* The wait after a travel holds for both buttons. If the tool does not find the game's warp routine in the running game, the Stake buttons are off and their tooltip says why.  
+
+How this was tested: as 0.8.8.5, outside the game. Nothing changed in what the tool asks of the game. The panel was drawn off screen again, and the checks of the list, of the stub and of the game's warp routine in the emulator were run again.  
+
+### 0.8.8.5
+* Bosses panel: **Land at the Stake of Marika**, off by default and kept in the settings. With it ticked, Travel takes you to the Stake of Marika of the boss's arena instead of the last site of grace before the boss: to the spot where the game puts a player who revives at that stake.  
+
+* 19 of the 71 bosses have a stake: Flying Dragon Agheel, Dragonkin Soldier of Nokstella, Royal Knight Loretta, Ancestor Spirit, the Dragonkin Soldiers of Siofra River and the Lake of Rot, Starscourge Radahn, Regal Ancestor Spirit, Valiant Gargoyles, Elemer of the Briar, Godefroy the Grafted, the Magma Wyrm of Mt. Gelmir, Godfrey's golden shade, Astel, Mohg, Lord of Blood, Sir Gideon Ofnir, Metyr, Jori and Ancient Dragon Senessax. For the others the line under the boss says "No Stake of Marika" and Travel goes to the grace as before. Typing "stake" in the search box lists the bosses that have one.  
+
+* The line under a boss gives the distance from where the stake puts you to the boss, and a stake has its own note where there is something to know. Three stakes stand inside the boss's own map, past what normally leads there: the remains for the two Ancestor Spirits and the coffin for Astel. Landing at them skips that.  
+
+* Which stake belongs to a boss is read from the game's maps (`Models/Boss/Bosses.txt`, the lines that start with `+ stake`). A boss has a stake if it stands within the stake's distance or inside its area, which is the game's own test for offering a stake after a death. Jori's is the one exception, picked by hand: the stake stands 74 m from the boss, but the maps give it neither a distance nor an area, so the game may not offer it after a death.  
+
+* The travel is not the one between graces. The tool calls the routine the game's own event scripts warp the player with, with the stake's map and the point the game keeps for that stake. There is no travel animation. Afterwards the tool sets the character's last grace to the last one before the boss, as the travel to the grace leaves it.  
+
+* If the tool does not find that routine in the running game, the checkbox is greyed out and Travel goes to the graces.  
+
+How this was tested: not in the game. The stakes, their areas and the points the game keeps for them were read from the map files of the installed game (exe 2.7.2.0), and the tool's list was compared with them: 19 stakes, each with its point in the map its ID names, and no other arrival point of that ID in any map. The tool's reading of an entity ID as a map was compared with the game's own routine for 470 IDs. The new stub was assembled by the tool's assembler and run in an emulator, together with the game's warp routine from the exe, against a made-up GameMan: the routine stored the stake's map, the point to arrive at and the request to warp, and returned. How the game finds that point once the map is loaded was read from its code, not run. The panel was drawn off screen with both settings.  
+
 ### 0.8.8.4
 * Unlock panel: **Everything**, off by default, with a warning that shows while it is ticked. It also gives what the panel normally leaves out: quest items, cut content (and the tool's hidden cut-content lists, `Items/CutContent`), unused second IDs, multiplayer-only items, the Unpowered Great Runes, and untradeable items whatever the "Spawn untradeable items" setting. It also gives every flask at every level, full, and unlocks the story sites of grace (Ashen Capital, Fractured Marika).  
 
